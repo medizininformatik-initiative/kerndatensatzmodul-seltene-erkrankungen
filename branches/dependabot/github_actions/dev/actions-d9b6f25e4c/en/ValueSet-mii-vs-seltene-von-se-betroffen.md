@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-von-se-betroffen | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_VS_Seltene_VonSEBetroffen |
+| Active as of 2026-11-30 | *Computable Name*:MII_VS_Seltene_VonSEBetroffen |
 
  
 ValueSet zur Angabe ob ein Familienmitglied an der gleichen SE erkrankt ist. Verwendet SNOMED CT codes für internationale Interoperabilität. 
@@ -23,8 +23,6 @@ ValueSet zur Angabe ob ein Familienmitglied an der gleichen SE erkrankt ist. Ver
  
 
 ### Expansion
-
-No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -138,7 +136,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "title" : "Von SE betroffen Value Set",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

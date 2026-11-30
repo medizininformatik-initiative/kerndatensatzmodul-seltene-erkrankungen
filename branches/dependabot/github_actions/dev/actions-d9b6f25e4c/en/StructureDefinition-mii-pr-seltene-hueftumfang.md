@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hueftumfang | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_PR_Seltene_Hueftumfang |
+| Active as of 2026-11-30 | *Computable Name*:MII_PR_Seltene_Hueftumfang |
 
  
 Profil zur Dokumentation des Hüftumfangs (maximale Gesäßprotuberanz) eines Patienten. Relevant für seltene Erkrankungen mit Auswirkungen auf die Körperproportionen, metabolische Erkrankungen oder Skelettdysplasien. 
@@ -169,7 +169,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-hu
   "title" : "MII PR SE Hüftumfang",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

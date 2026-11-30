@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapie-durchgefuehrt | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_PR_Seltene_TherapieDurchgefuehrt |
+| Active as of 2026-11-30 | *Computable Name*:MII_PR_Seltene_TherapieDurchgefuehrt |
 
  
 Minimales Profil zur Dokumentation durchgeführter Therapien bei Seltenen Erkrankungen gemäß NARSE-Klassifikation. Dieses Profil erfasst Therapien unabhängig vom Durchführungsort (ambulant, stationär, außerhalb des Krankenhauses). 
@@ -196,7 +196,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-th
   "title" : "MII PR Seltene Erkrankungen Therapie Durchgeführt",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-prioritaet | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-10-12 | *Maschinenlesbarer Name*:MII_EX_Seltene_Empfehlung_Prioritaet |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_EX_Seltene_Empfehlung_Prioritaet |
 
 Priorität der (einzelnen) Empfehlung
 
@@ -168,7 +168,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-selte
   "title" : "MII EX SE Empfehlung Priorität",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

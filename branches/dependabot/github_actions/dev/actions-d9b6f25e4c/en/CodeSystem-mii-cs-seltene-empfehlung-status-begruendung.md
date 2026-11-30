@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-empfehlung-status-begruendung | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_CS_Seltene_Empfehlung_StatusBegruendung |
+| Active as of 2026-11-30 | *Computable Name*:MII_CS_Seltene_Empfehlung_StatusBegruendung |
 
  
 Begründung bei fehlender Empfehlung 
@@ -126,7 +126,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SE Empfehlung Status Begründung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

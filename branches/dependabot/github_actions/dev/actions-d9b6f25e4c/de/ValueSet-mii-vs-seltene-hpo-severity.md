@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-severity | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-10-12 | *Maschinenlesbarer Name*:MII_VS_Seltene_HPOSeverity |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_Seltene_HPOSeverity |
 | **Copyright/Rechtliches**: This value set includes content from Human Phenotype Ontology (HPO). | |
 
  
@@ -140,7 +140,7 @@ No Expansion for this valueset (Unknown Code System)
   "title" : "HPO Severity",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

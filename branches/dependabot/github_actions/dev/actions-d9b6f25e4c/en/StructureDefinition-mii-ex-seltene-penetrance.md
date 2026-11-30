@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-penetrance | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_EX_Seltene_Penetrance |
+| Active as of 2026-11-30 | *Computable Name*:MII_EX_Seltene_Penetrance |
 
 Extension to capture the penetrance of genetic variants associated with a rare disease
 
@@ -139,7 +139,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-seltene-pe
   "title" : "MII EX SE Penetrance",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

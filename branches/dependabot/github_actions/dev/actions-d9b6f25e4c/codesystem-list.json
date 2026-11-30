@@ -53,9 +53,10 @@
     "description" : "Strategietypen für Therapieempfehlungen bei seltenen Erkrankungen, abgeleitet aus MV GenomSeq",
     "uses" : {
     },
-    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie.html" : "MII VS SE Therapieempfehlung Strategie",
     "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-nicht-medikamentoes.html" : "MII VS SE Therapieempfehlung Strategie - Nicht-Medikamentös",
-    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-medikamentoes.html" : "MII VS SE Therapieempfehlung Strategie - Medikamentös"
+    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-medikamentoes.html" : "MII VS SE Therapieempfehlung Strategie - Medikamentös",
+    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie.html" : "MII VS SE Therapieempfehlung Strategie",
+    "ConceptMap-mii-cm-seltene-therapieempfehlung-to-mvgenomseq.html" : "MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-therapieempfehlung-typ",
@@ -66,6 +67,7 @@
     "description" : "Therapietyp (kausal vs. symptomatisch) für Therapieempfehlungen bei seltenen Erkrankungen, abgeleitet aus MV GenomSeq",
     "uses" : {
     },
-    "ValueSet-mii-vs-seltene-therapieempfehlung-typ.html" : "MII VS SE Therapieempfehlung Typ"
+    "ValueSet-mii-vs-seltene-therapieempfehlung-typ.html" : "MII VS SE Therapieempfehlung Typ",
+    "ConceptMap-mii-cm-seltene-therapieempfehlung-to-mvgenomseq.html" : "MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes"
   }]
 }

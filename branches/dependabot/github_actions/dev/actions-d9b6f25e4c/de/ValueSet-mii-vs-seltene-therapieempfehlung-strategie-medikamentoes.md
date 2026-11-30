@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-therapieempfehlung-strategie-medikamentoes | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-10-12 | *Maschinenlesbarer Name*:MII_VS_Seltene_TherapieempfehlungStrategieMedikamentoes |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_Seltene_TherapieempfehlungStrategieMedikamentoes |
 
  
 ValueSet für medikamentöse Therapiestrategien (für MedicationRequest Profile) - Verwendet für MedicationRequest-basierte Therapieempfehlungen im Kontext Modellvorhaben GenomSeq 
@@ -136,7 +136,7 @@ ValueSet für medikamentöse Therapiestrategien (für MedicationRequest Profile)
   "title" : "MII VS SE Therapieempfehlung Strategie - Medikamentös",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

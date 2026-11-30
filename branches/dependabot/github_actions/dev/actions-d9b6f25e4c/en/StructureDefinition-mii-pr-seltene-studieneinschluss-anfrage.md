@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_PR_Seltene_Studieneinschluss_Anfrage |
+| Active as of 2026-11-30 | *Computable Name*:MII_PR_Seltene_Studieneinschluss_Anfrage |
 
  
 Anfrage zum Studieneinschluss 
@@ -144,7 +144,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
   "title" : "MII PR SE Studieneinschluss Anfrage",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

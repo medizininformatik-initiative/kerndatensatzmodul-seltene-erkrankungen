@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-publikation | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_EX_Seltene_Empfehlung_Publikation |
+| Active as of 2026-11-30 | *Computable Name*:MII_EX_Seltene_Empfehlung_Publikation |
 
 Verweis auf Publikation der (einzelnen) Empfehlung
 
@@ -139,7 +139,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-seltene-em
   "title" : "MII EX SE Empfehlung Publikation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

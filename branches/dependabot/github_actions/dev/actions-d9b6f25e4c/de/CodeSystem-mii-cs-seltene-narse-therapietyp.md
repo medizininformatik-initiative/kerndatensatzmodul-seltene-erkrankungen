@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-narse-therapietyp | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-10-12 | *Maschinenlesbarer Name*:MII_CS_Seltene_NARSE_Therapietyp |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_CS_Seltene_NARSE_Therapietyp |
 
  
 CodeSystem für NARSE-spezifische Therapietypen bei Seltenen Erkrankungen 
@@ -126,7 +126,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS Seltene Erkrankungen NARSE Therapietyp",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

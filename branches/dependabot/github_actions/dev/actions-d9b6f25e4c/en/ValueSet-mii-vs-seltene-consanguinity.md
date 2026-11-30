@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-consanguinity | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_VS_Seltene_Consanguinity |
+| Active as of 2026-11-30 | *Computable Name*:MII_VS_Seltene_Consanguinity |
 
  
 ValueSet zur Angabe der Blutsverwandtschaft der Eltern (Consanguinity): Ja / Nein / Unbekannt / Nicht erfasst (SNOMED CT), entsprechend dem Consanguinity Value Set aus RD-CDM v2.0.0. 
@@ -23,8 +23,6 @@ ValueSet zur Angabe der Blutsverwandtschaft der Eltern (Consanguinity): Ja / Nei
  
 
 ### Expansion
-
-No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -138,7 +136,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "title" : "MII VS Seltene Erkrankungen Consanguinity",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

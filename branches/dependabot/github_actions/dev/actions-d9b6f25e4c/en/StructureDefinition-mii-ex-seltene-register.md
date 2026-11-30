@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-register | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_EX_Seltene_Register |
+| Active as of 2026-11-30 | *Computable Name*:MII_EX_Seltene_Register |
 
 Optionaler Verweis auf den Library-Katalogeintrag des Registers nach dem Profil mii-pr-studie-register des MII KDS Moduls Studie. Der verbindliche Registerbezug läuft über ResearchSubject.study, das in R4 zwingend auf eine ResearchStudy zeigt.
 
@@ -140,7 +140,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-seltene-re
   "title" : "MII EX SE Register",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

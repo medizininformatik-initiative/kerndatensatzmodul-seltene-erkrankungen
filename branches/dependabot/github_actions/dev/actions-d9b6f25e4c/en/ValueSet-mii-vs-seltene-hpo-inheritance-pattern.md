@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-inheritance-pattern | *Version*:2027.0.0-ballot |
-| Active as of 2026-10-12 | *Computable Name*:MII_VS_Seltene_HPOInheritancePattern |
+| Active as of 2026-11-30 | *Computable Name*:MII_VS_Seltene_HPOInheritancePattern |
 
  
 Value set containing HPO terms for modes of inheritance 
@@ -138,7 +138,7 @@ No Expansion for this valueset (Unknown Code System)
   "title" : "MII VS SE HPO Inheritance Pattern",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-10-12T04:47:30+00:00",
+  "date" : "2026-11-30T01:48:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
