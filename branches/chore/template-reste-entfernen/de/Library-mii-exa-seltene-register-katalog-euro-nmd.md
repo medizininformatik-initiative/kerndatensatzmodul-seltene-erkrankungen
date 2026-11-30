@@ -27,7 +27,7 @@
 * **Related Artifacts: **: ** **
   * **Documentation***:  EURO-NMD-REG 
 * **Related Artifacts: **: **Date: **
-  * **Documentation***: 2026-11-30 09:01:49+0000
+  * **Documentation***: 2026-11-30 09:17:49+0000
 * **Related Artifacts: **: **Publisher: **
   * **Documentation***: Medizininformatik Initiative
 * **Related Artifacts: **: **Jurisdiction: **
@@ -56,7 +56,7 @@
       "code" : "asset-collection"
     }]
   },
-  "date" : "2026-11-30T09:01:49+00:00",
+  "date" : "2026-11-30T09:17:49+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
