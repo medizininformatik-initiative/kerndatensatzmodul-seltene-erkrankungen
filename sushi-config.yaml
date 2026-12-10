@@ -218,15 +218,15 @@ dependencies:
   de.medizininformatikinitiative.kerndatensatz.symptom: 2027.0.0-ballot
   # ── Template-Maschinerie (Gate A dokumentiert, Skill Schritt 3) ────────────
   # CRMI — verlangt von den meta.profile-Claims oben.
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   # THO direkt gepinnt — Injection-Guard; 7.3.0 kennt den Code 'package' des
   # artifact-version-policy-CS (behebt die bekannten Baseline-THO-Fehler).
   # THO und Extensions Pack laufen im Gleichschritt mit meta — meta ist dafuer
   # die Quelle der Wahrheit der Modulfamilie (scripts/meta-pin-drift.mjs prueft
   # das). Standen bis 2026-09-13 auf 7.3.0 bzw. 5.3.0 und lagen damit VOR meta;
   # mit meta 2027.0.0-ballot sind es 7.1.0 und 5.2.0. SUSHI 0/0 nach dem Angleich.
-  hl7.terminology.r4: 7.1.0
-  hl7.fhir.uv.extensions.r4: 5.2.0
+  hl7.terminology.r4: 7.5.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 pages:
   index.md:
     title: Home
