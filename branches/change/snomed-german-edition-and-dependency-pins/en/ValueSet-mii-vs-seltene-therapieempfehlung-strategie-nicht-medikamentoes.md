@@ -136,7 +136,7 @@ ValueSet für nicht-medikamentöse Therapiestrategien (für ServiceRequest Profi
   "title" : "MII VS SE Therapieempfehlung Strategie - Nicht-Medikamentös",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T17:52:32+00:00",
+  "date" : "2026-12-10T18:47:26+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

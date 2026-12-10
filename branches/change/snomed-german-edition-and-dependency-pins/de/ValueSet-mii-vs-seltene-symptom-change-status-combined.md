@@ -24,8 +24,6 @@ ValueSet zur Dokumentation von Änderungen bei Symptomen/Phänotypen über Zeit.
 
 ### Expansion
 
-No Expansion for this valueset (Unsupported Code System Version)
-
 -------
 
  [Beschreibung der obigen Tabelle(n)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
@@ -138,7 +136,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "title" : "MII VS Seltene Erkrankungen Symptom Change Status (Combined)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T17:52:32+00:00",
+  "date" : "2026-12-10T18:47:26+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

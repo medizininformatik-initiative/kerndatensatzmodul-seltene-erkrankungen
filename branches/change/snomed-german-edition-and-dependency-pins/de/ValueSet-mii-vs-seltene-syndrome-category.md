@@ -24,8 +24,6 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
 
 ### Expansion
 
-No Expansion for this valueset (Unsupported Code System Version)
-
 -------
 
  [Beschreibung der obigen Tabelle(n)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
@@ -138,7 +136,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "title" : "Syndrome Category Value Set",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T17:52:32+00:00",
+  "date" : "2026-12-10T18:47:26+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
