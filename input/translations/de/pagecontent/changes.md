@@ -15,6 +15,10 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 
 ### Änderungen
 
+- `change` **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2026-07-01 im Manifest, International 2025-07-01 im Alias) im Expansions-Manifest und im `$sct`-Alias, gemäß der MII Terminology Version Policy für v2027.
+
+- `build` **Abhängigkeiten auf die Pins des Meta-Moduls angehoben**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.1.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.2.0 → 5.4.1.
+
 - `change` **Lebensphase bei Diagnose ist jetzt Must Support** in `mii-pr-seltene-clinical-diagnosis` und `mii-pr-seltene-genetic-diagnosis`. Das Basisprofil Diagnose lässt die fhir.de-Extension `lebensphase` an `onsetAge` zu, kennzeichnet sie aber nicht; das Logical Model führt `zeitpunktKlinischeDia` und `zeitpunktGenDia` als eigene Datenelemente, also verlangt das Modul jetzt ihre Unterstützung. Die Mappings beider Elemente im Logical Model zeigen auf die fhir.de-Extension statt auf die entfernte Modul-Extension `mii-ext-seltene-onset-age`; die klinischen Beispiele Marfan und CF tragen jetzt das Alter bei Diagnose. Die Lebensphase tragen sie noch nicht: Die fhir.de-Extension erlaubt als Kontext nur `dateTime`, `Period` und `Range`, der Validator lehnt sie deshalb an `onsetAge` ab, wo das Basisprofil sie derzeit platziert. Sobald das Basismodul den Slice nach `onsetRange` verlegt (HDB-1075), folgt der Pfad mit dem Abhängigkeits-Update und die Beispiele bekommen die Lebensphase
 
 ### Fehlerbehebungen
