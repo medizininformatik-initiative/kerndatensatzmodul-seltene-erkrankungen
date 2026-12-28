@@ -1,4 +1,4 @@
-# MII PR SE Hüftumfang - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# MII PR SE Hüftumfang - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Resource Profile: MII PR SE Hüftumfang 
 
@@ -86,7 +86,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-hu
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -153,12 +153,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-hu
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hueftumfang",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Seltene_Hueftumfang",
   "title" : "MII PR SE Hüftumfang",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# Code Systems - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Code Systems - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Code Systems
 

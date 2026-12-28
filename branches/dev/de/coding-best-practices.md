@@ -1,4 +1,4 @@
-# Kodier-Empfehlungen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Kodier-Empfehlungen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Kodier-Empfehlungen
 

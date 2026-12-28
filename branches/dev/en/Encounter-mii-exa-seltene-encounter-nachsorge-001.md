@@ -1,4 +1,4 @@
-# Ambulante Nachsorge - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Ambulante Nachsorge - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Encounter: Ambulante Nachsorge
 

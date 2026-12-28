@@ -1,4 +1,4 @@
-# MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## ConceptMap: MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes 
 
@@ -21,7 +21,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ConceptMap/mii-cm-seltene-therapieempfehlung-to-mvgenomseq",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CM_Seltene_Therapieempfehlung_To_MVGenomSeq",
   "title" : "MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes",
   "status" : "draft",

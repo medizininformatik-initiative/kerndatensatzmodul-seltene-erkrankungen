@@ -1,4 +1,4 @@
-# MII EXA SE Beispielpatient - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# MII EXA SE Beispielpatient - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Patient: MII EXA SE Beispielpatient
 

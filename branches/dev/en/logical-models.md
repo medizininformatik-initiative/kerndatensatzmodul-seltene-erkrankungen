@@ -1,4 +1,4 @@
-# Datasets and Descriptions - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Datasets and Descriptions - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Datasets and Descriptions
 

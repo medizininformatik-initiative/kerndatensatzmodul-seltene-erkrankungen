@@ -1,4 +1,4 @@
-# Familienanamnese - Urgroßmutter mit Muskelerkrankung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Familienanamnese - Urgroßmutter mit Muskelerkrankung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel FamilyMemberHistory: Familienanamnese - Urgroßmutter mit Muskelerkrankung
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR SE Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md) version: 2027.0.0
 
 **MII EX SE Von SE betroffen**: Unknown
 
@@ -36,7 +36,7 @@ Profil: [MII PR SE Familienanamnese](StructureDefinition-mii-pr-seltene-familien
   "resourceType" : "FamilyMemberHistory",
   "id" : "mii-exa-seltene-family-history-001",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-familienanamnese|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-familienanamnese|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-von-se-betroffen",

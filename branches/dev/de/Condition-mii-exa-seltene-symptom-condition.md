@@ -1,4 +1,4 @@
-# MII Example SE Symptom Condition - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# MII Example SE Symptom Condition - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Condition: MII Example SE Symptom Condition
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII Profile SE Symptom Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md) version: 2027.0.0-ballot
+Profil: [MII Profile SE Symptom Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md) version: 2027.0.0
 
 **clinicalStatus**: Active
 
@@ -51,7 +51,7 @@ Patient reports progressive muscle weakness affecting daily activities, particul
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-symptom-condition",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-symptom-condition|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-symptom-condition|2027.0.0"]
   },
   "clinicalStatus" : {
     "coding" : [{

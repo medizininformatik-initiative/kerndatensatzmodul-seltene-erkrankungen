@@ -1,4 +1,4 @@
-# Humangenetische Beratung (generisch) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Humangenetische Beratung (generisch) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Encounter: Humangenetische Beratung (generisch)
 

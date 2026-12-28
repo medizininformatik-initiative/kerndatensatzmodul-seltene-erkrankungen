@@ -1,4 +1,4 @@
-# ICF example — environmental factor (chapter e), facilitator - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# ICF example — environmental factor (chapter e), facilitator - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: ICF example — environmental factor (chapter e), facilitator
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0-ballot
+Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -43,7 +43,7 @@ Angepasste Sitzschale und Lagerungshilfen.
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-icf-umweltfaktor",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

@@ -1,4 +1,4 @@
-# Studieneinschlussempfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Studieneinschlussempfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel ServiceRequest: Studieneinschlussempfehlung
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR SE Studieneinschluss Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Studieneinschluss Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md) version: 2027.0.0
 
 **status**: Active
 
@@ -38,7 +38,7 @@ Pruefung des Einschlusses in eine laufende Studie zur Gentherapie empfohlen.
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-seltene-studieneinschluss-anfrage",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",

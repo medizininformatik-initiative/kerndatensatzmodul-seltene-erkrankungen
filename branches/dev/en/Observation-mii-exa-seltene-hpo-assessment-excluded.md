@@ -1,4 +1,4 @@
-# HPO Assessment - Excluded Phenotype - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# HPO Assessment - Excluded Phenotype - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: HPO Assessment - Excluded Phenotype
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
+Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -41,7 +41,7 @@ Arachnodactyly explicitly excluded during clinical examination. Arm span/height 
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-hpo-assessment-excluded",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0"]
   },
   "status" : "final",
   "code" : {

@@ -1,4 +1,4 @@
-# ICF example — body structure (chapter s), three qualifiers - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# ICF example — body structure (chapter s), three qualifiers - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: ICF example — body structure (chapter s), three qualifiers
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0-ballot
+Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +35,7 @@ Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-asses
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-icf-koerperstruktur",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

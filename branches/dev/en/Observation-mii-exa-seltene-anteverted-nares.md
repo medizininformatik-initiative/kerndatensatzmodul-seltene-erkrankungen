@@ -1,4 +1,4 @@
-# Antevertierte Nares - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Antevertierte Nares - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: Antevertierte Nares - HPO-kodiert
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
+Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -38,7 +38,7 @@ Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-anteverted-nares",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

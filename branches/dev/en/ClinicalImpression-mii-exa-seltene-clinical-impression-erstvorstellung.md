@@ -1,4 +1,4 @@
-# Klinische Beurteilung - Erstvorstellung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Klinische Beurteilung - Erstvorstellung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example ClinicalImpression: Klinische Beurteilung - Erstvorstellung
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene-clinical-impression.md) version: 2027.0.0-ballot
+Profile: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene-clinical-impression.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -57,7 +57,7 @@ Klinisches Bild vereinbar mit SMA Typ 1. Molekulargenetische Bestätigung ausste
   "resourceType" : "ClinicalImpression",
   "id" : "mii-exa-seltene-clinical-impression-erstvorstellung",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression|2027.0.0"]
   },
   "status" : "completed",
   "subject" : {

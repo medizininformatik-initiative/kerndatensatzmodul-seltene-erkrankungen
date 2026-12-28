@@ -15,7 +15,7 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ConceptMap/mii-cm-seltene-to-mvgenomseq"/>
-  <version value="2027.0.0-ballot"/>
+  <version value="2027.0.0"/>
   <name value="MII_CM_Seltene_To_MVGenomSeq"/>
   <title value="MII CM Seltene Erkrankungen zu Modellvorhaben Genomsequenzierung (KDK)"/>
   <status value="draft"/>
@@ -49,9 +49,9 @@
   <purpose value="Erleichtert Datenintegrationszentren den Aufbau harmonisierbarer ETL-Strecken vom MII-Kerndatensatz zur KDK-Einreichung im Modellvorhaben Genomsequenzierung."/>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="Observation.code.coding.code"/>
       <display value="HPO-Term"/>
@@ -170,9 +170,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-symptom-condition"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="Condition.code.coding:hpo.code"/>
       <display value="HPO-Term"/>
@@ -206,9 +206,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="Condition.code.coding:orphanet"/>
       <display value="ORPHAcode"/>
@@ -262,9 +262,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="Condition.code.coding:orphanet"/>
       <display value="ORPHAcode"/>
@@ -328,9 +328,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="ClinicalImpression.summary"/>
       <display value="Zusammenfassung"/>
@@ -344,9 +344,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieplan"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="CarePlan.created"/>
       <display value="Erstellungsdatum"/>
@@ -420,9 +420,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="MedicationRequest.id"/>
       <display value="Ressourcen-Id"/>
@@ -456,9 +456,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="ServiceRequest.id"/>
       <display value="Ressourcen-Id"/>
@@ -502,9 +502,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-kombination"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="RequestGroup.id"/>
       <display value="Ressourcen-Id"/>
@@ -528,9 +528,9 @@
   </group>
   <group>
     <source value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage"/>
-    <sourceVersion value="2027.0.0-ballot"/>
+    <sourceVersion value="2027.0.0"/>
     <target value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"/>
-    <targetVersion value="2027.0.0-ballot"/>
+    <targetVersion value="2027.0.0"/>
     <element>
       <code value="ServiceRequest.id"/>
       <display value="Ressourcen-Id"/>

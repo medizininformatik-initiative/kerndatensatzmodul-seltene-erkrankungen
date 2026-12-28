@@ -1,4 +1,4 @@
-# Marfan-Syndrom - Genetische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Marfan-Syndrom - Genetische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Condition: Marfan-Syndrom - Genetische Diagnose
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-12-20
 
@@ -47,7 +47,7 @@ FBN1-Mutation c.3217G>A (p.Glu1073Lys) nachgewiesen, krankheitsursächlich. Gene
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-condition-marfan-genetic",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

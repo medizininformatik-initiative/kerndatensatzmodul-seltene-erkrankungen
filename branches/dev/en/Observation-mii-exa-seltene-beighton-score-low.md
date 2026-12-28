@@ -1,4 +1,4 @@
-# Generalisierte Hypermobilitaet - ausgeschlossen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Generalisierte Hypermobilitaet - ausgeschlossen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: Generalisierte Hypermobilitaet - ausgeschlossen
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
+Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -41,7 +41,7 @@ Beighton-Score 2/9 — unterhalb der Schwelle fuer eine generalisierte Hypermobi
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-beighton-score-low",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0"]
   },
   "status" : "final",
   "code" : {

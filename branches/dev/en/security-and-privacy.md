@@ -1,4 +1,4 @@
-# Security and Privacy - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Security and Privacy - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Security and Privacy
 

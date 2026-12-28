@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-empfehlung-status-begruendung",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_CS_Seltene_Empfehlung_StatusBegruendung",
     "title" : "MII CS SE Empfehlung Status Begründung",
@@ -12,7 +12,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-hpo-change-status",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_CS_Seltene_HPO_ChangeStatus",
     "title" : "MII CS Seltene Erkrankungen HPO Change Status",
@@ -24,7 +24,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-icf-beurteilungsmerkmal",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_CS_Seltene_ICFBeurteilungsmerkmal",
     "title" : "MII CS SE ICF Qualifier Kind",
@@ -35,7 +35,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-narse-therapietyp",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_CS_Seltene_NARSE_Therapietyp",
     "title" : "MII CS Seltene Erkrankungen NARSE Therapietyp",
@@ -46,28 +46,28 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-therapieempfehlung-strategie",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_CS_Seltene_TherapieempfehlungStrategie",
     "title" : "MII CS SE Therapieempfehlung Strategie",
     "description" : "Strategietypen für Therapieempfehlungen bei seltenen Erkrankungen, abgeleitet aus MV GenomSeq",
     "uses" : {
     },
-    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie.html" : "MII VS SE Therapieempfehlung Strategie",
     "ConceptMap-mii-cm-seltene-therapieempfehlung-to-mvgenomseq.html" : "MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes",
-    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-medikamentoes.html" : "MII VS SE Therapieempfehlung Strategie - Medikamentös",
-    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-nicht-medikamentoes.html" : "MII VS SE Therapieempfehlung Strategie - Nicht-Medikamentös"
+    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie.html" : "MII VS SE Therapieempfehlung Strategie",
+    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-nicht-medikamentoes.html" : "MII VS SE Therapieempfehlung Strategie - Nicht-Medikamentös",
+    "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-medikamentoes.html" : "MII VS SE Therapieempfehlung Strategie - Medikamentös"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-therapieempfehlung-typ",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_CS_Seltene_TherapieempfehlungTyp",
     "title" : "MII CS SE Therapieempfehlung Typ",
     "description" : "Therapietyp (kausal vs. symptomatisch) für Therapieempfehlungen bei seltenen Erkrankungen, abgeleitet aus MV GenomSeq",
     "uses" : {
     },
-    "ConceptMap-mii-cm-seltene-therapieempfehlung-to-mvgenomseq.html" : "MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes",
-    "ValueSet-mii-vs-seltene-therapieempfehlung-typ.html" : "MII VS SE Therapieempfehlung Typ"
+    "ValueSet-mii-vs-seltene-therapieempfehlung-typ.html" : "MII VS SE Therapieempfehlung Typ",
+    "ConceptMap-mii-cm-seltene-therapieempfehlung-to-mvgenomseq.html" : "MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes"
   }]
 }

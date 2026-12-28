@@ -1,4 +1,4 @@
-# Geplante Herzchirurgie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Geplante Herzchirurgie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Encounter: Geplante Herzchirurgie
 

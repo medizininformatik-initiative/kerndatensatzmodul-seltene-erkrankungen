@@ -1,4 +1,4 @@
-# Case Example Marfan Syndrome - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Case Example Marfan Syndrome - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Case Example Marfan Syndrome
 

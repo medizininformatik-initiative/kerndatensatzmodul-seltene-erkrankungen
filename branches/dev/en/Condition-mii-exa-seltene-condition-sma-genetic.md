@@ -1,4 +1,4 @@
-# SMA Genetische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# SMA Genetische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Condition: SMA Genetische Diagnose
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-07-26
 
@@ -48,7 +48,7 @@ Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-geneti
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-condition-sma-genetic",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

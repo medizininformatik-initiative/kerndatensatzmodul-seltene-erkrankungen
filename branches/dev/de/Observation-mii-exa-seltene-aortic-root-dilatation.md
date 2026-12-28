@@ -1,4 +1,4 @@
-# Aortenwurzeldilatation - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Aortenwurzeldilatation - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: Aortenwurzeldilatation - HPO-kodiert
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
+Profil: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -47,7 +47,7 @@ Aortenwurzeldurchmesser 48mm (Referenz <40mm)
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-aortic-root-dilatation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

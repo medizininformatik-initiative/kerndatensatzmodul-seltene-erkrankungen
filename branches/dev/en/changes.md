@@ -1,4 +1,4 @@
-# Changelog - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Changelog - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Changelog
 
@@ -6,7 +6,7 @@ This page tracks the differences between versions, beginning with the difference
 
 -------
 
-### Ballot reconciliation (after 2027.0.0-ballot.rc1, unreleased)
+### Version 2027.0.0 (final version after ballot reconciliation)
 
 #### Breaking changes
 

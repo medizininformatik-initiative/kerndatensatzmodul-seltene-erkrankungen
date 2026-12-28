@@ -1,4 +1,4 @@
-# Laktat - Normalbefund - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Laktat - Normalbefund - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: Laktat - Normalbefund
 

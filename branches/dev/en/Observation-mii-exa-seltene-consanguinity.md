@@ -1,4 +1,4 @@
-# Consanguinity - Eltern blutsverwandt - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Consanguinity - Eltern blutsverwandt - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: Consanguinity - Eltern blutsverwandt
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Consanguinity](StructureDefinition-mii-pr-seltene-consanguinity.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Consanguinity](StructureDefinition-mii-pr-seltene-consanguinity.md) version: 2027.0.0
 
 **status**: Final
 
@@ -31,7 +31,7 @@ Profile: [MII PR SE Consanguinity](StructureDefinition-mii-pr-seltene-consanguin
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-consanguinity",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-consanguinity|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-consanguinity|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

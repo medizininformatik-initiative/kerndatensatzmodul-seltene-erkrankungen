@@ -1,4 +1,4 @@
-# HPO Symptom Observation Example - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# HPO Symptom Observation Example - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: HPO Symptom Observation Example
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
+Profil: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -41,7 +41,7 @@ Patient shows signs of intellectual disability with learning difficulties in aca
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-hpo-assessment",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0"]
   },
   "status" : "final",
   "code" : {

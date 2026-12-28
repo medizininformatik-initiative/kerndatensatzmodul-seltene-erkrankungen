@@ -1,4 +1,4 @@
-# SMA Diagnostische Implikation - MolGen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# SMA Diagnostische Implikation - MolGen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel DiagnosticReport: SMA Diagnostische Implikation - MolGen
 

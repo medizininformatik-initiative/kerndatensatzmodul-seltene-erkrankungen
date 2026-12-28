@@ -1,4 +1,4 @@
-# Linsenluxation - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Linsenluxation - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: Linsenluxation - HPO-kodiert
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
+Profil: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -40,7 +40,7 @@ Profil: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-a
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-lens-dislocation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

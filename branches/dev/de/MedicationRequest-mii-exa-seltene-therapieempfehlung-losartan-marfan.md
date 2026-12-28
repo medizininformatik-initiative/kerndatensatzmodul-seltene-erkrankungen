@@ -1,4 +1,4 @@
-# Beispiel Losartan bei Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Beispiel Losartan bei Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel MedicationRequest: Beispiel Losartan bei Marfan-Syndrom
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-seltene-therapieempfehlung.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-seltene-therapieempfehlung.md) version: 2027.0.0
 
 **status**: Active
 
@@ -41,7 +41,7 @@ Profil: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-seltene-therapieempfehlung-losartan-marfan",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",

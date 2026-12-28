@@ -1,4 +1,4 @@
-# SMN1 - Normale Kopienanzahl - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# SMN1 - Normale Kopienanzahl - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: SMN1 - Normale Kopienanzahl
 

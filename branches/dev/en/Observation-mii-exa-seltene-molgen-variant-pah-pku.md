@@ -1,4 +1,4 @@
-# PAH c.1222C>T - MolGen Variante - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# PAH c.1222C>T - MolGen Variante - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: PAH c.1222C>T - MolGen Variante
 

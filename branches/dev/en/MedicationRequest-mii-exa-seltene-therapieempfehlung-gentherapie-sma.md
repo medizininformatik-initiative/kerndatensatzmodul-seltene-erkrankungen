@@ -1,4 +1,4 @@
-# Beispiel Gentherapie bei SMA - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Beispiel Gentherapie bei SMA - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example MedicationRequest: Beispiel Gentherapie bei SMA
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-seltene-therapieempfehlung.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-seltene-therapieempfehlung.md) version: 2027.0.0
 
 **status**: Active
 
@@ -38,7 +38,7 @@ Einmalige intravenöse Infusion der Gentherapie
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-seltene-therapieempfehlung-gentherapie-sma",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",

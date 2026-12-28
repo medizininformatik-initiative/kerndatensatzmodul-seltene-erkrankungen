@@ -1,4 +1,4 @@
-# Beispiel Register-Katalogeintrag (Library) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Beispiel Register-Katalogeintrag (Library) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Library: Beispiel Register-Katalogeintrag (Library) 
 
@@ -11,7 +11,7 @@
 * Metadata: Title
   * ?: ERN EURO-NMD Patient Registry — Katalogeintrag
 * Metadata: Version
-  * ?: 2027.0.0-ballot
+  * ?: 2027.0.0
 * Metadata: Identifier
   * ?: EURO-NMD-REG
 * Metadata: Jurisdiction
@@ -43,7 +43,7 @@
     "system" : "https://ern-euro-nmd.eu/fhir/sid/registry",
     "value" : "EURO-NMD-REG"
   }],
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "ERNEuroNMDRegistry",
   "title" : "ERN EURO-NMD Patient Registry — Katalogeintrag",
   "status" : "active",
@@ -53,7 +53,7 @@
       "code" : "asset-collection"
     }]
   },
-  "date" : "2026-12-28T22:56:56+00:00",
+  "date" : "2026-12-28T23:32:17+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

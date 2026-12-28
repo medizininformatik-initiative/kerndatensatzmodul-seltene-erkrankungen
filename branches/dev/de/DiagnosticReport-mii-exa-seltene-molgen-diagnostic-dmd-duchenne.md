@@ -1,4 +1,4 @@
-# DMD Exon 45 - Diagnostische Implikation (Duchenne) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# DMD Exon 45 - Diagnostische Implikation (Duchenne) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel DiagnosticReport: DMD Exon 45 - Diagnostische Implikation (Duchenne)
 
