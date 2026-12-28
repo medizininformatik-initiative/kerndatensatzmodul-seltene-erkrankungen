@@ -202,7 +202,7 @@ dependencies:
   # war 2026.0.0
   de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # Quelle: 2026.0.x
-  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.0-ballot.1
+  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
   # war 2026.0.2
   de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0
   # war 2026.0.1
@@ -217,8 +217,8 @@ dependencies:
   # und .end — das Element, das dem SE-Symptomprofil fehlte.
   # 2026-12-28: meta, studie, base, medikation und symptom auf die finale
   # 2027.0.0. Base und Symptom fuehren die Lebensphase dort auf onsetRange
-  # (Slice Lebensphase-Beginn); die SE-Profile sind nachgezogen. molgen bleibt
-  # auf 2027.0.0-ballot.1, bis dessen Release vorliegt.
+  # (Slice Lebensphase-Beginn); die SE-Profile sind nachgezogen. molgen steht
+  # auf 2027.0.2, dem ersten veroeffentlichten 2027er-Stand (eine 2027.0.0 gibt es nicht).
   de.medizininformatikinitiative.kerndatensatz.symptom: 2027.0.0
   # ── Template-Maschinerie (Gate A dokumentiert, Skill Schritt 3) ────────────
   # CRMI — verlangt von den meta.profile-Claims oben.
