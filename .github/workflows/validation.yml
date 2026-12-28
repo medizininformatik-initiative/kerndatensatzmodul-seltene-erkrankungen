@@ -203,7 +203,11 @@ jobs:
       # The org variable JAVA_VALIDATION_OPTIONS carries the MII-wide option
       # set (-forPublication, -resolution-context, ...); it includes the
       # advisor file. Without the variable, only the advisor file is wired.
-      JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS || '-advisor-file advisor.json' }}
+      # Module addition: -ig validation/loinc-answer-lists hands the validator
+      # the LOINC answer lists the Clinical Genomics profiles bind to, with
+      # enumerated codes. The terminology server does not implement LOINC's
+      # LIST filter; see validation/loinc-answer-lists/README.md.
+      JAVA_VALIDATION_OPTIONS: ${{ format('{0} -ig validation/loinc-answer-lists', vars.JAVA_VALIDATION_OPTIONS || '-advisor-file advisor.json') }}
       # FHIR packages that exist only on the BfArM ZTS (#55); empty = no-op.
       ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
       ZTS_PACKAGES: ${{ vars.ZTS_PACKAGES }}
