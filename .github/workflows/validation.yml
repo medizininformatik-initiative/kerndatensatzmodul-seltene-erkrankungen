@@ -101,6 +101,10 @@ jobs:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       # Pinned SUSHI (fixed versions); overridable via the repo variable.
       SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.20.1' }}
+      # ADR 0012: commit fsh-generated/resources back to PR branches unless the
+      # repo variable COMMIT_FSH_GENERATED is 'false'. This module keeps
+      # fsh-generated/ tracked, so the variable is set to 'true'.
+      COMMIT_GENERATED: ${{ vars.COMMIT_FSH_GENERATED != 'false' }}
     secrets: inherit
 
   # The upstream Java-validation workflow has NO terminology fallback: it
