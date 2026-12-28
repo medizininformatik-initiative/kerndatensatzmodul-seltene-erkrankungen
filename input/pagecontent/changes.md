@@ -25,6 +25,7 @@ This page tracks the differences between versions, beginning with the difference
 
 #### Bug fixes
 
+- `fix` **Publisher QA errors removed:** heading levels on *Home*, *Profiles* and *Version history* no longer skip a level; the examples `mii-exa-seltene-condition-marfan-clinical`, `mii-exa-seltene-condition-cataract` and `mii-exa-seltene-symptom-cataract` carry distinct titles; the six HL7 stock scripts (`_genonce`, `_gencontinuous`, `_updatePublisher`) are gone from the repository root, `scripts/build-local.sh` builds with the pinned toolchain
 - `fix` **`HP:0001428` replaced by `HP:0001442`** (*Typified by somatic mosaicism*) in `mii-vs-seltene-hpo-inheritance-pattern`. HPO made `HP:0001428` obsolete and names `HP:0001442` as its replacement; HPO 20260623 on the MII terminology server no longer knows the old code
 - `fix` **Three non-existent SNOMED CT codes removed from the retired value set `mii-vs-seltene-genetic-basis`** (`268298002`, `718211000119104`, `429252008`). They raised an error in every build and were listed in the report of `mii-terminology-watch`. The value set stays retired and unused
 - `build` **LOINC 2.83 and HPO 20260623 pinned in the expansion manifest**, next to SNOMED CT. The newborn-screening value sets (LOINC filter) and the HPO value sets (`is-a`) change with the code system; the pin makes such a change a visible decision

@@ -3,12 +3,12 @@ Die Arbeiten der Kerndatensatzspezifikationen basieren, falls möglich, auf inte
 
 Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen für die Use Cases der Medizininformatik-Initative, werden nachfolgend in Form von FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der FHIR-Profile wird in textueller Form unterhalb der jeweiligen Profile erläutert.
 
-### Implementierungshinweis für krankheitsspezifische Codes
+## Implementierungshinweis für krankheitsspezifische Codes
 
 > **Hinweis:** Die technische Implementierung von Profilen für krankheitsspezifische Codes (inkl. relevanter Diagnosen, Symptome, Prozeduren, Medikationen etc.) kann beispielsweise als projektspezifische Spezifikation erfolgen und langfristig ins Modul Seltene Erkrankungen migriert werden. Dies ermöglicht eine flexible Anpassung an spezielle Anforderungen einzelner Projekte, während gleichzeitig eine spätere Standardisierung und Integration in das Kernmodul angestrebt wird.
 
 
-### Laborparameter: erben, nicht neu definieren
+## Laborparameter: erben, nicht neu definieren
 
 > **Festlegung (2026-09-04).** Dieses Modul definiert **keine** Laborprofile; die
 > Fallbeispiele führen deshalb blanke `Observation`-Ressourcen mit

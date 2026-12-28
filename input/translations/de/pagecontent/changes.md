@@ -25,6 +25,7 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 
 ### Fehlerbehebungen
 
+- `fix` **QA-Fehler des Publishers behoben:** die Überschriftenebenen auf *Startseite*, *Profile* und *Versionierung* überspringen keine Ebene mehr; die Beispiele `mii-exa-seltene-condition-marfan-clinical`, `mii-exa-seltene-condition-cataract` und `mii-exa-seltene-symptom-cataract` tragen unterscheidbare Titel; die sechs HL7-Standardskripte (`_genonce`, `_gencontinuous`, `_updatePublisher`) liegen nicht mehr im Wurzelverzeichnis, `scripts/build-local.sh` baut mit der festgelegten Werkzeugkette
 - `fix` **`HP:0001428` durch `HP:0001442` ersetzt** (*Typified by somatic mosaicism*) in `mii-vs-seltene-hpo-inheritance-pattern`. HPO hat `HP:0001428` obsolet gesetzt und nennt `HP:0001442` als Ersatz; HPO 20260623 auf dem MII-Terminologieserver kennt den alten Code nicht mehr
 - `fix` **Drei nicht existierende SNOMED-CT-Codes aus dem stillgelegten ValueSet `mii-vs-seltene-genetic-basis` entfernt** (`268298002`, `718211000119104`, `429252008`). Sie erzeugten in jedem Build einen Fehler und standen im Bericht von `mii-terminology-watch`. Das ValueSet bleibt retired und unbenutzt
 - `build` **LOINC 2.83 und HPO 20260623 im Expansions-Manifest gepinnt**, neben SNOMED CT. Die ValueSets des Neugeborenenscreenings (LOINC-Filter) und die HPO-ValueSets (`is-a`) ändern sich mit dem CodeSystem; der Pin macht eine solche Änderung zu einer sichtbaren Entscheidung
