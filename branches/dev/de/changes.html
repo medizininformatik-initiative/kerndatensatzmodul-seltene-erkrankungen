@@ -347,6 +347,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>
     <p><code class="language-plaintext highlighter-rouge">change</code> <strong>Lebensphase bei Diagnose ist jetzt Must Support</strong> in <code class="language-plaintext highlighter-rouge">mii-pr-seltene-clinical-diagnosis</code> und <code class="language-plaintext highlighter-rouge">mii-pr-seltene-genetic-diagnosis</code>. Das Basisprofil Diagnose lässt die fhir.de-Extension <code class="language-plaintext highlighter-rouge">lebensphase</code> an <code class="language-plaintext highlighter-rouge">onsetRange</code> zu, kennzeichnet sie aber nicht; das Logical Model führt <code class="language-plaintext highlighter-rouge">zeitpunktKlinischeDia</code> und <code class="language-plaintext highlighter-rouge">zeitpunktGenDia</code> als eigene Datenelemente, also verlangt das Modul jetzt ihre Unterstützung. Die Mappings beider Elemente im Logical Model zeigen auf die fhir.de-Extension statt auf die entfernte Modul-Extension <code class="language-plaintext highlighter-rouge">mii-ext-seltene-onset-age</code>; die klinischen Beispiele Marfan und CF tragen jetzt das Alter bei Diagnose. Bis Basis 2027.0.0-ballot lag der Slice an <code class="language-plaintext highlighter-rouge">onsetAge</code>, einem Kontext, den die fhir.de-Extension nicht zulässt; Basis 2027.0.0 hat ihn nach <code class="language-plaintext highlighter-rouge">onsetRange</code> verlegt (HDB-1075), Must Support und Mappings folgen. Die beiden Beispiele behalten das Alter und tragen deshalb keine Lebensphase, weil <code class="language-plaintext highlighter-rouge">onset[x]</code> je Instanz nur einen Typ hält</p>
   </li>
+  <li>
+    <table>
+      <tbody>
+        <tr>
+          <td><code class="language-plaintext highlighter-rouge">change</code> <strong>UML-Diagramm des Logical Models mit dem Logical Model abgeglichen</strong> (<a href="uml-diagrams.html">Datensatz</a>). Es deckt jetzt alle 88 Elemente ab (vorher 61); jedes Attribut trägt einen maschinenlesbaren Verweis auf sein Element im Logical Model, und <code class="language-plaintext highlighter-rouge">scripts/check-lm-uml.py</code> meldet Elemente, die im Diagramm fehlen. Im Einzelnen: Körpergröße und -gewicht kommen aus ISiK Vitalparameter (<code class="language-plaintext highlighter-rouge">ISiKKoerpergroesse</code>, <code class="language-plaintext highlighter-rouge">ISiKKoerpergewicht</code>) statt aus dem Modul Intensivmedizin; die Diagnose ist geteilt in klinische Diagnose (ICD-10-GM</td>
+          <td>ORPHA) und genetische Diagnose (OMIM</td>
+          <td>ORPHA, fehlende Penetranz), beide abgeleitet von der Basis-Diagnose; <code class="language-plaintext highlighter-rouge">MII_MolGen_Variante_SE</code> entfällt, weil es dieses Profil nicht gibt, die genetische Diagnose verweist auf die Variante des Moduls Molekulargenetischer Befundbericht; neu sind Registerteilnahme (ResearchSubject, mit Verweis auf Studie und Registerkatalog des Moduls Studie), prä-/perinatale Angaben, Funktionsfähigkeit nach ICF und Taillenumfang; ergänzt sind Anlass und Methode der Diagnosestellung an der Untersuchung, HPO-Status und -Version am Symptom, Dokumentationsdatum und Tod durch die SE in der Familienanamnese sowie Tod durch die SE und andere Todesursache beim Indexpatienten</td>
+        </tr>
+      </tbody>
+    </table>
+  </li>
 </ul>
 
 <h4 id="fehlerbehebungen">Fehlerbehebungen</h4>
@@ -564,7 +575,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 19:07:00 +0000">
+  <span title="2026-12-28 20:58:00 +0000">
     2026-12-28
   </span>
 
