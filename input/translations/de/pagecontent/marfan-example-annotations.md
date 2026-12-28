@@ -98,6 +98,16 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
    - **ICD-10-GM**: H26.9 "Katarakt, nicht näher bezeichnet"
    - **Status**: Operativ behandelt
 
+### Genetischer Befund
+Der Befund ist eine Instanz von `MII_PR_MolGen_Variante` (LOINC 69548-6 „Genetic variant assessment").
+
+1. **FBN1-Variante** (20.12.2024):
+   - **Gen**: FBN1 — LOINC 48018-6 = HGNC:3603
+   - **Ergebnis**: Variante vorhanden — LOINC LA9633-4 „Present"
+   - **DNA-Veränderung**: c.3217G>A — LOINC 48004-6 = `NM_000138.5:c.3217G>A` (HGVS)
+   - **Proteinveränderung**: p.Glu1073Lys — LOINC 48005-3 = `NP_000129.3:p.Glu1073Lys` (HGVS)
+   - **Interpretation**: Pathogen, krankheitsursächlich — `interpretation` POS und eine Anmerkung
+
 ### Prozeduren
 1. **Katarakt-Operation**:
    - **OPS-Code**: 5-144.5a "Extrakapsuläre Extraktion der Linse [ECCE]: Phakoemulsifikation: Mit Einführung einer kapselfixierten Hinterkammerlinse, monofokale Intraokularlinse"
@@ -153,15 +163,17 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile`
 deklarieren. Ressourcen ohne Eintrag verwenden bewusst die blanke
 FHIR-Basisressource: Dieses Modul profiliert, was für seltene Erkrankungen
-spezifisch ist, und verweist für den Rest auf die Nachbarmodule — Laborwerte
-gehören ins **Laborbefund**-Modul, Variantenbefunde in den
-**Molekulargenetischen Befund**. Keines von beiden ist eine Abhängigkeit dieses
-Moduls, und nichts hier erbt davon.
+spezifisch ist, und verweist für den Rest auf die Nachbarmodule. Laborwerte
+gehören ins **Laborbefund**-Modul, das keine Abhängigkeit dieses Moduls ist; die
+Labor-Observations hier sind deshalb unprofiliert. Variantenbefunde gehören in den
+**Molekulargenetischen Befund**, der eine Abhängigkeit ist: Die Varianten-Beispiele
+sind Instanzen seines Varianten-Profils.
 
 - **Klinische Diagnose**: `mii-pr-seltene-clinical-diagnosis`
 - **Genetische Diagnose**: `mii-pr-seltene-genetic-diagnosis`
 - **Therapieempfehlung, medikamentös** (Losartan): `mii-pr-seltene-therapieempfehlung`
 - **Therapieempfehlung, nicht-medikamentös**: `mii-pr-seltene-therapieempfehlung-nicht-medikamentoes`
+- **Variante** (FBN1): `MII_PR_MolGen_Variante` des Moduls Molekulargenetischer Befund
 - **Unprofilierte Basisressourcen**: Patient und das Transaktions-Bundle
 
 ### Ressourcen-Übersicht
@@ -190,6 +202,12 @@ Moduls, und nichts hier erbt davon.
 |--------------|-----|--------------|-------------------|---------|-------|
 | `mii-exa-seltene-condition-marfan-genetic` | Condition | Marfan-Syndrom | 15.12.2024 | Q87.4 | 558 |
 | `mii-exa-seltene-condition-cataract` | Condition | Katarakt bilateral | 15.10.2024 | H26.9 | - |
+
+#### Genetischer Befund
+
+| Ressource ID | Typ | Gen | Befund | Datum | Interpretation |
+|--------------|-----|-----|--------|-------|----------------|
+| `mii-exa-seltene-variant-fbn1-001` | Observation (`MII_PR_MolGen_Variante`) | FBN1 (HGNC:3603) | Vorhanden (LA9633-4), `NM_000138.5:c.3217G>A`, `NP_000129.3:p.Glu1073Lys` | 20.12.2024 | Pathogen, krankheitsursächlich (POS) |
 
 #### Prozeduren
 

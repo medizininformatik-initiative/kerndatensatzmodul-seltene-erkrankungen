@@ -70,16 +70,20 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
    - **Onset**: Neonatal
 
 ### Genetische Befunde
+Beide Befunde sind Instanzen von `MII_PR_MolGen_Variante` (LOINC 69548-6 „Genetic variant assessment").
+
 1. **SMN1-Gen Deletion**:
-   - **Gen**: SMN1 (OMIM: 600354, HGNC: HGNC:11117)
-   - **Variante**: Homozygote Deletion
-   - **Kopienanzahl**: 0
-   - **Interpretation**: Pathologisch, krankheitsursächlich
+   - **Gen**: SMN1 (OMIM: 600354) — LOINC 48018-6 = HGNC:11117
+   - **Ergebnis**: Variante vorhanden — LOINC LA9633-4 „Present"
+   - **Variante**: Homozygote Deletion — Zygotie, LOINC 53034-5 = LA6705-3 „Homozygous"
+   - **Kopienanzahl**: 0 — LOINC 82155-3
+   - **Referenz-Assembly**: GRCh38 — LOINC 62374-4 = LA26806-2
+   - **Interpretation**: Pathologisch, krankheitsursächlich — `interpretation` POS und eine Anmerkung
 
 2. **SMN2-Gen Kopienanzahl**:
-   - **Gen**: SMN2 (OMIM: 601627, HGNC: HGNC:11118)
-   - **Kopienanzahl**: 2
-   - **Interpretation**: Modifikator des Phänotyps
+   - **Gen**: SMN2 (OMIM: 601627) — LOINC 48018-6 = HGNC:11118
+   - **Kopienanzahl**: 2 — LOINC 82155-3
+   - **Interpretation**: Modifikator des Phänotyps — als Anmerkung
 
 ### Prozeduren
 1. **Gentherapie**:
@@ -124,17 +128,19 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile`
 deklarieren. Ressourcen ohne Eintrag verwenden bewusst die blanke
 FHIR-Basisressource: Dieses Modul profiliert, was für seltene Erkrankungen
-spezifisch ist, und verweist für den Rest auf die Nachbarmodule — Laborwerte
-gehören ins **Laborbefund**-Modul, Variantenbefunde in den
-**Molekulargenetischen Befund**. Keines von beiden ist eine Abhängigkeit dieses
-Moduls, und nichts hier erbt davon.
+spezifisch ist, und verweist für den Rest auf die Nachbarmodule. Laborwerte
+gehören ins **Laborbefund**-Modul, das keine Abhängigkeit dieses Moduls ist; die
+Labor-Observations hier sind deshalb unprofiliert. Variantenbefunde gehören in den
+**Molekulargenetischen Befund**, der eine Abhängigkeit ist: Die Varianten-Beispiele
+sind Instanzen seines Varianten-Profils.
 
 - **Klinische Diagnose** (Verdacht, klinisch): `mii-pr-seltene-clinical-diagnosis`
 - **Genetische Diagnose** (bestätigt, ausgeschlossen): `mii-pr-seltene-genetic-diagnosis`
 - **Therapieempfehlung, medikamentös** (Gentherapie): `mii-pr-seltene-therapieempfehlung`
 - **Therapieempfehlung, nicht-medikamentös** (Physiotherapie): `mii-pr-seltene-therapieempfehlung-nicht-medikamentoes`
 - **Durchgeführte Therapie** (NARSE): `mii-pr-seltene-therapie-durchgefuehrt`
-- **Unprofilierte Basisressourcen**: Patient, die Labor- und Varianten-Observations,
+- **Variante** (SMN1, SMN2): `MII_PR_MolGen_Variante` des Moduls Molekulargenetischer Befund
+- **Unprofilierte Basisressourcen**: Patient, die Labor-Observations,
   die MolGen-DiagnosticReports und das Transaktions-Bundle
 
 ### Ressourcen-Übersicht
@@ -159,8 +165,8 @@ Moduls, und nichts hier erbt davon.
 | Ressource ID | Typ | Test/Gen | Befund | Datum | Interpretation |
 |--------------|-----|----------|---------|-------|----------------|
 | `mii-exa-seltene-observation-sma-screening` | Observation | SMA Neugeborenenscreening (LOINC: 92005-8) | SMN1 Exon 7 nicht nachweisbar | 18.07.2024 | Positiv für SMA |
-| `mii-exa-seltene-variant-smn1-001` | Observation | SMN1 (HGNC:11117) - Konfirmatorisch | 0 Kopien (Deletion) | 26.07.2024 | Pathologisch, krankheitsursächlich |
-| `mii-exa-seltene-variant-smn2-001` | Observation | SMN2 (HGNC:11118) - Konfirmatorisch | 2 Kopien | 26.07.2024 | Phänotyp-Modifikator |
+| `mii-exa-seltene-variant-smn1-001` | Observation (`MII_PR_MolGen_Variante`) | SMN1 (HGNC:11117) - Konfirmatorisch | Vorhanden (LA9633-4), homozygot (LA6705-3), 0 Kopien (LOINC 82155-3) | 26.07.2024 | Pathologisch, krankheitsursächlich (POS) |
+| `mii-exa-seltene-variant-smn2-001` | Observation (`MII_PR_MolGen_Variante`) | SMN2 (HGNC:11118) - Konfirmatorisch | 2 Kopien (LOINC 82155-3) | 26.07.2024 | Phänotyp-Modifikator |
 
 #### Behandlung
 
