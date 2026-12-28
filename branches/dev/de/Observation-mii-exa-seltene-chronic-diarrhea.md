@@ -1,9 +1,5 @@
 # Chronische Diarrhoe - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Chronische Diarrhoe - HPO-kodiert**
-
 ## Beispiel Observation: Chronische Diarrhoe - HPO-kodiert
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
+Profil: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
 
 **status**: Final
 

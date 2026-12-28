@@ -1,9 +1,5 @@
 # Ehlers-Danlos-Syndrom - Ausgeschlossen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Ehlers-Danlos-Syndrom - Ausgeschlossen**
-
 ## Example Condition: Ehlers-Danlos-Syndrom - Ausgeschlossen
 
 -------

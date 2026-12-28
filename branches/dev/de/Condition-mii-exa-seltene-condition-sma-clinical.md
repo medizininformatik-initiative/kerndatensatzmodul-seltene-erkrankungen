@@ -1,9 +1,5 @@
 # SMA Klinische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **SMA Klinische Diagnose**
-
 ## Beispiel Condition: SMA Klinische Diagnose
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
 
 **Condition Asserted Date**: 2024-07-22
 

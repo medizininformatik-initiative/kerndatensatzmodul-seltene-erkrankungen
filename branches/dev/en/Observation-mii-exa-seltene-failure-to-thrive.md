@@ -1,9 +1,5 @@
 # Gedeihstörung - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Gedeihstörung - HPO-kodiert**
-
 ## Example Observation: Gedeihstörung - HPO-kodiert
 
 -------

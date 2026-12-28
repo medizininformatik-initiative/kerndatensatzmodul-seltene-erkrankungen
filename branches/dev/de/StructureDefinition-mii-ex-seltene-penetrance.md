@@ -1,17 +1,6 @@
 # MII EX SE Penetrance - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX SE Penetrance**
-
 ## Extension: MII EX SE Penetrance 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-penetrance | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_EX_Seltene_Penetrance |
-
-Extension to capture the penetrance of genetic variants associated with a rare disease
 
 **Context of Use**
 
@@ -30,7 +19,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
-*  [AlleAll](#tabs-all) 
+*  [Alle](#tabs-all) 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -42,11 +31,7 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
-** Summary **
-
-Simple Extension with the type CodeableConcept, Quantity: Extension to capture the penetrance of genetic variants associated with a rare disease
-
- **Differential-AnsichtDifferential View** 
+ **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -59,10 +44,6 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
-
-** Summary **
-
-Simple Extension with the type CodeableConcept, Quantity: Extension to capture the penetrance of genetic variants associated with a rare disease
 
  
 
@@ -97,6 +78,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-selte
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -176,7 +158,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-selte
   "title" : "MII EX SE Penetrance",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

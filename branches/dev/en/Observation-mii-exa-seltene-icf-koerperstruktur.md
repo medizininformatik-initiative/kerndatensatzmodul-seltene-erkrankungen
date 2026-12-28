@@ -1,9 +1,5 @@
 # ICF example — body structure (chapter s), three qualifiers - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **ICF example — body structure (chapter s), three qualifiers**
-
 ## Example Observation: ICF example — body structure (chapter s), three qualifiers
 
 -------

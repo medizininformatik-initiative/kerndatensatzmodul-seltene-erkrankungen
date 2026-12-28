@@ -1,18 +1,6 @@
 # MII Profile SE Clinical Impression - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Profile SE Clinical Impression**
-
 ## Ressourcenprofil: MII Profile SE Clinical Impression 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_Seltene_ClinicalImpression |
-
- 
-Profile for clinical impressions in the context of rare diseases. This profile captures clinical assessments and suspected diagnoses based on phenotypic findings and symptoms. 
 
 Dieses Profil beschreibt die klinische Bewertung und Dokumentation interdisziplinärer Untersuchungen im Rahmen der Diagnostik seltener Erkrankungen. Es ermöglicht die strukturierte Erfassung klinischer Eindrücke, Befunde und Behandlungsempfehlungen.
 
@@ -71,8 +59,8 @@ Beispielinstanzen sind auf der Profilseite im Abschnitt „Examples" verlinkt.
 
 **Usages:**
 
-* Examples for this Profile: [ClinicalImpression/mii-exa-seltene-clinical-impression-erstvorstellung](ClinicalImpression-mii-exa-seltene-clinical-impression-erstvorstellung.md), [ClinicalImpression/mii-exa-seltene-clinical-impression-nachsorge](ClinicalImpression-mii-exa-seltene-clinical-impression-nachsorge.md) and [ClinicalImpression/mii-exa-seltene-clinical-impression-seltene-assessment](ClinicalImpression-mii-exa-seltene-clinical-impression-seltene-assessment.md)
-* CapabilityStatements using this Profile: [MII CPS Seltene Erkrankungen CapabilityStatement](CapabilityStatement-mii-cps-seltene-capabilitystatement.md)
+* Examples for this Profil: [ClinicalImpression/mii-exa-seltene-clinical-impression-erstvorstellung](ClinicalImpression-mii-exa-seltene-clinical-impression-erstvorstellung.md), [ClinicalImpression/mii-exa-seltene-clinical-impression-nachsorge](ClinicalImpression-mii-exa-seltene-clinical-impression-nachsorge.md) and [ClinicalImpression/mii-exa-seltene-clinical-impression-seltene-assessment](ClinicalImpression-mii-exa-seltene-clinical-impression-seltene-assessment.md)
+* CapabilityStatements using this Profil: [MII CPS Seltene Erkrankungen CapabilityStatement](CapabilityStatement-mii-cps-seltene-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.seltene|current/StructureDefinition/StructureDefinition-mii-pr-seltene-clinical-impression.json)
 
@@ -100,16 +88,6 @@ Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/cl
 
 Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/clinicalimpression.html) 
 
-** Summary **
-
-Must-Support: 17 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ClinicalImpression.effective[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -129,16 +107,6 @@ Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/cl
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ClinicalImpression](http://hl7.org/fhir/R4/clinicalimpression.html) 
-
-** Summary **
-
-Must-Support: 17 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ClinicalImpression.effective[x]
 
  
 
@@ -173,6 +141,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -252,7 +221,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
   "title" : "MII Profile SE Clinical Impression",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

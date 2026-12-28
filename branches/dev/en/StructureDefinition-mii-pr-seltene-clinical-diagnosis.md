@@ -1,18 +1,6 @@
 # MII PR SE Clinical Diagnosis - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR SE Clinical Diagnosis**
-
 ## Resource Profile: MII PR SE Clinical Diagnosis 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-26 | *Computable Name*:MII_PR_Seltene_ClinicalDiagnosis |
-
- 
-Profile for clinical diagnosis of rare diseases with HPO phenotype codes. This profile is used for clinically diagnosed rare diseases based on phenotypic presentation. 
 
 This profile describes a clinically established diagnosis of a rare disease. It is used when the diagnosis is based on clinical findings and phenotypic features.
 
@@ -29,7 +17,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -158,7 +146,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-cl
   "title" : "MII PR SE Clinical Diagnosis",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -364,21 +352,21 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-cl
       }]
     },
     {
-      "id" : "Condition.onset[x]:onsetAge",
+      "id" : "Condition.onset[x]:onsetRange",
       "path" : "Condition.onset[x]",
-      "sliceName" : "onsetAge",
+      "sliceName" : "onsetRange",
       "type" : [{
-        "code" : "Age"
+        "code" : "Range"
       }]
     },
     {
-      "id" : "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn",
       "path" : "Condition.onset[x].extension",
       "sliceName" : "Lebensphase-Beginn",
       "mustSupport" : true
     },
     {
-      "id" : "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x]",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x]",
       "path" : "Condition.onset[x].extension.value[x]",
       "mapping" : [{
         "identity" : "SE-LogicalModel",

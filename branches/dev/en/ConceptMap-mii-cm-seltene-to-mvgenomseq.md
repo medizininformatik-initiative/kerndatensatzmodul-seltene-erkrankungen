@@ -1,18 +1,6 @@
 # MII CM Seltene Erkrankungen zu Modellvorhaben Genomsequenzierung (KDK) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Seltene Erkrankungen zu Modellvorhaben Genomsequenzierung (KDK)**
-
 ## ConceptMap: MII CM Seltene Erkrankungen zu Modellvorhaben Genomsequenzierung (KDK) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ConceptMap/mii-cm-seltene-to-mvgenomseq | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-26 | *Computable Name*:MII_CM_Seltene_To_MVGenomSeq |
-
- 
-Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinischen Datenkranzes (KDK) Seltene Erkrankungen des Modellvorhabens Genomsequenzierung nach § 64e SGB V, BfArM-Schema v2.3 (Teile case, plan, followUp). Richtung MII-Profil zu KDK-Feld. metaData gehört zu den Modulen Person und Consent, molecular zum Modul Molekulargenetischer Befundbericht; beide sind hier nicht enthalten. 
 
 
 
@@ -69,8 +57,6 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
     }]
   }],
   "purpose" : "Erleichtert Datenintegrationszentren den Aufbau harmonisierbarer ETL-Strecken vom MII-Kerndatensatz zur KDK-Einreichung im Modellvorhaben Genomsequenzierung.",
-  "sourceUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene",
-  "targetUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq",
   "group" : [{
     "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment",
     "sourceVersion" : "2027.0.0-ballot",
@@ -80,7 +66,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.code.coding.code",
       "display" : "HPO-Term",
       "target" : [{
-        "code" : "case.diagnosisRd.phenotypes.code",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.phenotypes.code",
         "display" : "Phänotyp [Fall]",
         "equivalence" : "equivalent",
         "comment" : "Nur beobachtete Merkmale melden; als ausgeschlossen dokumentierte [component:status = Absent] gehören nicht in den KDK."
@@ -90,7 +76,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.code.coding.version",
       "display" : "HPO-Version",
       "target" : [{
-        "code" : "case.diagnosisRd.phenotypes.version",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.phenotypes.version",
         "display" : "Phänotyp-Version",
         "equivalence" : "equivalent",
         "comment" : "Im KDK Pflicht. Ohne Version im Quelldatum muss das DIZ die verwendete HPO-Version ergänzen."
@@ -100,7 +86,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.code.coding.system",
       "display" : "HPO-System",
       "target" : [{
-        "code" : "case.diagnosisRd.phenotypes.system",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.phenotypes.system",
         "display" : "Phänotyp-System",
         "equivalence" : "equivalent"
       }]
@@ -109,16 +95,16 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.code.coding.display",
       "display" : "HPO-Anzeigetext",
       "target" : [{
-        "code" : "case.diagnosisRd.phenotypes.display",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.phenotypes.display",
         "display" : "Phänotyp-Anzeigetext",
         "equivalence" : "equivalent"
       }]
     },
     {
-      "code" : "Observation.note.text",
+      "code" : "Observation.note",
       "display" : "Anmerkung",
       "target" : [{
-        "code" : "case.diagnosisRd.phenotypes.text",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.phenotypes.text",
         "display" : "Klinische Beschreibung",
         "equivalence" : "inexact",
         "comment" : "Freitext; nur übernehmen, wenn die Anmerkung den Phänotyp beschreibt."
@@ -128,7 +114,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.code.coding.code",
       "display" : "HPO-Term",
       "target" : [{
-        "code" : "followUp.followUpRds.phenotypes.code",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.phenotypes.code",
         "display" : "Phänotyp [Verlauf]",
         "equivalence" : "equivalent",
         "comment" : "Verlaufsmeldung: Phänotypen zum Zeitpunkt followUpDate."
@@ -138,7 +124,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.code.coding.version",
       "display" : "HPO-Version",
       "target" : [{
-        "code" : "followUp.followUpRds.phenotypes.version",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.phenotypes.version",
         "display" : "Phänotyp-Version",
         "equivalence" : "equivalent"
       }]
@@ -147,7 +133,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.code.coding.system",
       "display" : "HPO-System",
       "target" : [{
-        "code" : "followUp.followUpRds.phenotypes.system",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.phenotypes.system",
         "display" : "Phänotyp-System",
         "equivalence" : "equivalent"
       }]
@@ -156,16 +142,16 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.code.coding.display",
       "display" : "HPO-Anzeigetext",
       "target" : [{
-        "code" : "followUp.followUpRds.phenotypes.display",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.phenotypes.display",
         "display" : "Phänotyp-Anzeigetext",
         "equivalence" : "equivalent"
       }]
     },
     {
-      "code" : "Observation.note.text",
+      "code" : "Observation.note",
       "display" : "Anmerkung",
       "target" : [{
-        "code" : "followUp.followUpRds.phenotypes.text",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.phenotypes.text",
         "display" : "Klinische Beschreibung",
         "equivalence" : "inexact",
         "comment" : "Freitext; nur übernehmen, wenn die Anmerkung den Phänotyp beschreibt."
@@ -175,7 +161,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.effective[x]",
       "display" : "Erhebungszeitpunkt",
       "target" : [{
-        "code" : "followUp.followUpRds.followUpDate",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.followUpDate",
         "display" : "Datum der Verlaufsmeldung",
         "equivalence" : "relatedto",
         "comment" : "Datum der Verlaufserhebung; bei mehreren Beobachtungen eines Termins deren gemeinsames Datum."
@@ -185,7 +171,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Observation.component:status.value[x]",
       "display" : "Status Present/Absent",
       "target" : [{
-        "code" : "followUp.followUpRds.phenotypes.change",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.phenotypes.change",
         "display" : "Veränderung",
         "equivalence" : "relatedto",
         "comment" : "Abgeleitet aus dem Vergleich zweier Erhebungen: neu beobachtet = newlyAdded, Present zu Absent = noLongerObserved, unverändert = unchanged. improved/degraded nur über component:severity ableitbar."
@@ -198,10 +184,10 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
     "target" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq",
     "targetVersion" : "2027.0.0-ballot",
     "element" : [{
-      "code" : "Condition.code.coding:hpoCoding.code",
+      "code" : "Condition.code.coding:hpo.code",
       "display" : "HPO-Term",
       "target" : [{
-        "code" : "case.diagnosisRd.phenotypes.code",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.phenotypes.code",
         "display" : "Phänotyp [Fall]",
         "equivalence" : "equivalent",
         "comment" : "Symptome mit HPO-Kodierung zählen als Phänotypen."
@@ -211,7 +197,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.onset[x]:onsetDateTime",
       "display" : "Beginn",
       "target" : [{
-        "code" : "case.diagnosisRd.symptomOnsetDate",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.symptomOnsetDate",
         "display" : "Beginn der Symptome",
         "equivalence" : "wider",
         "comment" : "Frühester Beginn über alle Symptome des Falls, auf JJJJ-MM gekürzt."
@@ -221,7 +207,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.onset[x]:onsetPeriod.start",
       "display" : "Beginn [Zeitraum]",
       "target" : [{
-        "code" : "case.diagnosisRd.symptomOnsetDate",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.symptomOnsetDate",
         "display" : "Beginn der Symptome",
         "equivalence" : "wider",
         "comment" : "Wie onsetDateTime; bei Zeitraum dessen Beginn."
@@ -237,7 +223,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.code.coding:orphanet",
       "display" : "ORPHAcode",
       "target" : [{
-        "code" : "case.diagnosisRd.noMatchingCodeExists",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.noMatchingCodeExists",
         "display" : "Kein passender Code",
         "equivalence" : "relatedto",
         "comment" : "true, wenn für die Erkrankung kein spezifischer ORPHAcode existiert und ein unspezifischer gesetzt wurde."
@@ -247,7 +233,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.code.coding:icd10-gm",
       "display" : "ICD-10-GM",
       "target" : [{
-        "code" : "case.diagnosisRd.diagnoses",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.diagnoses",
         "display" : "Diagnosen",
         "equivalence" : "equivalent",
         "comment" : "Im KDK Pflicht mit code, system, version."
@@ -257,7 +243,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.code.coding:orphanet",
       "display" : "ORPHAcode",
       "target" : [{
-        "code" : "case.diagnosisRd.diagnoses",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.diagnoses",
         "display" : "Diagnosen",
         "equivalence" : "equivalent",
         "comment" : "Im KDK Pflicht."
@@ -267,7 +253,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.code.coding:alpha-id",
       "display" : "Alpha-ID",
       "target" : [{
-        "code" : "case.diagnosisRd.diagnoses",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.diagnoses",
         "display" : "Diagnosen",
         "equivalence" : "equivalent",
         "comment" : "Im KDK Pflicht. Slice aus dem Basisprofil Diagnose."
@@ -277,7 +263,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.verificationStatus",
       "display" : "Verifikationsstatus",
       "target" : [{
-        "code" : "followUp.followUpRds.diagnosisEstablished",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.diagnosisEstablished",
         "display" : "Diagnose gesichert",
         "equivalence" : "relatedto",
         "comment" : "confirmed = true, sonst false."
@@ -293,7 +279,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.code.coding:orphanet",
       "display" : "ORPHAcode",
       "target" : [{
-        "code" : "case.diagnosisRd.noMatchingCodeExists",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.noMatchingCodeExists",
         "display" : "Kein passender Code",
         "equivalence" : "relatedto",
         "comment" : "true, wenn für die Erkrankung kein spezifischer ORPHAcode existiert und ein unspezifischer gesetzt wurde."
@@ -303,7 +289,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.code.coding:icd10-gm",
       "display" : "ICD-10-GM",
       "target" : [{
-        "code" : "case.diagnosisRd.diagnoses",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.diagnoses",
         "display" : "Diagnosen",
         "equivalence" : "equivalent",
         "comment" : "Im KDK Pflicht mit code, system, version."
@@ -313,7 +299,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.code.coding:orphanet",
       "display" : "ORPHAcode",
       "target" : [{
-        "code" : "case.diagnosisRd.diagnoses",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.diagnoses",
         "display" : "Diagnosen",
         "equivalence" : "equivalent",
         "comment" : "Im KDK Pflicht."
@@ -323,7 +309,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.code.coding:alpha-id",
       "display" : "Alpha-ID",
       "target" : [{
-        "code" : "case.diagnosisRd.diagnoses",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.diagnoses",
         "display" : "Diagnosen",
         "equivalence" : "equivalent",
         "comment" : "Im KDK Pflicht. Slice aus dem Basisprofil Diagnose."
@@ -333,7 +319,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.verificationStatus",
       "display" : "Verifikationsstatus",
       "target" : [{
-        "code" : "case.diagnosisRd.diagnosticAssessment",
+        "code" : "SelteneMVGenomSeq.case.diagnosisRd.diagnosticAssessment",
         "display" : "Bewertung der genetischen Diagnostik",
         "equivalence" : "relatedto",
         "comment" : "confirmed = confirmedGeneticDiagnosis, provisional oder differential = suspectedGeneticDiagnosis. partialGeneticDiagnosis und furtherGeneticDiagnosticRecommended sind aus dem Status nicht ableitbar."
@@ -343,7 +329,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "Condition.verificationStatus",
       "display" : "Verifikationsstatus",
       "target" : [{
-        "code" : "followUp.followUpRds.diagnosisEstablished",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.diagnosisEstablished",
         "display" : "Diagnose gesichert",
         "equivalence" : "relatedto",
         "comment" : "confirmed = true, sonst false."
@@ -359,7 +345,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ClinicalImpression.summary",
       "display" : "Zusammenfassung",
       "target" : [{
-        "code" : "followUp.followUpRds.diseaseProgression",
+        "code" : "SelteneMVGenomSeq.followUp.followUpRds.diseaseProgression",
         "display" : "Krankheitsverlauf",
         "equivalence" : "inexact",
         "comment" : "Freitext der Verlaufsbeurteilung."
@@ -375,7 +361,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "CarePlan.created",
       "display" : "Erstellungsdatum",
       "target" : [{
-        "code" : "plan.carePlanRd.molecularBoardDecisionDate",
+        "code" : "SelteneMVGenomSeq.plan.carePlanRd.molecularBoardDecisionDate",
         "display" : "Datum der Fallkonferenz",
         "equivalence" : "relatedto",
         "comment" : "Das Modul führt das Datum des Beschlusses als Erstellungsdatum des Plans."
@@ -385,7 +371,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "CarePlan.activity:MedikamentoesTherapie",
       "display" : "Medikamentöse Therapieempfehlung",
       "target" : [{
-        "code" : "plan.carePlanRd.therapyRecommended",
+        "code" : "SelteneMVGenomSeq.plan.carePlanRd.therapyRecommended",
         "display" : "Therapie empfohlen",
         "equivalence" : "relatedto",
         "comment" : "true, sobald der Plan mindestens eine Therapieempfehlung mit MVGenomSeq-Therapiestrategie enthält. Empfehlungen zu Beratung, Reevaluation oder Versorgung tragen keine Strategie und zählen nicht."
@@ -395,7 +381,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "CarePlan.activity:NichtMedikamentoesTherapie",
       "display" : "Nicht-medikamentöse Therapieempfehlung",
       "target" : [{
-        "code" : "plan.carePlanRd.therapyRecommended",
+        "code" : "SelteneMVGenomSeq.plan.carePlanRd.therapyRecommended",
         "display" : "Therapie empfohlen",
         "equivalence" : "relatedto",
         "comment" : "Nur Empfehlungen mit category:MVGenomSeqTherapieStrategie; siehe MedikamentoesTherapie."
@@ -405,7 +391,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "CarePlan.activity:NichtMedikamentoesTherapie",
       "display" : "Nicht-medikamentöse Therapieempfehlung",
       "target" : [{
-        "code" : "plan.carePlanRd.counsellingRecommended",
+        "code" : "SelteneMVGenomSeq.plan.carePlanRd.counsellingRecommended",
         "display" : "Humangenetische Beratung empfohlen",
         "equivalence" : "relatedto",
         "comment" : "true, wenn eine referenzierte Empfehlung code = SNOMED 79841006 Genetic counseling oder ein Unterkonzept trägt."
@@ -415,7 +401,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "CarePlan.activity:NichtMedikamentoesTherapie",
       "display" : "Nicht-medikamentöse Therapieempfehlung",
       "target" : [{
-        "code" : "plan.carePlanRd.reEvaluationRecommended",
+        "code" : "SelteneMVGenomSeq.plan.carePlanRd.reEvaluationRecommended",
         "display" : "Reevaluation empfohlen",
         "equivalence" : "relatedto",
         "comment" : "true, wenn eine referenzierte Empfehlung eine Reevaluation empfiehlt. SNOMED hat dafür kein spezifisches Konzept; Vorschlag SNOMED 386053000 Evaluation procedure mit code.text."
@@ -425,7 +411,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "CarePlan.activity:NichtMedikamentoesTherapie",
       "display" : "Nicht-medikamentöse Therapieempfehlung",
       "target" : [{
-        "code" : "plan.carePlanRd.clinicalManagementRecommended",
+        "code" : "SelteneMVGenomSeq.plan.carePlanRd.clinicalManagementRecommended",
         "display" : "Klinisches Management empfohlen",
         "equivalence" : "relatedto",
         "comment" : "true, wenn eine referenzierte Empfehlung eine Überweisung oder Anbindung empfiehlt, code = SNOMED 3457005 Patient referral oder ein Unterkonzept."
@@ -435,7 +421,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "CarePlan.activity:Studieneinschlussempfehlung",
       "display" : "Studieneinschlussempfehlung",
       "target" : [{
-        "code" : "plan.carePlanRd.studyRecommended",
+        "code" : "SelteneMVGenomSeq.plan.carePlanRd.studyRecommended",
         "display" : "Studie empfohlen",
         "equivalence" : "relatedto",
         "comment" : "true, sobald der Plan eine Studieneinschlussempfehlung enthält."
@@ -451,7 +437,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "MedicationRequest.id",
       "display" : "Ressourcen-Id",
       "target" : [{
-        "code" : "plan.recommendedTherapies.identifier",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.identifier",
         "display" : "Kennung der Empfehlung",
         "equivalence" : "relatedto",
         "comment" : "Beliebige stabile Kennung; die Ressourcen-Id genügt."
@@ -461,7 +447,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "MedicationRequest.category:MVGenomSeqTherapieTyp",
       "display" : "Therapietyp",
       "target" : [{
-        "code" : "plan.recommendedTherapies.type",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.type",
         "display" : "Therapietyp",
         "equivalence" : "equivalent",
         "comment" : "Codes über mii-cm-seltene-therapieempfehlung-to-mvgenomseq übersetzen."
@@ -471,7 +457,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "MedicationRequest.category:MVGenomSeqTherapieStrategie",
       "display" : "Therapiestrategie",
       "target" : [{
-        "code" : "plan.recommendedTherapies.strategy",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.strategy",
         "display" : "Therapiestrategie",
         "equivalence" : "equivalent",
         "comment" : "Codes über mii-cm-seltene-therapieempfehlung-to-mvgenomseq übersetzen [gene-therapy = genetic]."
@@ -487,7 +473,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ServiceRequest.id",
       "display" : "Ressourcen-Id",
       "target" : [{
-        "code" : "plan.recommendedTherapies.identifier",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.identifier",
         "display" : "Kennung der Empfehlung",
         "equivalence" : "relatedto",
         "comment" : "Nur Empfehlungen mit category:MVGenomSeqTherapieStrategie werden zu recommendedTherapies; Beratung, Reevaluation und Versorgung gehen in carePlanRd."
@@ -497,7 +483,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ServiceRequest.category:MVGenomSeqTherapieTyp",
       "display" : "Therapietyp",
       "target" : [{
-        "code" : "plan.recommendedTherapies.type",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.type",
         "display" : "Therapietyp",
         "equivalence" : "equivalent",
         "comment" : "Codes über mii-cm-seltene-therapieempfehlung-to-mvgenomseq übersetzen."
@@ -507,7 +493,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ServiceRequest.category:MVGenomSeqTherapieStrategie",
       "display" : "Therapiestrategie",
       "target" : [{
-        "code" : "plan.recommendedTherapies.strategy",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.strategy",
         "display" : "Therapiestrategie",
         "equivalence" : "equivalent",
         "comment" : "Codes über mii-cm-seltene-therapieempfehlung-to-mvgenomseq übersetzen [early-detection = earlyDetection]."
@@ -517,7 +503,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ServiceRequest.code.text",
       "display" : "Freitext der Maßnahme",
       "target" : [{
-        "code" : "plan.recommendedTherapies.strategyOther",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.strategyOther",
         "display" : "Freitext Strategie",
         "equivalence" : "inexact",
         "comment" : "Nur bei strategy = other."
@@ -533,7 +519,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "RequestGroup.id",
       "display" : "Ressourcen-Id",
       "target" : [{
-        "code" : "plan.recommendedTherapies.identifier",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.identifier",
         "display" : "Kennung der Empfehlung",
         "equivalence" : "relatedto",
         "comment" : "Die Kombination ist eine Empfehlung mit strategy = combination."
@@ -543,7 +529,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "RequestGroup.action.resource",
       "display" : "Bestandteile der Kombination",
       "target" : [{
-        "code" : "plan.recommendedTherapies.strategyCombination",
+        "code" : "SelteneMVGenomSeq.plan.recommendedTherapies.strategyCombination",
         "display" : "Freitext Kombination",
         "equivalence" : "inexact",
         "comment" : "Freitext aus den referenzierten Einzelempfehlungen zusammensetzen."
@@ -559,7 +545,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ServiceRequest.id",
       "display" : "Ressourcen-Id",
       "target" : [{
-        "code" : "plan.recommendedStudies.identifier",
+        "code" : "SelteneMVGenomSeq.plan.recommendedStudies.identifier",
         "display" : "Kennung der Empfehlung",
         "equivalence" : "relatedto"
       }]
@@ -568,7 +554,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ServiceRequest.supportingInfo:Studie",
       "display" : "Referenzierte Studie",
       "target" : [{
-        "code" : "plan.recommendedStudies.id",
+        "code" : "SelteneMVGenomSeq.plan.recommendedStudies.id",
         "display" : "Kennung der Studie im Register",
         "equivalence" : "relatedto",
         "comment" : "ResearchStudy.identifier der referenzierten Studie."
@@ -578,7 +564,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ServiceRequest.supportingInfo:Studie",
       "display" : "Referenzierte Studie",
       "target" : [{
-        "code" : "plan.recommendedStudies.register",
+        "code" : "SelteneMVGenomSeq.plan.recommendedStudies.register",
         "display" : "Studienregister",
         "equivalence" : "relatedto",
         "comment" : "Aus dem identifier.system der Studie ableiten [NCT, DRKS, EU CT]; unbekannte Studie = yesButStudyIsUnknown."
@@ -588,7 +574,7 @@ Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinisc
       "code" : "ServiceRequest.supportingInfo:Studie",
       "display" : "Referenzierte Studie",
       "target" : [{
-        "code" : "plan.recommendedStudies.name",
+        "code" : "SelteneMVGenomSeq.plan.recommendedStudies.name",
         "display" : "Name der Studie",
         "equivalence" : "relatedto",
         "comment" : "ResearchStudy.title der referenzierten Studie."

@@ -1,8 +1,5 @@
 # MII ImplementationGuide Resource - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **MII ImplementationGuide Resource**
-
 ## MII ImplementationGuide Resource
 
 This ImplementationGuide resource defines the technical details of this publication, including dependencies and publishing parameters.
@@ -17,6 +14,10 @@ This is an R4 IG. None of the features it uses are changed in R4B, so it can be 
 ### IG Dependencies
 
 This IG contains the following dependencies on other IGs.
+
+
+
+
 
 
 
@@ -62,6 +63,11 @@ This publication includes IP covered under the following statements.
 * [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [ERNEuroNMDRegistry](Library-mii-exa-seltene-register-katalog-euro-nmd.md), [MII_CM_Seltene_Therapieempfehlung_To_MVGenomSeq](ConceptMap-mii-cm-seltene-therapieempfehlung-to-mvgenomseq.md)... Show 68 more, [MII_CM_Seltene_To_MVGenomSeq](ConceptMap-mii-cm-seltene-to-mvgenomseq.md), [MII_CPS_Seltene_CapabilityStatement](CapabilityStatement-mii-cps-seltene-capabilitystatement.md), [MII_CS_Seltene_Empfehlung_StatusBegruendung](CodeSystem-mii-cs-seltene-empfehlung-status-begruendung.md), [MII_CS_Seltene_HPO_ChangeStatus](CodeSystem-mii-cs-seltene-hpo-change-status.md), [MII_CS_Seltene_ICFBeurteilungsmerkmal](CodeSystem-mii-cs-seltene-icf-beurteilungsmerkmal.md), [MII_CS_Seltene_NARSE_Therapietyp](CodeSystem-mii-cs-seltene-narse-therapietyp.md), [MII_CS_Seltene_TherapieempfehlungStrategie](CodeSystem-mii-cs-seltene-therapieempfehlung-strategie.md), [MII_CS_Seltene_TherapieempfehlungTyp](CodeSystem-mii-cs-seltene-therapieempfehlung-typ.md), [MII_EX_Seltene_Empfehlung_Prioritaet](StructureDefinition-mii-ex-seltene-empfehlung-prioritaet.md), [MII_EX_Seltene_Empfehlung_Publikation](StructureDefinition-mii-ex-seltene-empfehlung-publikation.md), [MII_EX_Seltene_Penetrance](StructureDefinition-mii-ex-seltene-penetrance.md), [MII_EX_Seltene_Register](StructureDefinition-mii-ex-seltene-register.md), [MII_EX_Seltene_VonSEBetroffen](StructureDefinition-mii-ex-seltene-von-se-betroffen.md), [MII_IG_Seltene_Erkrankungen](index.md), [MII_LM_Seltene](StructureDefinition-mii-lm-seltene.md), [MII_LM_Seltene_MVGenomSeq](StructureDefinition-mii-lm-seltene-mvgenomseq.md), [MII_PR_Seltene_Blutgruppe](StructureDefinition-mii-pr-seltene-blutgruppe.md), [MII_PR_Seltene_Bodymassindex](StructureDefinition-mii-pr-seltene-bodymassindex.md), [MII_PR_Seltene_ClinicalDiagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md), [MII_PR_Seltene_ClinicalImpression](StructureDefinition-mii-pr-seltene-clinical-impression.md), [MII_PR_Seltene_Consanguinity](StructureDefinition-mii-pr-seltene-consanguinity.md), [MII_PR_Seltene_Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md), [MII_PR_Seltene_Geburtsgewicht](StructureDefinition-mii-pr-seltene-geburtsgewicht.md), [MII_PR_Seltene_Geburtslaenge](StructureDefinition-mii-pr-seltene-geburtslaenge.md), [MII_PR_Seltene_GeneticDiagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md), [MII_PR_Seltene_Gestationsalter](StructureDefinition-mii-pr-seltene-gestationsalter.md), [MII_PR_Seltene_HPO_Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md), [MII_PR_Seltene_Hueftumfang](StructureDefinition-mii-pr-seltene-hueftumfang.md), [MII_PR_Seltene_ICFAssessment](StructureDefinition-mii-pr-seltene-icf-assessment.md), [MII_PR_Seltene_Kopfumfang](StructureDefinition-mii-pr-seltene-kopfumfang.md), [MII_PR_Seltene_Registerteilnahme](StructureDefinition-mii-pr-seltene-registerteilnahme.md), [MII_PR_Seltene_Studieneinschluss_Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md), [MII_PR_Seltene_Symptom_Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md), [MII_PR_Seltene_Taillenumfang](StructureDefinition-mii-pr-seltene-taillenumfang.md), [MII_PR_Seltene_TherapieDurchgefuehrt](StructureDefinition-mii-pr-seltene-therapie-durchgefuehrt.md), [MII_PR_Seltene_Therapieempfehlung](StructureDefinition-mii-pr-seltene-therapieempfehlung.md), [MII_PR_Seltene_TherapieempfehlungNichtMedikamentoes](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md), [MII_PR_Seltene_Therapieempfehlung_Kombination](StructureDefinition-mii-pr-seltene-therapieempfehlung-kombination.md), [MII_PR_Seltene_Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.md), [MII_VS_Seltene_Blutgruppe](ValueSet-mii-vs-seltene-blutgruppe.md), [MII_VS_Seltene_ClinicalDiagnosisCategory](ValueSet-mii-vs-seltene-clinical-diagnosis-category.md), [MII_VS_Seltene_Consanguinity](ValueSet-mii-vs-seltene-consanguinity.md), [MII_VS_Seltene_Empfehlung_StatusBegruendung](ValueSet-mii-vs-seltene-empfehlung-status-begruendung.md), [MII_VS_Seltene_GeneticBasis](ValueSet-mii-vs-seltene-genetic-basis.md), [MII_VS_Seltene_HPOAgeOfOnset](ValueSet-mii-vs-seltene-hpo-age-of-onset.md), [MII_VS_Seltene_HPOInheritancePattern](ValueSet-mii-vs-seltene-hpo-inheritance-pattern.md), [MII_VS_Seltene_HPOPhenotypicObservationCodes](ValueSet-mii-vs-seltene-hpo-phenotypic-observation-codes.md), [MII_VS_Seltene_HPOPresenceStatus](ValueSet-mii-vs-seltene-hpo-presence-status.md), [MII_VS_Seltene_HPOSeverity](ValueSet-mii-vs-seltene-hpo-severity.md), [MII_VS_Seltene_HPO_ChangeStatus](ValueSet-mii-vs-seltene-hpo-change-status.md), [MII_VS_Seltene_ICF](ValueSet-mii-vs-seltene-icf.md), [MII_VS_Seltene_ICFBeurteilungsmerkmal](ValueSet-mii-vs-seltene-icf-beurteilungsmerkmal.md), [MII_VS_Seltene_NARSE_Therapietyp](ValueSet-mii-vs-seltene-narse-therapietyp.md), [MII_VS_Seltene_NBS_Acylcarnitine_DBS](ValueSet-mii-vs-seltene-nbs-acylcarnitine-dbs.md), [MII_VS_Seltene_NBS_AminoAcid_DBS](ValueSet-mii-vs-seltene-nbs-aminoacid-dbs.md), [MII_VS_Seltene_NBS_DBS_All](ValueSet-mii-vs-seltene-nbs-dbs-all.md), [MII_VS_Seltene_NBS_EnzymeActivity_DBS](ValueSet-mii-vs-seltene-nbs-enzyme-activity-dbs.md), [MII_VS_Seltene_NBS_Hemoglobin_DBS](ValueSet-mii-vs-seltene-nbs-hemoglobin-dbs.md), [MII_VS_Seltene_NBS_Ratio_DBS](ValueSet-mii-vs-seltene-nbs-ratio-dbs.md), [MII_VS_Seltene_NBS_TargetAnalyte](ValueSet-mii-vs-seltene-nbs-target-analyte.md), [MII_VS_Seltene_Penetrance](ValueSet-mii-vs-seltene-penetrance.md), [MII_VS_Seltene_Symptom_ChangeStatus_Combined](ValueSet-mii-vs-seltene-symptom-change-status-combined.md), [MII_VS_Seltene_SyndromeCategory](ValueSet-mii-vs-seltene-syndrome-category.md), [MII_VS_Seltene_TherapieempfehlungStrategie](ValueSet-mii-vs-seltene-therapieempfehlung-strategie.md), [MII_VS_Seltene_TherapieempfehlungStrategieMedikamentoes](ValueSet-mii-vs-seltene-therapieempfehlung-strategie-medikamentoes.md), [MII_VS_Seltene_TherapieempfehlungStrategieNichtMedikamentoes](ValueSet-mii-vs-seltene-therapieempfehlung-strategie-nicht-medikamentoes.md), [MII_VS_Seltene_TherapieempfehlungTyp](ValueSet-mii-vs-seltene-therapieempfehlung-typ.md) and [MII_VS_Seltene_VonSEBetroffen](ValueSet-mii-vs-seltene-von-se-betroffen.md)
 
 
+* Please see [https://www.meddra.org/legal-mentions](https://www.meddra.org/legal-mentions) . For information about special licensing, see [https://www.meddra.org/subscription/special-licences](https://www.meddra.org/subscription/special-licences) 
+
+* [Medical Dictionary for Regulatory Activities](http://terminology.hl7.org/6.5.0/CodeSystem-mdr.html): [MII_PR_Seltene_Symptom_Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md)
+
+
 * Publications of the World Health Organization enjoy copyright protection in accordance with the provisions of Protocol 2 of the Universal Copyright Convention. All rights reserved.
 
 * [International Classification of Functioning, Disability and Health](http://terminology.hl7.org/6.5.0/CodeSystem-ICF.html): [MII_PR_Seltene_ICFAssessment](StructureDefinition-mii-pr-seltene-icf-assessment.md), [MII_VS_Seltene_ICF](ValueSet-mii-vs-seltene-icf.md)... Show 4 more, [Observation/mii-exa-seltene-icf-aktivitaet](Observation-mii-exa-seltene-icf-aktivitaet.md), [Observation/mii-exa-seltene-icf-koerperfunktion](Observation-mii-exa-seltene-icf-koerperfunktion.md), [Observation/mii-exa-seltene-icf-koerperstruktur](Observation-mii-exa-seltene-icf-koerperstruktur.md) and [Observation/mii-exa-seltene-icf-umweltfaktor](Observation-mii-exa-seltene-icf-umweltfaktor.md)
@@ -84,7 +90,17 @@ This publication includes IP covered under the following statements.
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
 
-* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 20 more, [MII_PR_Seltene_Therapieempfehlung](StructureDefinition-mii-pr-seltene-therapieempfehlung.md), [MedicationRequest/mii-exa-seltene-therapieempfehlung-losartan-marfan](MedicationRequest-mii-exa-seltene-therapieempfehlung-losartan-marfan.md), [MedicationStatement/mii-exa-seltene-medication-losartan](MedicationStatement-mii-exa-seltene-medication-losartan.md), [Observation/mii-exa-seltene-aortic-root-normal](Observation-mii-exa-seltene-aortic-root-normal.md), [Observation/mii-exa-seltene-bodymassindex](Observation-mii-exa-seltene-bodymassindex.md), [Observation/mii-exa-seltene-geburtsgewicht](Observation-mii-exa-seltene-geburtsgewicht.md), [Observation/mii-exa-seltene-geburtslaenge](Observation-mii-exa-seltene-geburtslaenge.md), [Observation/mii-exa-seltene-gestationsalter](Observation-mii-exa-seltene-gestationsalter.md), [Observation/mii-exa-seltene-hueftumfang](Observation-mii-exa-seltene-hueftumfang.md), [Observation/mii-exa-seltene-kopfumfang](Observation-mii-exa-seltene-kopfumfang.md), [Observation/mii-exa-seltene-lactate-normal](Observation-mii-exa-seltene-lactate-normal.md), [Observation/mii-exa-seltene-observation-echo-aortic](Observation-mii-exa-seltene-observation-echo-aortic.md), [Observation/mii-exa-seltene-observation-height-001](Observation-mii-exa-seltene-observation-height-001.md), [Observation/mii-exa-seltene-observation-sma-screening](Observation-mii-exa-seltene-observation-sma-screening.md), [Observation/mii-exa-seltene-observation-troponin-001](Observation-mii-exa-seltene-observation-troponin-001.md), [Observation/mii-exa-seltene-observation-troponin-002](Observation-mii-exa-seltene-observation-troponin-002.md), [Observation/mii-exa-seltene-observation-troponin-003](Observation-mii-exa-seltene-observation-troponin-003.md), [Observation/mii-exa-seltene-observation-troponin-004](Observation-mii-exa-seltene-observation-troponin-004.md), [Observation/mii-exa-seltene-symptom-aortic-root](Observation-mii-exa-seltene-symptom-aortic-root.md) and [Observation/mii-exa-seltene-taillenumfang](Observation-mii-exa-seltene-taillenumfang.md)
+* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 24 more, [MII_PR_Seltene_Therapieempfehlung](StructureDefinition-mii-pr-seltene-therapieempfehlung.md), [MedicationRequest/mii-exa-seltene-therapieempfehlung-losartan-marfan](MedicationRequest-mii-exa-seltene-therapieempfehlung-losartan-marfan.md), [MedicationStatement/mii-exa-seltene-medication-losartan](MedicationStatement-mii-exa-seltene-medication-losartan.md), [Observation/mii-exa-seltene-aortic-root-normal](Observation-mii-exa-seltene-aortic-root-normal.md), [Observation/mii-exa-seltene-bodymassindex](Observation-mii-exa-seltene-bodymassindex.md), [Observation/mii-exa-seltene-geburtsgewicht](Observation-mii-exa-seltene-geburtsgewicht.md), [Observation/mii-exa-seltene-geburtslaenge](Observation-mii-exa-seltene-geburtslaenge.md), [Observation/mii-exa-seltene-gestationsalter](Observation-mii-exa-seltene-gestationsalter.md), [Observation/mii-exa-seltene-hueftumfang](Observation-mii-exa-seltene-hueftumfang.md), [Observation/mii-exa-seltene-kopfumfang](Observation-mii-exa-seltene-kopfumfang.md), [Observation/mii-exa-seltene-lactate-normal](Observation-mii-exa-seltene-lactate-normal.md), [Observation/mii-exa-seltene-molgen-smn1-normal-copies](Observation-mii-exa-seltene-molgen-smn1-normal-copies.md), [Observation/mii-exa-seltene-molgen-variant-smn1-deletion](Observation-mii-exa-seltene-molgen-variant-smn1-deletion.md), [Observation/mii-exa-seltene-observation-echo-aortic](Observation-mii-exa-seltene-observation-echo-aortic.md), [Observation/mii-exa-seltene-observation-height-001](Observation-mii-exa-seltene-observation-height-001.md), [Observation/mii-exa-seltene-observation-sma-screening](Observation-mii-exa-seltene-observation-sma-screening.md), [Observation/mii-exa-seltene-observation-troponin-001](Observation-mii-exa-seltene-observation-troponin-001.md), [Observation/mii-exa-seltene-observation-troponin-002](Observation-mii-exa-seltene-observation-troponin-002.md), [Observation/mii-exa-seltene-observation-troponin-003](Observation-mii-exa-seltene-observation-troponin-003.md), [Observation/mii-exa-seltene-observation-troponin-004](Observation-mii-exa-seltene-observation-troponin-004.md), [Observation/mii-exa-seltene-symptom-aortic-root](Observation-mii-exa-seltene-symptom-aortic-root.md), [Observation/mii-exa-seltene-taillenumfang](Observation-mii-exa-seltene-taillenumfang.md), [Observation/mii-exa-seltene-variant-smn1-001](Observation-mii-exa-seltene-variant-smn1-001.md) and [Observation/mii-exa-seltene-variant-smn2-001](Observation-mii-exa-seltene-variant-smn2-001.md)
+
+
+* This artifact includes content from Anatomical Therapeutic Chemical (ATC) classification system. ATC codes are copyright World Health Organization (WHO) Collaborating Centre for Drug Statistics Methodology. Terms & Conditions in https://www.whocc.no/use_of_atc_ddd/
+
+* [WHO ATC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-WC.html): [MII_PR_Seltene_Therapieempfehlung](StructureDefinition-mii-pr-seltene-therapieempfehlung.md)
+
+
+* This artifact includes content from EDQM Standard Terms. EDQM Standard Terms are copyright European Directorate for the Quality of Medicines. Terms & Conditions in https://www.edqm.eu/en/standard-terms-database
+
+* : [MII_PR_Seltene_Therapieempfehlung](StructureDefinition-mii-pr-seltene-therapieempfehlung.md)
 
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
@@ -94,25 +110,25 @@ This publication includes IP covered under the following statements.
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 108 more, [ClinicalImpression/mii-exa-seltene-clinical-impression-erstvorstellung](ClinicalImpression-mii-exa-seltene-clinical-impression-erstvorstellung.md), [ClinicalImpression/mii-exa-seltene-clinical-impression-nachsorge](ClinicalImpression-mii-exa-seltene-clinical-impression-nachsorge.md), [ClinicalImpression/mii-exa-seltene-clinical-impression-seltene-assessment](ClinicalImpression-mii-exa-seltene-clinical-impression-seltene-assessment.md), [Condition/mii-exa-seltene-condition-cataract](Condition-mii-exa-seltene-condition-cataract.md), [Condition/mii-exa-seltene-condition-marfan-clinical](Condition-mii-exa-seltene-condition-marfan-clinical.md), [Condition/mii-exa-seltene-condition-marfan-genetic](Condition-mii-exa-seltene-condition-marfan-genetic.md), [Condition/mii-exa-seltene-condition-marfan-suspected](Condition-mii-exa-seltene-condition-marfan-suspected.md), [Condition/mii-exa-seltene-condition-pku-diagnosis](Condition-mii-exa-seltene-condition-pku-diagnosis.md), [Condition/mii-exa-seltene-condition-sma-clinical](Condition-mii-exa-seltene-condition-sma-clinical.md), [Condition/mii-exa-seltene-condition-sma-genetic](Condition-mii-exa-seltene-condition-sma-genetic.md), [Condition/mii-exa-seltene-condition-sma-suspected](Condition-mii-exa-seltene-condition-sma-suspected.md), [Condition/mii-exa-seltene-example-brca1-genetic-diagnosis](Condition-mii-exa-seltene-example-brca1-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-cf-excluded-after-screening](Condition-mii-exa-seltene-example-cf-excluded-after-screening.md), [Condition/mii-exa-seltene-example-cf-genetic](Condition-mii-exa-seltene-example-cf-genetic.md), [Condition/mii-exa-seltene-example-dmd-excluded-bmd-confirmed](Condition-mii-exa-seltene-example-dmd-excluded-bmd-confirmed.md), [Condition/mii-exa-seltene-example-dmd-genetic-diagnosis](Condition-mii-exa-seltene-example-dmd-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-marfan-clinical-diagnosis](Condition-mii-exa-seltene-example-marfan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-noonan-clinical-diagnosis](Condition-mii-exa-seltene-example-noonan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-sma-excluded-genetic](Condition-mii-exa-seltene-example-sma-excluded-genetic.md), [Condition/mii-exa-seltene-example-sma-genetic-diagnosis](Condition-mii-exa-seltene-example-sma-genetic-diagnosis.md), [Condition/mii-exa-seltene-symptom-condition](Condition-mii-exa-seltene-symptom-condition.md), [DiagnosticReport/mii-exa-seltene-molgen-sma-negative](DiagnosticReport-mii-exa-seltene-molgen-sma-negative.md), [DiagnosticReport/mii-exa-seltene-muscle-biopsy-normal](DiagnosticReport-mii-exa-seltene-muscle-biopsy-normal.md), [Encounter/mii-exa-seltene-encounter-ambulant-001](Encounter-mii-exa-seltene-encounter-ambulant-001.md), [Encounter/mii-exa-seltene-encounter-cardiology](Encounter-mii-exa-seltene-encounter-cardiology.md), [Encounter/mii-exa-seltene-encounter-cardiology-consultation](Encounter-mii-exa-seltene-encounter-cardiology-consultation.md), [Encounter/mii-exa-seltene-encounter-cataract-surgery](Encounter-mii-exa-seltene-encounter-cataract-surgery.md), [Encounter/mii-exa-seltene-encounter-genetic-consultation](Encounter-mii-exa-seltene-encounter-genetic-consultation.md), [Encounter/mii-exa-seltene-encounter-nachsorge-001](Encounter-mii-exa-seltene-encounter-nachsorge-001.md), [Encounter/mii-exa-seltene-encounter-ophthalmology](Encounter-mii-exa-seltene-encounter-ophthalmology.md), [Encounter/mii-exa-seltene-encounter-screening-001](Encounter-mii-exa-seltene-encounter-screening-001.md), [Encounter/mii-exa-seltene-encounter-stationaer-001](Encounter-mii-exa-seltene-encounter-stationaer-001.md), [Encounter/mii-exa-seltene-encounter-surgery-planned](Encounter-mii-exa-seltene-encounter-surgery-planned.md), [FamilyMemberHistory/mii-exa-seltene-familienanamnese](FamilyMemberHistory-mii-exa-seltene-familienanamnese.md), [FamilyMemberHistory/mii-exa-seltene-family-history-001](FamilyMemberHistory-mii-exa-seltene-family-history-001.md), [MII_EX_Seltene_VonSEBetroffen](StructureDefinition-mii-ex-seltene-von-se-betroffen.md), [MII_PR_Seltene_Blutgruppe](StructureDefinition-mii-pr-seltene-blutgruppe.md), [MII_PR_Seltene_ClinicalDiagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md), [MII_PR_Seltene_Consanguinity](StructureDefinition-mii-pr-seltene-consanguinity.md), [MII_PR_Seltene_Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md), [MII_PR_Seltene_GeneticDiagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md), [MII_PR_Seltene_HPO_Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md), [MII_PR_Seltene_Hueftumfang](StructureDefinition-mii-pr-seltene-hueftumfang.md), [MII_PR_Seltene_Kopfumfang](StructureDefinition-mii-pr-seltene-kopfumfang.md), [MII_PR_Seltene_Studieneinschluss_Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md), [MII_PR_Seltene_Symptom_Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md), [MII_PR_Seltene_Taillenumfang](StructureDefinition-mii-pr-seltene-taillenumfang.md), [MII_PR_Seltene_Therapieempfehlung](StructureDefinition-mii-pr-seltene-therapieempfehlung.md), [MII_PR_Seltene_TherapieempfehlungNichtMedikamentoes](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md), [MII_VS_Seltene_Blutgruppe](ValueSet-mii-vs-seltene-blutgruppe.md), [MII_VS_Seltene_ClinicalDiagnosisCategory](ValueSet-mii-vs-seltene-clinical-diagnosis-category.md), [MII_VS_Seltene_Consanguinity](ValueSet-mii-vs-seltene-consanguinity.md), [MII_VS_Seltene_GeneticBasis](ValueSet-mii-vs-seltene-genetic-basis.md), [MII_VS_Seltene_Symptom_ChangeStatus_Combined](ValueSet-mii-vs-seltene-symptom-change-status-combined.md), [MII_VS_Seltene_SyndromeCategory](ValueSet-mii-vs-seltene-syndrome-category.md), [MII_VS_Seltene_VonSEBetroffen](ValueSet-mii-vs-seltene-von-se-betroffen.md), [MedicationStatement/mii-exa-seltene-medication-losartan](MedicationStatement-mii-exa-seltene-medication-losartan.md), [Observation/mii-exa-seltene-anteverted-nares](Observation-mii-exa-seltene-anteverted-nares.md), [Observation/mii-exa-seltene-aortic-root-dilatation](Observation-mii-exa-seltene-aortic-root-dilatation.md), [Observation/mii-exa-seltene-arachnodactyly](Observation-mii-exa-seltene-arachnodactyly.md), [Observation/mii-exa-seltene-beighton-score-low](Observation-mii-exa-seltene-beighton-score-low.md), [Observation/mii-exa-seltene-chronic-diarrhea](Observation-mii-exa-seltene-chronic-diarrhea.md), [Observation/mii-exa-seltene-consanguinity](Observation-mii-exa-seltene-consanguinity.md), [Observation/mii-exa-seltene-failure-to-thrive](Observation-mii-exa-seltene-failure-to-thrive.md), [Observation/mii-exa-seltene-hpo-assessment](Observation-mii-exa-seltene-hpo-assessment.md), [Observation/mii-exa-seltene-hpo-assessment-change-status](Observation-mii-exa-seltene-hpo-assessment-change-status.md), [Observation/mii-exa-seltene-hpo-assessment-excluded](Observation-mii-exa-seltene-hpo-assessment-excluded.md), [Observation/mii-exa-seltene-hpo-assessment-severity](Observation-mii-exa-seltene-hpo-assessment-severity.md), [Observation/mii-exa-seltene-hueftumfang](Observation-mii-exa-seltene-hueftumfang.md), [Observation/mii-exa-seltene-hypertelorism](Observation-mii-exa-seltene-hypertelorism.md), [Observation/mii-exa-seltene-kopfumfang](Observation-mii-exa-seltene-kopfumfang.md), [Observation/mii-exa-seltene-lens-dislocation](Observation-mii-exa-seltene-lens-dislocation.md), [Observation/mii-exa-seltene-lens-examination-normal](Observation-mii-exa-seltene-lens-examination-normal.md), [Observation/mii-exa-seltene-lymphedema](Observation-mii-exa-seltene-lymphedema.md), [Observation/mii-exa-seltene-molgen-cftr-heterozygous-carrier](Observation-mii-exa-seltene-molgen-cftr-heterozygous-carrier.md), [Observation/mii-exa-seltene-molgen-smn1-normal-copies](Observation-mii-exa-seltene-molgen-smn1-normal-copies.md), [Observation/mii-exa-seltene-molgen-variant-brca1-pathogenic](Observation-mii-exa-seltene-molgen-variant-brca1-pathogenic.md), [Observation/mii-exa-seltene-molgen-variant-cftr-f508del-homozygous](Observation-mii-exa-seltene-molgen-variant-cftr-f508del-homozygous.md), [Observation/mii-exa-seltene-molgen-variant-dmd-deletion-exon45](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45.md), [Observation/mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47.md), [Observation/mii-exa-seltene-molgen-variant-pah-pku](Observation-mii-exa-seltene-molgen-variant-pah-pku.md), [Observation/mii-exa-seltene-molgen-variant-smn1-deletion](Observation-mii-exa-seltene-molgen-variant-smn1-deletion.md), [Observation/mii-exa-seltene-observation-echo-aortic](Observation-mii-exa-seltene-observation-echo-aortic.md), [Observation/mii-exa-seltene-observation-echo-av](Observation-mii-exa-seltene-observation-echo-av.md), [Observation/mii-exa-seltene-observation-echo-mv](Observation-mii-exa-seltene-observation-echo-mv.md), [Observation/mii-exa-seltene-observation-height-001](Observation-mii-exa-seltene-observation-height-001.md), [Observation/mii-exa-seltene-observation-leg-asymmetry](Observation-mii-exa-seltene-observation-leg-asymmetry.md), [Observation/mii-exa-seltene-observation-sma-screening](Observation-mii-exa-seltene-observation-sma-screening.md), [Observation/mii-exa-seltene-recurrent-respiratory-infections](Observation-mii-exa-seltene-recurrent-respiratory-infections.md), [Observation/mii-exa-seltene-symptom-aortic-regurg](Observation-mii-exa-seltene-symptom-aortic-regurg.md), [Observation/mii-exa-seltene-symptom-aortic-root](Observation-mii-exa-seltene-symptom-aortic-root.md), [Observation/mii-exa-seltene-symptom-cataract](Observation-mii-exa-seltene-symptom-cataract.md), [Observation/mii-exa-seltene-symptom-chest-pain](Observation-mii-exa-seltene-symptom-chest-pain.md), [Observation/mii-exa-seltene-symptom-mitral-regurg](Observation-mii-exa-seltene-symptom-mitral-regurg.md), [Observation/mii-exa-seltene-taillenumfang](Observation-mii-exa-seltene-taillenumfang.md), [Observation/mii-exa-seltene-tall-stature](Observation-mii-exa-seltene-tall-stature.md), [Observation/mii-exa-seltene-variant-fbn1-001](Observation-mii-exa-seltene-variant-fbn1-001.md), [Observation/mii-exa-seltene-variant-smn1-001](Observation-mii-exa-seltene-variant-smn1-001.md), [Observation/mii-exa-seltene-vsd](Observation-mii-exa-seltene-vsd.md), [Procedure/mii-exa-seltene-procedure-aortic-planned](Procedure-mii-exa-seltene-procedure-aortic-planned.md), [Procedure/mii-exa-seltene-procedure-cataract-surgery](Procedure-mii-exa-seltene-procedure-cataract-surgery.md), [Procedure/mii-exa-seltene-procedure-gentherapy-001](Procedure-mii-exa-seltene-procedure-gentherapy-001.md), [ServiceRequest/mii-exa-seltene-example-early-detection-recommendation](ServiceRequest-mii-exa-seltene-example-early-detection-recommendation.md), [ServiceRequest/mii-exa-seltene-example-nutrition-therapy-recommendation](ServiceRequest-mii-exa-seltene-example-nutrition-therapy-recommendation.md), [ServiceRequest/mii-exa-seltene-studieneinschluss-anfrage](ServiceRequest-mii-exa-seltene-studieneinschluss-anfrage.md), [ServiceRequest/mii-exa-seltene-therapieempfehlung-aortenwurzelersatz-marfan](ServiceRequest-mii-exa-seltene-therapieempfehlung-aortenwurzelersatz-marfan.md), [ServiceRequest/mii-exa-seltene-therapieempfehlung-genetische-beratung](ServiceRequest-mii-exa-seltene-therapieempfehlung-genetische-beratung.md) and [ServiceRequest/mii-exa-seltene-therapieempfehlung-physiotherapie-sma](ServiceRequest-mii-exa-seltene-therapieempfehlung-physiotherapie-sma.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 98 more, [ClinicalImpression/mii-exa-seltene-clinical-impression-erstvorstellung](ClinicalImpression-mii-exa-seltene-clinical-impression-erstvorstellung.md), [ClinicalImpression/mii-exa-seltene-clinical-impression-nachsorge](ClinicalImpression-mii-exa-seltene-clinical-impression-nachsorge.md), [ClinicalImpression/mii-exa-seltene-clinical-impression-seltene-assessment](ClinicalImpression-mii-exa-seltene-clinical-impression-seltene-assessment.md), [Condition/mii-exa-seltene-condition-cataract](Condition-mii-exa-seltene-condition-cataract.md), [Condition/mii-exa-seltene-condition-marfan-clinical](Condition-mii-exa-seltene-condition-marfan-clinical.md), [Condition/mii-exa-seltene-condition-marfan-genetic](Condition-mii-exa-seltene-condition-marfan-genetic.md), [Condition/mii-exa-seltene-condition-marfan-suspected](Condition-mii-exa-seltene-condition-marfan-suspected.md), [Condition/mii-exa-seltene-condition-pku-diagnosis](Condition-mii-exa-seltene-condition-pku-diagnosis.md), [Condition/mii-exa-seltene-condition-sma-clinical](Condition-mii-exa-seltene-condition-sma-clinical.md), [Condition/mii-exa-seltene-condition-sma-genetic](Condition-mii-exa-seltene-condition-sma-genetic.md), [Condition/mii-exa-seltene-condition-sma-suspected](Condition-mii-exa-seltene-condition-sma-suspected.md), [Condition/mii-exa-seltene-example-brca1-genetic-diagnosis](Condition-mii-exa-seltene-example-brca1-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-cf-excluded-after-screening](Condition-mii-exa-seltene-example-cf-excluded-after-screening.md), [Condition/mii-exa-seltene-example-cf-genetic](Condition-mii-exa-seltene-example-cf-genetic.md), [Condition/mii-exa-seltene-example-dmd-excluded-bmd-confirmed](Condition-mii-exa-seltene-example-dmd-excluded-bmd-confirmed.md), [Condition/mii-exa-seltene-example-dmd-genetic-diagnosis](Condition-mii-exa-seltene-example-dmd-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-marfan-clinical-diagnosis](Condition-mii-exa-seltene-example-marfan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-noonan-clinical-diagnosis](Condition-mii-exa-seltene-example-noonan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-sma-excluded-genetic](Condition-mii-exa-seltene-example-sma-excluded-genetic.md), [Condition/mii-exa-seltene-example-sma-genetic-diagnosis](Condition-mii-exa-seltene-example-sma-genetic-diagnosis.md), [Condition/mii-exa-seltene-symptom-condition](Condition-mii-exa-seltene-symptom-condition.md), [DiagnosticReport/mii-exa-seltene-molgen-sma-negative](DiagnosticReport-mii-exa-seltene-molgen-sma-negative.md), [DiagnosticReport/mii-exa-seltene-muscle-biopsy-normal](DiagnosticReport-mii-exa-seltene-muscle-biopsy-normal.md), [Encounter/mii-exa-seltene-encounter-ambulant-001](Encounter-mii-exa-seltene-encounter-ambulant-001.md), [Encounter/mii-exa-seltene-encounter-cardiology](Encounter-mii-exa-seltene-encounter-cardiology.md), [Encounter/mii-exa-seltene-encounter-cardiology-consultation](Encounter-mii-exa-seltene-encounter-cardiology-consultation.md), [Encounter/mii-exa-seltene-encounter-cataract-surgery](Encounter-mii-exa-seltene-encounter-cataract-surgery.md), [Encounter/mii-exa-seltene-encounter-genetic-consultation](Encounter-mii-exa-seltene-encounter-genetic-consultation.md), [Encounter/mii-exa-seltene-encounter-nachsorge-001](Encounter-mii-exa-seltene-encounter-nachsorge-001.md), [Encounter/mii-exa-seltene-encounter-ophthalmology](Encounter-mii-exa-seltene-encounter-ophthalmology.md), [Encounter/mii-exa-seltene-encounter-screening-001](Encounter-mii-exa-seltene-encounter-screening-001.md), [Encounter/mii-exa-seltene-encounter-stationaer-001](Encounter-mii-exa-seltene-encounter-stationaer-001.md), [Encounter/mii-exa-seltene-encounter-surgery-planned](Encounter-mii-exa-seltene-encounter-surgery-planned.md), [FamilyMemberHistory/mii-exa-seltene-familienanamnese](FamilyMemberHistory-mii-exa-seltene-familienanamnese.md), [FamilyMemberHistory/mii-exa-seltene-family-history-001](FamilyMemberHistory-mii-exa-seltene-family-history-001.md), [MII_EX_Seltene_VonSEBetroffen](StructureDefinition-mii-ex-seltene-von-se-betroffen.md), [MII_PR_Seltene_Blutgruppe](StructureDefinition-mii-pr-seltene-blutgruppe.md), [MII_PR_Seltene_ClinicalDiagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md), [MII_PR_Seltene_Consanguinity](StructureDefinition-mii-pr-seltene-consanguinity.md), [MII_PR_Seltene_Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md), [MII_PR_Seltene_GeneticDiagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md), [MII_PR_Seltene_HPO_Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md), [MII_PR_Seltene_Hueftumfang](StructureDefinition-mii-pr-seltene-hueftumfang.md), [MII_PR_Seltene_Kopfumfang](StructureDefinition-mii-pr-seltene-kopfumfang.md), [MII_PR_Seltene_Studieneinschluss_Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md), [MII_PR_Seltene_Symptom_Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md), [MII_PR_Seltene_Taillenumfang](StructureDefinition-mii-pr-seltene-taillenumfang.md), [MII_PR_Seltene_Therapieempfehlung](StructureDefinition-mii-pr-seltene-therapieempfehlung.md), [MII_PR_Seltene_TherapieempfehlungNichtMedikamentoes](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md), [MII_VS_Seltene_Blutgruppe](ValueSet-mii-vs-seltene-blutgruppe.md), [MII_VS_Seltene_ClinicalDiagnosisCategory](ValueSet-mii-vs-seltene-clinical-diagnosis-category.md), [MII_VS_Seltene_Consanguinity](ValueSet-mii-vs-seltene-consanguinity.md), [MII_VS_Seltene_GeneticBasis](ValueSet-mii-vs-seltene-genetic-basis.md), [MII_VS_Seltene_Symptom_ChangeStatus_Combined](ValueSet-mii-vs-seltene-symptom-change-status-combined.md), [MII_VS_Seltene_SyndromeCategory](ValueSet-mii-vs-seltene-syndrome-category.md), [MII_VS_Seltene_VonSEBetroffen](ValueSet-mii-vs-seltene-von-se-betroffen.md), [MedicationStatement/mii-exa-seltene-medication-losartan](MedicationStatement-mii-exa-seltene-medication-losartan.md), [Observation/mii-exa-seltene-anteverted-nares](Observation-mii-exa-seltene-anteverted-nares.md), [Observation/mii-exa-seltene-aortic-root-dilatation](Observation-mii-exa-seltene-aortic-root-dilatation.md), [Observation/mii-exa-seltene-arachnodactyly](Observation-mii-exa-seltene-arachnodactyly.md), [Observation/mii-exa-seltene-beighton-score-low](Observation-mii-exa-seltene-beighton-score-low.md), [Observation/mii-exa-seltene-chronic-diarrhea](Observation-mii-exa-seltene-chronic-diarrhea.md), [Observation/mii-exa-seltene-consanguinity](Observation-mii-exa-seltene-consanguinity.md), [Observation/mii-exa-seltene-failure-to-thrive](Observation-mii-exa-seltene-failure-to-thrive.md), [Observation/mii-exa-seltene-hpo-assessment](Observation-mii-exa-seltene-hpo-assessment.md), [Observation/mii-exa-seltene-hpo-assessment-change-status](Observation-mii-exa-seltene-hpo-assessment-change-status.md), [Observation/mii-exa-seltene-hpo-assessment-excluded](Observation-mii-exa-seltene-hpo-assessment-excluded.md), [Observation/mii-exa-seltene-hpo-assessment-severity](Observation-mii-exa-seltene-hpo-assessment-severity.md), [Observation/mii-exa-seltene-hueftumfang](Observation-mii-exa-seltene-hueftumfang.md), [Observation/mii-exa-seltene-hypertelorism](Observation-mii-exa-seltene-hypertelorism.md), [Observation/mii-exa-seltene-kopfumfang](Observation-mii-exa-seltene-kopfumfang.md), [Observation/mii-exa-seltene-lens-dislocation](Observation-mii-exa-seltene-lens-dislocation.md), [Observation/mii-exa-seltene-lens-examination-normal](Observation-mii-exa-seltene-lens-examination-normal.md), [Observation/mii-exa-seltene-lymphedema](Observation-mii-exa-seltene-lymphedema.md), [Observation/mii-exa-seltene-observation-echo-aortic](Observation-mii-exa-seltene-observation-echo-aortic.md), [Observation/mii-exa-seltene-observation-echo-av](Observation-mii-exa-seltene-observation-echo-av.md), [Observation/mii-exa-seltene-observation-echo-mv](Observation-mii-exa-seltene-observation-echo-mv.md), [Observation/mii-exa-seltene-observation-height-001](Observation-mii-exa-seltene-observation-height-001.md), [Observation/mii-exa-seltene-observation-leg-asymmetry](Observation-mii-exa-seltene-observation-leg-asymmetry.md), [Observation/mii-exa-seltene-observation-sma-screening](Observation-mii-exa-seltene-observation-sma-screening.md), [Observation/mii-exa-seltene-recurrent-respiratory-infections](Observation-mii-exa-seltene-recurrent-respiratory-infections.md), [Observation/mii-exa-seltene-symptom-aortic-regurg](Observation-mii-exa-seltene-symptom-aortic-regurg.md), [Observation/mii-exa-seltene-symptom-aortic-root](Observation-mii-exa-seltene-symptom-aortic-root.md), [Observation/mii-exa-seltene-symptom-cataract](Observation-mii-exa-seltene-symptom-cataract.md), [Observation/mii-exa-seltene-symptom-chest-pain](Observation-mii-exa-seltene-symptom-chest-pain.md), [Observation/mii-exa-seltene-symptom-mitral-regurg](Observation-mii-exa-seltene-symptom-mitral-regurg.md), [Observation/mii-exa-seltene-taillenumfang](Observation-mii-exa-seltene-taillenumfang.md), [Observation/mii-exa-seltene-tall-stature](Observation-mii-exa-seltene-tall-stature.md), [Observation/mii-exa-seltene-vsd](Observation-mii-exa-seltene-vsd.md), [Procedure/mii-exa-seltene-procedure-aortic-planned](Procedure-mii-exa-seltene-procedure-aortic-planned.md), [Procedure/mii-exa-seltene-procedure-cataract-surgery](Procedure-mii-exa-seltene-procedure-cataract-surgery.md), [Procedure/mii-exa-seltene-procedure-gentherapy-001](Procedure-mii-exa-seltene-procedure-gentherapy-001.md), [ServiceRequest/mii-exa-seltene-example-early-detection-recommendation](ServiceRequest-mii-exa-seltene-example-early-detection-recommendation.md), [ServiceRequest/mii-exa-seltene-example-nutrition-therapy-recommendation](ServiceRequest-mii-exa-seltene-example-nutrition-therapy-recommendation.md), [ServiceRequest/mii-exa-seltene-studieneinschluss-anfrage](ServiceRequest-mii-exa-seltene-studieneinschluss-anfrage.md), [ServiceRequest/mii-exa-seltene-therapieempfehlung-aortenwurzelersatz-marfan](ServiceRequest-mii-exa-seltene-therapieempfehlung-aortenwurzelersatz-marfan.md), [ServiceRequest/mii-exa-seltene-therapieempfehlung-genetische-beratung](ServiceRequest-mii-exa-seltene-therapieempfehlung-genetische-beratung.md) and [ServiceRequest/mii-exa-seltene-therapieempfehlung-physiotherapie-sma](ServiceRequest-mii-exa-seltene-therapieempfehlung-physiotherapie-sma.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [Condition Category Codes](http://terminology.hl7.org/7.3.0/CodeSystem-condition-category.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 12 more, [Condition/mii-exa-seltene-condition-cataract](Condition-mii-exa-seltene-condition-cataract.md), [Condition/mii-exa-seltene-condition-marfan-clinical](Condition-mii-exa-seltene-condition-marfan-clinical.md), [Condition/mii-exa-seltene-condition-marfan-suspected](Condition-mii-exa-seltene-condition-marfan-suspected.md), [Condition/mii-exa-seltene-condition-sma-clinical](Condition-mii-exa-seltene-condition-sma-clinical.md), [Condition/mii-exa-seltene-condition-sma-suspected](Condition-mii-exa-seltene-condition-sma-suspected.md), [Condition/mii-exa-seltene-example-cf-clinical](Condition-mii-exa-seltene-example-cf-clinical.md), [Condition/mii-exa-seltene-example-eds-excluded-clinical](Condition-mii-exa-seltene-example-eds-excluded-clinical.md), [Condition/mii-exa-seltene-example-marfan-clinical-diagnosis](Condition-mii-exa-seltene-example-marfan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-marfan-excluded-clinical](Condition-mii-exa-seltene-example-marfan-excluded-clinical.md), [Condition/mii-exa-seltene-example-metabolic-myopathy-excluded](Condition-mii-exa-seltene-example-metabolic-myopathy-excluded.md), [Condition/mii-exa-seltene-example-noonan-clinical-diagnosis](Condition-mii-exa-seltene-example-noonan-clinical-diagnosis.md) and [Condition/mii-exa-seltene-symptom-condition](Condition-mii-exa-seltene-symptom-condition.md)
-* [Condition Clinical Status Codes](http://terminology.hl7.org/7.3.0/CodeSystem-condition-clinical.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 23 more, [Condition/mii-exa-seltene-condition-cataract](Condition-mii-exa-seltene-condition-cataract.md), [Condition/mii-exa-seltene-condition-marfan-clinical](Condition-mii-exa-seltene-condition-marfan-clinical.md), [Condition/mii-exa-seltene-condition-marfan-genetic](Condition-mii-exa-seltene-condition-marfan-genetic.md), [Condition/mii-exa-seltene-condition-marfan-suspected](Condition-mii-exa-seltene-condition-marfan-suspected.md), [Condition/mii-exa-seltene-condition-pku-diagnosis](Condition-mii-exa-seltene-condition-pku-diagnosis.md), [Condition/mii-exa-seltene-condition-sma-clinical](Condition-mii-exa-seltene-condition-sma-clinical.md), [Condition/mii-exa-seltene-condition-sma-genetic](Condition-mii-exa-seltene-condition-sma-genetic.md), [Condition/mii-exa-seltene-condition-sma-suspected](Condition-mii-exa-seltene-condition-sma-suspected.md), [Condition/mii-exa-seltene-example-brca1-genetic-diagnosis](Condition-mii-exa-seltene-example-brca1-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-cf-clinical](Condition-mii-exa-seltene-example-cf-clinical.md), [Condition/mii-exa-seltene-example-cf-excluded-after-screening](Condition-mii-exa-seltene-example-cf-excluded-after-screening.md), [Condition/mii-exa-seltene-example-cf-genetic](Condition-mii-exa-seltene-example-cf-genetic.md), [Condition/mii-exa-seltene-example-dmd-excluded-bmd-confirmed](Condition-mii-exa-seltene-example-dmd-excluded-bmd-confirmed.md), [Condition/mii-exa-seltene-example-dmd-genetic-diagnosis](Condition-mii-exa-seltene-example-dmd-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-eds-excluded-clinical](Condition-mii-exa-seltene-example-eds-excluded-clinical.md), [Condition/mii-exa-seltene-example-marfan-clinical-diagnosis](Condition-mii-exa-seltene-example-marfan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-marfan-excluded-clinical](Condition-mii-exa-seltene-example-marfan-excluded-clinical.md), [Condition/mii-exa-seltene-example-metabolic-myopathy-excluded](Condition-mii-exa-seltene-example-metabolic-myopathy-excluded.md), [Condition/mii-exa-seltene-example-noonan-clinical-diagnosis](Condition-mii-exa-seltene-example-noonan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-sma-excluded-genetic](Condition-mii-exa-seltene-example-sma-excluded-genetic.md), [Condition/mii-exa-seltene-example-sma-genetic-diagnosis](Condition-mii-exa-seltene-example-sma-genetic-diagnosis.md), [Condition/mii-exa-seltene-symptom-condition](Condition-mii-exa-seltene-symptom-condition.md) and [MII_PR_Seltene_Symptom_Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md)
-* [ConditionVerificationStatus](http://terminology.hl7.org/7.3.0/CodeSystem-condition-ver-status.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 23 more, [Condition/mii-exa-seltene-condition-cataract](Condition-mii-exa-seltene-condition-cataract.md), [Condition/mii-exa-seltene-condition-marfan-clinical](Condition-mii-exa-seltene-condition-marfan-clinical.md), [Condition/mii-exa-seltene-condition-marfan-genetic](Condition-mii-exa-seltene-condition-marfan-genetic.md), [Condition/mii-exa-seltene-condition-marfan-suspected](Condition-mii-exa-seltene-condition-marfan-suspected.md), [Condition/mii-exa-seltene-condition-pku-diagnosis](Condition-mii-exa-seltene-condition-pku-diagnosis.md), [Condition/mii-exa-seltene-condition-sma-clinical](Condition-mii-exa-seltene-condition-sma-clinical.md), [Condition/mii-exa-seltene-condition-sma-genetic](Condition-mii-exa-seltene-condition-sma-genetic.md), [Condition/mii-exa-seltene-condition-sma-suspected](Condition-mii-exa-seltene-condition-sma-suspected.md), [Condition/mii-exa-seltene-example-brca1-genetic-diagnosis](Condition-mii-exa-seltene-example-brca1-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-cf-clinical](Condition-mii-exa-seltene-example-cf-clinical.md), [Condition/mii-exa-seltene-example-cf-excluded-after-screening](Condition-mii-exa-seltene-example-cf-excluded-after-screening.md), [Condition/mii-exa-seltene-example-cf-genetic](Condition-mii-exa-seltene-example-cf-genetic.md), [Condition/mii-exa-seltene-example-dmd-excluded-bmd-confirmed](Condition-mii-exa-seltene-example-dmd-excluded-bmd-confirmed.md), [Condition/mii-exa-seltene-example-dmd-genetic-diagnosis](Condition-mii-exa-seltene-example-dmd-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-eds-excluded-clinical](Condition-mii-exa-seltene-example-eds-excluded-clinical.md), [Condition/mii-exa-seltene-example-marfan-clinical-diagnosis](Condition-mii-exa-seltene-example-marfan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-marfan-excluded-clinical](Condition-mii-exa-seltene-example-marfan-excluded-clinical.md), [Condition/mii-exa-seltene-example-metabolic-myopathy-excluded](Condition-mii-exa-seltene-example-metabolic-myopathy-excluded.md), [Condition/mii-exa-seltene-example-noonan-clinical-diagnosis](Condition-mii-exa-seltene-example-noonan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-sma-excluded-genetic](Condition-mii-exa-seltene-example-sma-excluded-genetic.md), [Condition/mii-exa-seltene-example-sma-genetic-diagnosis](Condition-mii-exa-seltene-example-sma-genetic-diagnosis.md), [Condition/mii-exa-seltene-symptom-condition](Condition-mii-exa-seltene-symptom-condition.md) and [MII_PR_Seltene_Symptom_Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md)
-* [Consent Category Codes](http://terminology.hl7.org/7.3.0/CodeSystem-consentcategorycodes.html): [Consent/mii-exa-seltene-register-einwilligung](Consent-mii-exa-seltene-register-einwilligung.md)
-* [Consent PolicyRule Codes](http://terminology.hl7.org/7.3.0/CodeSystem-consentpolicycodes.html): [Consent/mii-exa-seltene-register-einwilligung](Consent-mii-exa-seltene-register-einwilligung.md)
-* [Consent Scope Codes](http://terminology.hl7.org/7.3.0/CodeSystem-consentscope.html): [Consent/mii-exa-seltene-register-einwilligung](Consent-mii-exa-seltene-register-einwilligung.md)
-* [Diagnosis Role](http://terminology.hl7.org/7.3.0/CodeSystem-diagnosis-role.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 6 more, [Encounter/mii-exa-seltene-encounter-ambulant-001](Encounter-mii-exa-seltene-encounter-ambulant-001.md), [Encounter/mii-exa-seltene-encounter-cardiology](Encounter-mii-exa-seltene-encounter-cardiology.md), [Encounter/mii-exa-seltene-encounter-cataract-surgery](Encounter-mii-exa-seltene-encounter-cataract-surgery.md), [Encounter/mii-exa-seltene-encounter-ophthalmology](Encounter-mii-exa-seltene-encounter-ophthalmology.md), [Encounter/mii-exa-seltene-encounter-stationaer-001](Encounter-mii-exa-seltene-encounter-stationaer-001.md) and [Encounter/mii-exa-seltene-encounter-surgery-planned](Encounter-mii-exa-seltene-encounter-surgery-planned.md)
-* [LibraryType](http://terminology.hl7.org/7.3.0/CodeSystem-library-type.html): [ERNEuroNMDRegistry](Library-mii-exa-seltene-register-katalog-euro-nmd.md)
-* [Observation Category Codes](http://terminology.hl7.org/7.3.0/CodeSystem-observation-category.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 59 more, [MII_PR_Seltene_Blutgruppe](StructureDefinition-mii-pr-seltene-blutgruppe.md), [MII_PR_Seltene_Consanguinity](StructureDefinition-mii-pr-seltene-consanguinity.md), [MII_PR_Seltene_Geburtsgewicht](StructureDefinition-mii-pr-seltene-geburtsgewicht.md), [MII_PR_Seltene_Geburtslaenge](StructureDefinition-mii-pr-seltene-geburtslaenge.md), [MII_PR_Seltene_ICFAssessment](StructureDefinition-mii-pr-seltene-icf-assessment.md), [MII_PR_Seltene_Kopfumfang](StructureDefinition-mii-pr-seltene-kopfumfang.md), [Observation/mii-exa-seltene-anteverted-nares](Observation-mii-exa-seltene-anteverted-nares.md), [Observation/mii-exa-seltene-aortic-root-dilatation](Observation-mii-exa-seltene-aortic-root-dilatation.md), [Observation/mii-exa-seltene-aortic-root-normal](Observation-mii-exa-seltene-aortic-root-normal.md), [Observation/mii-exa-seltene-arachnodactyly](Observation-mii-exa-seltene-arachnodactyly.md), [Observation/mii-exa-seltene-bodymassindex](Observation-mii-exa-seltene-bodymassindex.md), [Observation/mii-exa-seltene-chronic-diarrhea](Observation-mii-exa-seltene-chronic-diarrhea.md), [Observation/mii-exa-seltene-consanguinity](Observation-mii-exa-seltene-consanguinity.md), [Observation/mii-exa-seltene-failure-to-thrive](Observation-mii-exa-seltene-failure-to-thrive.md), [Observation/mii-exa-seltene-geburtsgewicht](Observation-mii-exa-seltene-geburtsgewicht.md), [Observation/mii-exa-seltene-geburtslaenge](Observation-mii-exa-seltene-geburtslaenge.md), [Observation/mii-exa-seltene-hueftumfang](Observation-mii-exa-seltene-hueftumfang.md), [Observation/mii-exa-seltene-hypertelorism](Observation-mii-exa-seltene-hypertelorism.md), [Observation/mii-exa-seltene-icf-aktivitaet](Observation-mii-exa-seltene-icf-aktivitaet.md), [Observation/mii-exa-seltene-icf-koerperfunktion](Observation-mii-exa-seltene-icf-koerperfunktion.md), [Observation/mii-exa-seltene-icf-koerperstruktur](Observation-mii-exa-seltene-icf-koerperstruktur.md), [Observation/mii-exa-seltene-icf-umweltfaktor](Observation-mii-exa-seltene-icf-umweltfaktor.md), [Observation/mii-exa-seltene-kopfumfang](Observation-mii-exa-seltene-kopfumfang.md), [Observation/mii-exa-seltene-lactate-normal](Observation-mii-exa-seltene-lactate-normal.md), [Observation/mii-exa-seltene-lens-dislocation](Observation-mii-exa-seltene-lens-dislocation.md), [Observation/mii-exa-seltene-lymphedema](Observation-mii-exa-seltene-lymphedema.md), [Observation/mii-exa-seltene-molgen-cftr-heterozygous-carrier](Observation-mii-exa-seltene-molgen-cftr-heterozygous-carrier.md), [Observation/mii-exa-seltene-molgen-smn1-normal-copies](Observation-mii-exa-seltene-molgen-smn1-normal-copies.md), [Observation/mii-exa-seltene-molgen-variant-brca1-pathogenic](Observation-mii-exa-seltene-molgen-variant-brca1-pathogenic.md), [Observation/mii-exa-seltene-molgen-variant-cftr-f508del-homozygous](Observation-mii-exa-seltene-molgen-variant-cftr-f508del-homozygous.md), [Observation/mii-exa-seltene-molgen-variant-dmd-deletion-exon45](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45.md), [Observation/mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47.md), [Observation/mii-exa-seltene-molgen-variant-pah-pku](Observation-mii-exa-seltene-molgen-variant-pah-pku.md), [Observation/mii-exa-seltene-molgen-variant-smn1-deletion](Observation-mii-exa-seltene-molgen-variant-smn1-deletion.md), [Observation/mii-exa-seltene-observation-alt-001](Observation-mii-exa-seltene-observation-alt-001.md), [Observation/mii-exa-seltene-observation-ast-001](Observation-mii-exa-seltene-observation-ast-001.md), [Observation/mii-exa-seltene-observation-echo-aortic](Observation-mii-exa-seltene-observation-echo-aortic.md), [Observation/mii-exa-seltene-observation-echo-av](Observation-mii-exa-seltene-observation-echo-av.md), [Observation/mii-exa-seltene-observation-echo-mv](Observation-mii-exa-seltene-observation-echo-mv.md), [Observation/mii-exa-seltene-observation-height-001](Observation-mii-exa-seltene-observation-height-001.md), [Observation/mii-exa-seltene-observation-leg-asymmetry](Observation-mii-exa-seltene-observation-leg-asymmetry.md), [Observation/mii-exa-seltene-observation-plt-001](Observation-mii-exa-seltene-observation-plt-001.md), [Observation/mii-exa-seltene-observation-sma-screening](Observation-mii-exa-seltene-observation-sma-screening.md), [Observation/mii-exa-seltene-observation-troponin-001](Observation-mii-exa-seltene-observation-troponin-001.md), [Observation/mii-exa-seltene-observation-troponin-002](Observation-mii-exa-seltene-observation-troponin-002.md), [Observation/mii-exa-seltene-observation-troponin-003](Observation-mii-exa-seltene-observation-troponin-003.md), [Observation/mii-exa-seltene-observation-troponin-004](Observation-mii-exa-seltene-observation-troponin-004.md), [Observation/mii-exa-seltene-recurrent-respiratory-infections](Observation-mii-exa-seltene-recurrent-respiratory-infections.md), [Observation/mii-exa-seltene-symptom-aortic-regurg](Observation-mii-exa-seltene-symptom-aortic-regurg.md), [Observation/mii-exa-seltene-symptom-aortic-root](Observation-mii-exa-seltene-symptom-aortic-root.md), [Observation/mii-exa-seltene-symptom-cataract](Observation-mii-exa-seltene-symptom-cataract.md), [Observation/mii-exa-seltene-symptom-chest-pain](Observation-mii-exa-seltene-symptom-chest-pain.md), [Observation/mii-exa-seltene-symptom-mitral-regurg](Observation-mii-exa-seltene-symptom-mitral-regurg.md), [Observation/mii-exa-seltene-taillenumfang](Observation-mii-exa-seltene-taillenumfang.md), [Observation/mii-exa-seltene-tall-stature](Observation-mii-exa-seltene-tall-stature.md), [Observation/mii-exa-seltene-variant-fbn1-001](Observation-mii-exa-seltene-variant-fbn1-001.md), [Observation/mii-exa-seltene-variant-smn1-001](Observation-mii-exa-seltene-variant-smn1-001.md), [Observation/mii-exa-seltene-variant-smn2-001](Observation-mii-exa-seltene-variant-smn2-001.md) and [Observation/mii-exa-seltene-vsd](Observation-mii-exa-seltene-vsd.md)
-* [diagnosticServiceSectionId](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0074.html): [DiagnosticReport/mii-exa-seltene-molgen-brca-panel](DiagnosticReport-mii-exa-seltene-molgen-brca-panel.md), [DiagnosticReport/mii-exa-seltene-molgen-cf-diagnostic](DiagnosticReport-mii-exa-seltene-molgen-cf-diagnostic.md)... Show 5 more, [DiagnosticReport/mii-exa-seltene-molgen-diagnostic-dmd](DiagnosticReport-mii-exa-seltene-molgen-diagnostic-dmd.md), [DiagnosticReport/mii-exa-seltene-molgen-diagnostic-dmd-duchenne](DiagnosticReport-mii-exa-seltene-molgen-diagnostic-dmd-duchenne.md), [DiagnosticReport/mii-exa-seltene-molgen-diagnostic-implication-sma](DiagnosticReport-mii-exa-seltene-molgen-diagnostic-implication-sma.md), [DiagnosticReport/mii-exa-seltene-molgen-sma-negative](DiagnosticReport-mii-exa-seltene-molgen-sma-negative.md) and [DiagnosticReport/mii-exa-seltene-muscle-biopsy-normal](DiagnosticReport-mii-exa-seltene-muscle-biopsy-normal.md)
-* [expandedYes-NoIndicator](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0532.html): [MII_EX_Seltene_VonSEBetroffen](StructureDefinition-mii-ex-seltene-von-se-betroffen.md) and [MII_VS_Seltene_VonSEBetroffen](ValueSet-mii-vs-seltene-von-se-betroffen.md)
-* [ActCode](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 10 more, [Encounter/mii-exa-seltene-encounter-ambulant-001](Encounter-mii-exa-seltene-encounter-ambulant-001.md), [Encounter/mii-exa-seltene-encounter-cardiology](Encounter-mii-exa-seltene-encounter-cardiology.md), [Encounter/mii-exa-seltene-encounter-cardiology-consultation](Encounter-mii-exa-seltene-encounter-cardiology-consultation.md), [Encounter/mii-exa-seltene-encounter-cataract-surgery](Encounter-mii-exa-seltene-encounter-cataract-surgery.md), [Encounter/mii-exa-seltene-encounter-genetic-consultation](Encounter-mii-exa-seltene-encounter-genetic-consultation.md), [Encounter/mii-exa-seltene-encounter-nachsorge-001](Encounter-mii-exa-seltene-encounter-nachsorge-001.md), [Encounter/mii-exa-seltene-encounter-ophthalmology](Encounter-mii-exa-seltene-encounter-ophthalmology.md), [Encounter/mii-exa-seltene-encounter-screening-001](Encounter-mii-exa-seltene-encounter-screening-001.md), [Encounter/mii-exa-seltene-encounter-stationaer-001](Encounter-mii-exa-seltene-encounter-stationaer-001.md) and [Encounter/mii-exa-seltene-encounter-surgery-planned](Encounter-mii-exa-seltene-encounter-surgery-planned.md)
-* [ObservationInterpretation](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ObservationInterpretation.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 35 more, [Observation/mii-exa-seltene-anteverted-nares](Observation-mii-exa-seltene-anteverted-nares.md), [Observation/mii-exa-seltene-aortic-root-dilatation](Observation-mii-exa-seltene-aortic-root-dilatation.md), [Observation/mii-exa-seltene-aortic-root-normal](Observation-mii-exa-seltene-aortic-root-normal.md), [Observation/mii-exa-seltene-arachnodactyly](Observation-mii-exa-seltene-arachnodactyly.md), [Observation/mii-exa-seltene-chronic-diarrhea](Observation-mii-exa-seltene-chronic-diarrhea.md), [Observation/mii-exa-seltene-failure-to-thrive](Observation-mii-exa-seltene-failure-to-thrive.md), [Observation/mii-exa-seltene-hypertelorism](Observation-mii-exa-seltene-hypertelorism.md), [Observation/mii-exa-seltene-lactate-normal](Observation-mii-exa-seltene-lactate-normal.md), [Observation/mii-exa-seltene-lens-dislocation](Observation-mii-exa-seltene-lens-dislocation.md), [Observation/mii-exa-seltene-lymphedema](Observation-mii-exa-seltene-lymphedema.md), [Observation/mii-exa-seltene-molgen-smn1-normal-copies](Observation-mii-exa-seltene-molgen-smn1-normal-copies.md), [Observation/mii-exa-seltene-molgen-variant-smn1-deletion](Observation-mii-exa-seltene-molgen-variant-smn1-deletion.md), [Observation/mii-exa-seltene-observation-alt-001](Observation-mii-exa-seltene-observation-alt-001.md), [Observation/mii-exa-seltene-observation-ast-001](Observation-mii-exa-seltene-observation-ast-001.md), [Observation/mii-exa-seltene-observation-echo-aortic](Observation-mii-exa-seltene-observation-echo-aortic.md), [Observation/mii-exa-seltene-observation-echo-av](Observation-mii-exa-seltene-observation-echo-av.md), [Observation/mii-exa-seltene-observation-echo-mv](Observation-mii-exa-seltene-observation-echo-mv.md), [Observation/mii-exa-seltene-observation-height-001](Observation-mii-exa-seltene-observation-height-001.md), [Observation/mii-exa-seltene-observation-leg-asymmetry](Observation-mii-exa-seltene-observation-leg-asymmetry.md), [Observation/mii-exa-seltene-observation-plt-001](Observation-mii-exa-seltene-observation-plt-001.md), [Observation/mii-exa-seltene-observation-sma-screening](Observation-mii-exa-seltene-observation-sma-screening.md), [Observation/mii-exa-seltene-observation-troponin-001](Observation-mii-exa-seltene-observation-troponin-001.md), [Observation/mii-exa-seltene-observation-troponin-002](Observation-mii-exa-seltene-observation-troponin-002.md), [Observation/mii-exa-seltene-observation-troponin-003](Observation-mii-exa-seltene-observation-troponin-003.md), [Observation/mii-exa-seltene-observation-troponin-004](Observation-mii-exa-seltene-observation-troponin-004.md), [Observation/mii-exa-seltene-recurrent-respiratory-infections](Observation-mii-exa-seltene-recurrent-respiratory-infections.md), [Observation/mii-exa-seltene-symptom-aortic-regurg](Observation-mii-exa-seltene-symptom-aortic-regurg.md), [Observation/mii-exa-seltene-symptom-aortic-root](Observation-mii-exa-seltene-symptom-aortic-root.md), [Observation/mii-exa-seltene-symptom-cataract](Observation-mii-exa-seltene-symptom-cataract.md), [Observation/mii-exa-seltene-symptom-chest-pain](Observation-mii-exa-seltene-symptom-chest-pain.md), [Observation/mii-exa-seltene-symptom-mitral-regurg](Observation-mii-exa-seltene-symptom-mitral-regurg.md), [Observation/mii-exa-seltene-tall-stature](Observation-mii-exa-seltene-tall-stature.md), [Observation/mii-exa-seltene-variant-fbn1-001](Observation-mii-exa-seltene-variant-fbn1-001.md), [Observation/mii-exa-seltene-variant-smn1-001](Observation-mii-exa-seltene-variant-smn1-001.md) and [Observation/mii-exa-seltene-vsd](Observation-mii-exa-seltene-vsd.md)
-* [RoleCode](http://terminology.hl7.org/7.3.0/CodeSystem-v3-RoleCode.html): [MII_PR_Seltene_Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md)
+* [Condition Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-category.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 12 more, [Condition/mii-exa-seltene-condition-cataract](Condition-mii-exa-seltene-condition-cataract.md), [Condition/mii-exa-seltene-condition-marfan-clinical](Condition-mii-exa-seltene-condition-marfan-clinical.md), [Condition/mii-exa-seltene-condition-marfan-suspected](Condition-mii-exa-seltene-condition-marfan-suspected.md), [Condition/mii-exa-seltene-condition-sma-clinical](Condition-mii-exa-seltene-condition-sma-clinical.md), [Condition/mii-exa-seltene-condition-sma-suspected](Condition-mii-exa-seltene-condition-sma-suspected.md), [Condition/mii-exa-seltene-example-cf-clinical](Condition-mii-exa-seltene-example-cf-clinical.md), [Condition/mii-exa-seltene-example-eds-excluded-clinical](Condition-mii-exa-seltene-example-eds-excluded-clinical.md), [Condition/mii-exa-seltene-example-marfan-clinical-diagnosis](Condition-mii-exa-seltene-example-marfan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-marfan-excluded-clinical](Condition-mii-exa-seltene-example-marfan-excluded-clinical.md), [Condition/mii-exa-seltene-example-metabolic-myopathy-excluded](Condition-mii-exa-seltene-example-metabolic-myopathy-excluded.md), [Condition/mii-exa-seltene-example-noonan-clinical-diagnosis](Condition-mii-exa-seltene-example-noonan-clinical-diagnosis.md) and [Condition/mii-exa-seltene-symptom-condition](Condition-mii-exa-seltene-symptom-condition.md)
+* [Condition Clinical Status Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-clinical.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 23 more, [Condition/mii-exa-seltene-condition-cataract](Condition-mii-exa-seltene-condition-cataract.md), [Condition/mii-exa-seltene-condition-marfan-clinical](Condition-mii-exa-seltene-condition-marfan-clinical.md), [Condition/mii-exa-seltene-condition-marfan-genetic](Condition-mii-exa-seltene-condition-marfan-genetic.md), [Condition/mii-exa-seltene-condition-marfan-suspected](Condition-mii-exa-seltene-condition-marfan-suspected.md), [Condition/mii-exa-seltene-condition-pku-diagnosis](Condition-mii-exa-seltene-condition-pku-diagnosis.md), [Condition/mii-exa-seltene-condition-sma-clinical](Condition-mii-exa-seltene-condition-sma-clinical.md), [Condition/mii-exa-seltene-condition-sma-genetic](Condition-mii-exa-seltene-condition-sma-genetic.md), [Condition/mii-exa-seltene-condition-sma-suspected](Condition-mii-exa-seltene-condition-sma-suspected.md), [Condition/mii-exa-seltene-example-brca1-genetic-diagnosis](Condition-mii-exa-seltene-example-brca1-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-cf-clinical](Condition-mii-exa-seltene-example-cf-clinical.md), [Condition/mii-exa-seltene-example-cf-excluded-after-screening](Condition-mii-exa-seltene-example-cf-excluded-after-screening.md), [Condition/mii-exa-seltene-example-cf-genetic](Condition-mii-exa-seltene-example-cf-genetic.md), [Condition/mii-exa-seltene-example-dmd-excluded-bmd-confirmed](Condition-mii-exa-seltene-example-dmd-excluded-bmd-confirmed.md), [Condition/mii-exa-seltene-example-dmd-genetic-diagnosis](Condition-mii-exa-seltene-example-dmd-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-eds-excluded-clinical](Condition-mii-exa-seltene-example-eds-excluded-clinical.md), [Condition/mii-exa-seltene-example-marfan-clinical-diagnosis](Condition-mii-exa-seltene-example-marfan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-marfan-excluded-clinical](Condition-mii-exa-seltene-example-marfan-excluded-clinical.md), [Condition/mii-exa-seltene-example-metabolic-myopathy-excluded](Condition-mii-exa-seltene-example-metabolic-myopathy-excluded.md), [Condition/mii-exa-seltene-example-noonan-clinical-diagnosis](Condition-mii-exa-seltene-example-noonan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-sma-excluded-genetic](Condition-mii-exa-seltene-example-sma-excluded-genetic.md), [Condition/mii-exa-seltene-example-sma-genetic-diagnosis](Condition-mii-exa-seltene-example-sma-genetic-diagnosis.md), [Condition/mii-exa-seltene-symptom-condition](Condition-mii-exa-seltene-symptom-condition.md) and [MII_PR_Seltene_Symptom_Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md)
+* [ConditionVerificationStatus](http://terminology.hl7.org/7.5.0/CodeSystem-condition-ver-status.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 23 more, [Condition/mii-exa-seltene-condition-cataract](Condition-mii-exa-seltene-condition-cataract.md), [Condition/mii-exa-seltene-condition-marfan-clinical](Condition-mii-exa-seltene-condition-marfan-clinical.md), [Condition/mii-exa-seltene-condition-marfan-genetic](Condition-mii-exa-seltene-condition-marfan-genetic.md), [Condition/mii-exa-seltene-condition-marfan-suspected](Condition-mii-exa-seltene-condition-marfan-suspected.md), [Condition/mii-exa-seltene-condition-pku-diagnosis](Condition-mii-exa-seltene-condition-pku-diagnosis.md), [Condition/mii-exa-seltene-condition-sma-clinical](Condition-mii-exa-seltene-condition-sma-clinical.md), [Condition/mii-exa-seltene-condition-sma-genetic](Condition-mii-exa-seltene-condition-sma-genetic.md), [Condition/mii-exa-seltene-condition-sma-suspected](Condition-mii-exa-seltene-condition-sma-suspected.md), [Condition/mii-exa-seltene-example-brca1-genetic-diagnosis](Condition-mii-exa-seltene-example-brca1-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-cf-clinical](Condition-mii-exa-seltene-example-cf-clinical.md), [Condition/mii-exa-seltene-example-cf-excluded-after-screening](Condition-mii-exa-seltene-example-cf-excluded-after-screening.md), [Condition/mii-exa-seltene-example-cf-genetic](Condition-mii-exa-seltene-example-cf-genetic.md), [Condition/mii-exa-seltene-example-dmd-excluded-bmd-confirmed](Condition-mii-exa-seltene-example-dmd-excluded-bmd-confirmed.md), [Condition/mii-exa-seltene-example-dmd-genetic-diagnosis](Condition-mii-exa-seltene-example-dmd-genetic-diagnosis.md), [Condition/mii-exa-seltene-example-eds-excluded-clinical](Condition-mii-exa-seltene-example-eds-excluded-clinical.md), [Condition/mii-exa-seltene-example-marfan-clinical-diagnosis](Condition-mii-exa-seltene-example-marfan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-marfan-excluded-clinical](Condition-mii-exa-seltene-example-marfan-excluded-clinical.md), [Condition/mii-exa-seltene-example-metabolic-myopathy-excluded](Condition-mii-exa-seltene-example-metabolic-myopathy-excluded.md), [Condition/mii-exa-seltene-example-noonan-clinical-diagnosis](Condition-mii-exa-seltene-example-noonan-clinical-diagnosis.md), [Condition/mii-exa-seltene-example-sma-excluded-genetic](Condition-mii-exa-seltene-example-sma-excluded-genetic.md), [Condition/mii-exa-seltene-example-sma-genetic-diagnosis](Condition-mii-exa-seltene-example-sma-genetic-diagnosis.md), [Condition/mii-exa-seltene-symptom-condition](Condition-mii-exa-seltene-symptom-condition.md) and [MII_PR_Seltene_Symptom_Condition](StructureDefinition-mii-pr-seltene-symptom-condition.md)
+* [Consent Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-consentcategorycodes.html): [Consent/mii-exa-seltene-register-einwilligung](Consent-mii-exa-seltene-register-einwilligung.md)
+* [Consent PolicyRule Codes](http://terminology.hl7.org/7.5.0/CodeSystem-consentpolicycodes.html): [Consent/mii-exa-seltene-register-einwilligung](Consent-mii-exa-seltene-register-einwilligung.md)
+* [Consent Scope Codes](http://terminology.hl7.org/7.5.0/CodeSystem-consentscope.html): [Consent/mii-exa-seltene-register-einwilligung](Consent-mii-exa-seltene-register-einwilligung.md)
+* [Diagnosis Role](http://terminology.hl7.org/7.5.0/CodeSystem-diagnosis-role.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 6 more, [Encounter/mii-exa-seltene-encounter-ambulant-001](Encounter-mii-exa-seltene-encounter-ambulant-001.md), [Encounter/mii-exa-seltene-encounter-cardiology](Encounter-mii-exa-seltene-encounter-cardiology.md), [Encounter/mii-exa-seltene-encounter-cataract-surgery](Encounter-mii-exa-seltene-encounter-cataract-surgery.md), [Encounter/mii-exa-seltene-encounter-ophthalmology](Encounter-mii-exa-seltene-encounter-ophthalmology.md), [Encounter/mii-exa-seltene-encounter-stationaer-001](Encounter-mii-exa-seltene-encounter-stationaer-001.md) and [Encounter/mii-exa-seltene-encounter-surgery-planned](Encounter-mii-exa-seltene-encounter-surgery-planned.md)
+* [LibraryType](http://terminology.hl7.org/7.5.0/CodeSystem-library-type.html): [ERNEuroNMDRegistry](Library-mii-exa-seltene-register-katalog-euro-nmd.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 59 more, [MII_PR_Seltene_Blutgruppe](StructureDefinition-mii-pr-seltene-blutgruppe.md), [MII_PR_Seltene_Consanguinity](StructureDefinition-mii-pr-seltene-consanguinity.md), [MII_PR_Seltene_Geburtsgewicht](StructureDefinition-mii-pr-seltene-geburtsgewicht.md), [MII_PR_Seltene_Geburtslaenge](StructureDefinition-mii-pr-seltene-geburtslaenge.md), [MII_PR_Seltene_ICFAssessment](StructureDefinition-mii-pr-seltene-icf-assessment.md), [MII_PR_Seltene_Kopfumfang](StructureDefinition-mii-pr-seltene-kopfumfang.md), [Observation/mii-exa-seltene-anteverted-nares](Observation-mii-exa-seltene-anteverted-nares.md), [Observation/mii-exa-seltene-aortic-root-dilatation](Observation-mii-exa-seltene-aortic-root-dilatation.md), [Observation/mii-exa-seltene-aortic-root-normal](Observation-mii-exa-seltene-aortic-root-normal.md), [Observation/mii-exa-seltene-arachnodactyly](Observation-mii-exa-seltene-arachnodactyly.md), [Observation/mii-exa-seltene-bodymassindex](Observation-mii-exa-seltene-bodymassindex.md), [Observation/mii-exa-seltene-chronic-diarrhea](Observation-mii-exa-seltene-chronic-diarrhea.md), [Observation/mii-exa-seltene-consanguinity](Observation-mii-exa-seltene-consanguinity.md), [Observation/mii-exa-seltene-failure-to-thrive](Observation-mii-exa-seltene-failure-to-thrive.md), [Observation/mii-exa-seltene-geburtsgewicht](Observation-mii-exa-seltene-geburtsgewicht.md), [Observation/mii-exa-seltene-geburtslaenge](Observation-mii-exa-seltene-geburtslaenge.md), [Observation/mii-exa-seltene-hueftumfang](Observation-mii-exa-seltene-hueftumfang.md), [Observation/mii-exa-seltene-hypertelorism](Observation-mii-exa-seltene-hypertelorism.md), [Observation/mii-exa-seltene-icf-aktivitaet](Observation-mii-exa-seltene-icf-aktivitaet.md), [Observation/mii-exa-seltene-icf-koerperfunktion](Observation-mii-exa-seltene-icf-koerperfunktion.md), [Observation/mii-exa-seltene-icf-koerperstruktur](Observation-mii-exa-seltene-icf-koerperstruktur.md), [Observation/mii-exa-seltene-icf-umweltfaktor](Observation-mii-exa-seltene-icf-umweltfaktor.md), [Observation/mii-exa-seltene-kopfumfang](Observation-mii-exa-seltene-kopfumfang.md), [Observation/mii-exa-seltene-lactate-normal](Observation-mii-exa-seltene-lactate-normal.md), [Observation/mii-exa-seltene-lens-dislocation](Observation-mii-exa-seltene-lens-dislocation.md), [Observation/mii-exa-seltene-lymphedema](Observation-mii-exa-seltene-lymphedema.md), [Observation/mii-exa-seltene-molgen-cftr-heterozygous-carrier](Observation-mii-exa-seltene-molgen-cftr-heterozygous-carrier.md), [Observation/mii-exa-seltene-molgen-smn1-normal-copies](Observation-mii-exa-seltene-molgen-smn1-normal-copies.md), [Observation/mii-exa-seltene-molgen-variant-brca1-pathogenic](Observation-mii-exa-seltene-molgen-variant-brca1-pathogenic.md), [Observation/mii-exa-seltene-molgen-variant-cftr-f508del-homozygous](Observation-mii-exa-seltene-molgen-variant-cftr-f508del-homozygous.md), [Observation/mii-exa-seltene-molgen-variant-dmd-deletion-exon45](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45.md), [Observation/mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47.md), [Observation/mii-exa-seltene-molgen-variant-pah-pku](Observation-mii-exa-seltene-molgen-variant-pah-pku.md), [Observation/mii-exa-seltene-molgen-variant-smn1-deletion](Observation-mii-exa-seltene-molgen-variant-smn1-deletion.md), [Observation/mii-exa-seltene-observation-alt-001](Observation-mii-exa-seltene-observation-alt-001.md), [Observation/mii-exa-seltene-observation-ast-001](Observation-mii-exa-seltene-observation-ast-001.md), [Observation/mii-exa-seltene-observation-echo-aortic](Observation-mii-exa-seltene-observation-echo-aortic.md), [Observation/mii-exa-seltene-observation-echo-av](Observation-mii-exa-seltene-observation-echo-av.md), [Observation/mii-exa-seltene-observation-echo-mv](Observation-mii-exa-seltene-observation-echo-mv.md), [Observation/mii-exa-seltene-observation-height-001](Observation-mii-exa-seltene-observation-height-001.md), [Observation/mii-exa-seltene-observation-leg-asymmetry](Observation-mii-exa-seltene-observation-leg-asymmetry.md), [Observation/mii-exa-seltene-observation-plt-001](Observation-mii-exa-seltene-observation-plt-001.md), [Observation/mii-exa-seltene-observation-sma-screening](Observation-mii-exa-seltene-observation-sma-screening.md), [Observation/mii-exa-seltene-observation-troponin-001](Observation-mii-exa-seltene-observation-troponin-001.md), [Observation/mii-exa-seltene-observation-troponin-002](Observation-mii-exa-seltene-observation-troponin-002.md), [Observation/mii-exa-seltene-observation-troponin-003](Observation-mii-exa-seltene-observation-troponin-003.md), [Observation/mii-exa-seltene-observation-troponin-004](Observation-mii-exa-seltene-observation-troponin-004.md), [Observation/mii-exa-seltene-recurrent-respiratory-infections](Observation-mii-exa-seltene-recurrent-respiratory-infections.md), [Observation/mii-exa-seltene-symptom-aortic-regurg](Observation-mii-exa-seltene-symptom-aortic-regurg.md), [Observation/mii-exa-seltene-symptom-aortic-root](Observation-mii-exa-seltene-symptom-aortic-root.md), [Observation/mii-exa-seltene-symptom-cataract](Observation-mii-exa-seltene-symptom-cataract.md), [Observation/mii-exa-seltene-symptom-chest-pain](Observation-mii-exa-seltene-symptom-chest-pain.md), [Observation/mii-exa-seltene-symptom-mitral-regurg](Observation-mii-exa-seltene-symptom-mitral-regurg.md), [Observation/mii-exa-seltene-taillenumfang](Observation-mii-exa-seltene-taillenumfang.md), [Observation/mii-exa-seltene-tall-stature](Observation-mii-exa-seltene-tall-stature.md), [Observation/mii-exa-seltene-variant-fbn1-001](Observation-mii-exa-seltene-variant-fbn1-001.md), [Observation/mii-exa-seltene-variant-smn1-001](Observation-mii-exa-seltene-variant-smn1-001.md), [Observation/mii-exa-seltene-variant-smn2-001](Observation-mii-exa-seltene-variant-smn2-001.md) and [Observation/mii-exa-seltene-vsd](Observation-mii-exa-seltene-vsd.md)
+* [diagnosticServiceSectionId](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 18 more, [DiagnosticReport/mii-exa-seltene-molgen-brca-panel](DiagnosticReport-mii-exa-seltene-molgen-brca-panel.md), [DiagnosticReport/mii-exa-seltene-molgen-cf-diagnostic](DiagnosticReport-mii-exa-seltene-molgen-cf-diagnostic.md), [DiagnosticReport/mii-exa-seltene-molgen-diagnostic-dmd](DiagnosticReport-mii-exa-seltene-molgen-diagnostic-dmd.md), [DiagnosticReport/mii-exa-seltene-molgen-diagnostic-dmd-duchenne](DiagnosticReport-mii-exa-seltene-molgen-diagnostic-dmd-duchenne.md), [DiagnosticReport/mii-exa-seltene-molgen-diagnostic-implication-sma](DiagnosticReport-mii-exa-seltene-molgen-diagnostic-implication-sma.md), [DiagnosticReport/mii-exa-seltene-molgen-sma-negative](DiagnosticReport-mii-exa-seltene-molgen-sma-negative.md), [DiagnosticReport/mii-exa-seltene-muscle-biopsy-normal](DiagnosticReport-mii-exa-seltene-muscle-biopsy-normal.md), [Observation/mii-exa-seltene-molgen-cftr-heterozygous-carrier](Observation-mii-exa-seltene-molgen-cftr-heterozygous-carrier.md), [Observation/mii-exa-seltene-molgen-smn1-normal-copies](Observation-mii-exa-seltene-molgen-smn1-normal-copies.md), [Observation/mii-exa-seltene-molgen-variant-brca1-pathogenic](Observation-mii-exa-seltene-molgen-variant-brca1-pathogenic.md), [Observation/mii-exa-seltene-molgen-variant-cftr-f508del-homozygous](Observation-mii-exa-seltene-molgen-variant-cftr-f508del-homozygous.md), [Observation/mii-exa-seltene-molgen-variant-dmd-deletion-exon45](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45.md), [Observation/mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47.md), [Observation/mii-exa-seltene-molgen-variant-pah-pku](Observation-mii-exa-seltene-molgen-variant-pah-pku.md), [Observation/mii-exa-seltene-molgen-variant-smn1-deletion](Observation-mii-exa-seltene-molgen-variant-smn1-deletion.md), [Observation/mii-exa-seltene-variant-fbn1-001](Observation-mii-exa-seltene-variant-fbn1-001.md), [Observation/mii-exa-seltene-variant-smn1-001](Observation-mii-exa-seltene-variant-smn1-001.md) and [Observation/mii-exa-seltene-variant-smn2-001](Observation-mii-exa-seltene-variant-smn2-001.md)
+* [expandedYes-NoIndicator](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0532.html): [MII_EX_Seltene_VonSEBetroffen](StructureDefinition-mii-ex-seltene-von-se-betroffen.md) and [MII_VS_Seltene_VonSEBetroffen](ValueSet-mii-vs-seltene-von-se-betroffen.md)
+* [ActCode](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 10 more, [Encounter/mii-exa-seltene-encounter-ambulant-001](Encounter-mii-exa-seltene-encounter-ambulant-001.md), [Encounter/mii-exa-seltene-encounter-cardiology](Encounter-mii-exa-seltene-encounter-cardiology.md), [Encounter/mii-exa-seltene-encounter-cardiology-consultation](Encounter-mii-exa-seltene-encounter-cardiology-consultation.md), [Encounter/mii-exa-seltene-encounter-cataract-surgery](Encounter-mii-exa-seltene-encounter-cataract-surgery.md), [Encounter/mii-exa-seltene-encounter-genetic-consultation](Encounter-mii-exa-seltene-encounter-genetic-consultation.md), [Encounter/mii-exa-seltene-encounter-nachsorge-001](Encounter-mii-exa-seltene-encounter-nachsorge-001.md), [Encounter/mii-exa-seltene-encounter-ophthalmology](Encounter-mii-exa-seltene-encounter-ophthalmology.md), [Encounter/mii-exa-seltene-encounter-screening-001](Encounter-mii-exa-seltene-encounter-screening-001.md), [Encounter/mii-exa-seltene-encounter-stationaer-001](Encounter-mii-exa-seltene-encounter-stationaer-001.md) and [Encounter/mii-exa-seltene-encounter-surgery-planned](Encounter-mii-exa-seltene-encounter-surgery-planned.md)
+* [ObservationInterpretation](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ObservationInterpretation.html): [Bundle/mii-exa-seltene-bundle-marfan-complete](Bundle-mii-exa-seltene-bundle-marfan-complete.md), [Bundle/mii-exa-seltene-bundle-sma-complete](Bundle-mii-exa-seltene-bundle-sma-complete.md)... Show 35 more, [Observation/mii-exa-seltene-anteverted-nares](Observation-mii-exa-seltene-anteverted-nares.md), [Observation/mii-exa-seltene-aortic-root-dilatation](Observation-mii-exa-seltene-aortic-root-dilatation.md), [Observation/mii-exa-seltene-aortic-root-normal](Observation-mii-exa-seltene-aortic-root-normal.md), [Observation/mii-exa-seltene-arachnodactyly](Observation-mii-exa-seltene-arachnodactyly.md), [Observation/mii-exa-seltene-chronic-diarrhea](Observation-mii-exa-seltene-chronic-diarrhea.md), [Observation/mii-exa-seltene-failure-to-thrive](Observation-mii-exa-seltene-failure-to-thrive.md), [Observation/mii-exa-seltene-hypertelorism](Observation-mii-exa-seltene-hypertelorism.md), [Observation/mii-exa-seltene-lactate-normal](Observation-mii-exa-seltene-lactate-normal.md), [Observation/mii-exa-seltene-lens-dislocation](Observation-mii-exa-seltene-lens-dislocation.md), [Observation/mii-exa-seltene-lymphedema](Observation-mii-exa-seltene-lymphedema.md), [Observation/mii-exa-seltene-molgen-smn1-normal-copies](Observation-mii-exa-seltene-molgen-smn1-normal-copies.md), [Observation/mii-exa-seltene-molgen-variant-smn1-deletion](Observation-mii-exa-seltene-molgen-variant-smn1-deletion.md), [Observation/mii-exa-seltene-observation-alt-001](Observation-mii-exa-seltene-observation-alt-001.md), [Observation/mii-exa-seltene-observation-ast-001](Observation-mii-exa-seltene-observation-ast-001.md), [Observation/mii-exa-seltene-observation-echo-aortic](Observation-mii-exa-seltene-observation-echo-aortic.md), [Observation/mii-exa-seltene-observation-echo-av](Observation-mii-exa-seltene-observation-echo-av.md), [Observation/mii-exa-seltene-observation-echo-mv](Observation-mii-exa-seltene-observation-echo-mv.md), [Observation/mii-exa-seltene-observation-height-001](Observation-mii-exa-seltene-observation-height-001.md), [Observation/mii-exa-seltene-observation-leg-asymmetry](Observation-mii-exa-seltene-observation-leg-asymmetry.md), [Observation/mii-exa-seltene-observation-plt-001](Observation-mii-exa-seltene-observation-plt-001.md), [Observation/mii-exa-seltene-observation-sma-screening](Observation-mii-exa-seltene-observation-sma-screening.md), [Observation/mii-exa-seltene-observation-troponin-001](Observation-mii-exa-seltene-observation-troponin-001.md), [Observation/mii-exa-seltene-observation-troponin-002](Observation-mii-exa-seltene-observation-troponin-002.md), [Observation/mii-exa-seltene-observation-troponin-003](Observation-mii-exa-seltene-observation-troponin-003.md), [Observation/mii-exa-seltene-observation-troponin-004](Observation-mii-exa-seltene-observation-troponin-004.md), [Observation/mii-exa-seltene-recurrent-respiratory-infections](Observation-mii-exa-seltene-recurrent-respiratory-infections.md), [Observation/mii-exa-seltene-symptom-aortic-regurg](Observation-mii-exa-seltene-symptom-aortic-regurg.md), [Observation/mii-exa-seltene-symptom-aortic-root](Observation-mii-exa-seltene-symptom-aortic-root.md), [Observation/mii-exa-seltene-symptom-cataract](Observation-mii-exa-seltene-symptom-cataract.md), [Observation/mii-exa-seltene-symptom-chest-pain](Observation-mii-exa-seltene-symptom-chest-pain.md), [Observation/mii-exa-seltene-symptom-mitral-regurg](Observation-mii-exa-seltene-symptom-mitral-regurg.md), [Observation/mii-exa-seltene-tall-stature](Observation-mii-exa-seltene-tall-stature.md), [Observation/mii-exa-seltene-variant-fbn1-001](Observation-mii-exa-seltene-variant-fbn1-001.md), [Observation/mii-exa-seltene-variant-smn1-001](Observation-mii-exa-seltene-variant-smn1-001.md) and [Observation/mii-exa-seltene-vsd](Observation-mii-exa-seltene-vsd.md)
+* [RoleCode](http://terminology.hl7.org/7.5.0/CodeSystem-v3-RoleCode.html): [MII_PR_Seltene_Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md)
 
 
 * Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA. Credit to the U.S. Food and Drug Administration as the source is appreciated but not required.
@@ -155,6 +171,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -329,575 +346,64 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "id" : "de_medizininformatikinitiative_kerndatensatz_meta",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.meta",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_molgen",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.molgen",
-    "version" : "2027.0.0-ballot.1"
+    "version" : "2027.0.2"
+  },
+  {
+    "id" : "hl7_fhir_uv_genomics_reporting",
+    "uri" : "http://hl7.org/fhir/uv/genomics-reporting/ImplementationGuide/hl7.fhir.uv.genomics-reporting",
+    "packageId" : "hl7.fhir.uv.genomics-reporting",
+    "version" : "3.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_studie",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide/mii-ig-studie",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.studie",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_base",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.base",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_medikation",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.medikation",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_symptom",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.symptom",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "hl7_fhir_uv_crmi",
     "uri" : "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
     "packageId" : "hl7.fhir.uv.crmi",
-    "version" : "2.0.0"
+    "version" : "3.0.0-ballot"
   },
   {
     "id" : "hl7_terminology_r4",
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.1.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7_fhir_uv_extensions_r4",
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.2.0"
+    "version" : "5.4.1"
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2022+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ballot"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/Seltene"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CapabilityStatement/metadata"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludemap"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "init"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "progress"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "context"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "tx"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-all"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-expansion-params"
-      },
-      {
-        "url" : "value",
-        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-manifest"
-      },
-      {
-        "url" : "value",
-        "valueString" : "mii-param-seltene-manifest"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3/cda"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
       "valueReference" : {
         "reference" : "Parameters/expansion-parameters"
@@ -905,7 +411,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -1163,7 +669,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -1174,11 +680,33 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -4576,10 +4104,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -4597,10 +4121,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -4619,10 +4139,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -4640,10 +4156,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -4662,10 +4174,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -4684,10 +4192,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "clinical-genetic-diagnosis-guide.html"
-          }],
           "nameUrl" : "clinical-genetic-diagnosis-guide.html",
           "title" : "Clinical vs. Genetic Diagnosis",
           "_title" : {
@@ -4706,10 +4210,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "coding-best-practices.html"
-          }],
           "nameUrl" : "coding-best-practices.html",
           "title" : "Coding Best Practices",
           "_title" : {
@@ -4728,20 +4228,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "newborn-screening.html"
-          }],
           "nameUrl" : "newborn-screening.html",
           "title" : "Newborn Screening",
           "generation" : "markdown"
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security-and-privacy.html"
-        }],
         "nameUrl" : "security-and-privacy.html",
         "title" : "Security and Privacy",
         "_title" : {
@@ -4760,10 +4252,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "_title" : {
@@ -4782,10 +4270,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "extensions.html"
-        }],
         "nameUrl" : "extensions.html",
         "title" : "Extensions",
         "_title" : {
@@ -4804,10 +4288,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "_title" : {
@@ -4826,10 +4306,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Datasets and Descriptions",
         "_title" : {
@@ -4847,20 +4323,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "mapping-mvgenomseq.html"
-          }],
           "nameUrl" : "mapping-mvgenomseq.html",
           "title" : "Mapping Genome Sequencing Model Project (KDK)",
           "generation" : "markdown"
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "value-sets.html"
-        }],
         "nameUrl" : "value-sets.html",
         "title" : "Value Sets",
         "_title" : {
@@ -4879,10 +4347,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "code-systems.html"
-        }],
         "nameUrl" : "code-systems.html",
         "title" : "Code Systems",
         "_title" : {
@@ -4901,10 +4365,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "sma-example-annotations.html"
-        }],
         "nameUrl" : "sma-example-annotations.html",
         "title" : "Case Example Spinal Muscular Atrophy (SMA)",
         "_title" : {
@@ -4923,10 +4383,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "marfan-example-annotations.html"
-        }],
         "nameUrl" : "marfan-example-annotations.html",
         "title" : "Case Example Marfan Syndrome",
         "_title" : {
@@ -4945,10 +4401,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "_title" : {
@@ -4967,10 +4419,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "_title" : {
@@ -4989,10 +4437,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "metadata.html"
-        }],
         "nameUrl" : "metadata.html",
         "title" : "Metadata Overview",
         "_title" : {
@@ -5011,10 +4455,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "_title" : {
@@ -5033,10 +4473,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-seltene.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-seltene.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -5055,10 +4491,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {
@@ -5131,7 +4563,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

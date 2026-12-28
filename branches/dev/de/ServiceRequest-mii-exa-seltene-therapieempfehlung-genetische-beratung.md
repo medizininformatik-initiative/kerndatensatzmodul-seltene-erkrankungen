@@ -1,9 +1,5 @@
 # Beispiel Genetische Beratung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Genetische Beratung**
-
 ## Beispiel ServiceRequest: Beispiel Genetische Beratung
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
 
 **status**: Active
 

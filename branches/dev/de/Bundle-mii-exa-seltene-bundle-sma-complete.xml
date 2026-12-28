@@ -414,6 +414,9 @@
     <resource>
       <Observation>
         <id value="mii-exa-seltene-variant-smn1-001"/>
+        <meta>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"/>
+        </meta>
         <language value="de"/>
         <text>
           <status value="generated"/>
@@ -425,11 +428,17 @@
             <code value="laboratory"/>
           </coding>
         </category>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v2-0074"/>
+            <code value="GE"/>
+          </coding>
+        </category>
         <code>
           <coding>
             <system value="http://loinc.org"/>
-            <code value="55233-1"/>
-            <display value="Genetic analysis master panel"/>
+            <code value="69548-6"/>
+            <display value="Genetic variant assessment"/>
           </coding>
         </code>
         <subject>
@@ -438,9 +447,9 @@
         <effectiveDateTime value="2024-07-26"/>
         <valueCodeableConcept>
           <coding>
-            <system value="http://snomed.info/sct"/>
-            <code value="10828004"/>
-            <display value="Positive"/>
+            <system value="http://loinc.org"/>
+            <code value="LA9633-4"/>
+            <display value="Present"/>
           </coding>
         </valueCodeableConcept>
         <interpretation>
@@ -458,7 +467,6 @@
             <coding>
               <system value="http://loinc.org"/>
               <code value="48018-6"/>
-              <display value="Gene studied [ID]"/>
             </coding>
           </code>
           <valueCodeableConcept>
@@ -474,11 +482,14 @@
             <coding>
               <system value="http://loinc.org"/>
               <code value="62374-4"/>
-              <display value="Human reference sequence assembly version"/>
             </coding>
           </code>
           <valueCodeableConcept>
-            <text value="GRCh38"/>
+            <coding>
+              <system value="http://loinc.org"/>
+              <code value="LA26806-2"/>
+              <display value="GRCh38"/>
+            </coding>
           </valueCodeableConcept>
         </component>
         <component>
@@ -486,7 +497,6 @@
             <coding>
               <system value="http://loinc.org"/>
               <code value="53034-5"/>
-              <display value="Allelic state"/>
             </coding>
           </code>
           <valueCodeableConcept>
@@ -499,11 +509,15 @@
         </component>
         <component>
           <code>
-            <text value="Copy Number"/>
+            <coding>
+              <system value="http://loinc.org"/>
+              <code value="82155-3"/>
+            </coding>
           </code>
           <valueQuantity>
             <value value="0"/>
-            <unit value="copies"/>
+            <system value="http://unitsofmeasure.org"/>
+            <code value="1"/>
           </valueQuantity>
         </component>
       </Observation>
@@ -518,6 +532,9 @@
     <resource>
       <Observation>
         <id value="mii-exa-seltene-variant-smn2-001"/>
+        <meta>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"/>
+        </meta>
         <language value="de"/>
         <text>
           <status value="generated"/>
@@ -529,11 +546,17 @@
             <code value="laboratory"/>
           </coding>
         </category>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v2-0074"/>
+            <code value="GE"/>
+          </coding>
+        </category>
         <code>
           <coding>
             <system value="http://loinc.org"/>
-            <code value="55233-1"/>
-            <display value="Genetic analysis master panel"/>
+            <code value="69548-6"/>
+            <display value="Genetic variant assessment"/>
           </coding>
         </code>
         <subject>
@@ -548,7 +571,6 @@
             <coding>
               <system value="http://loinc.org"/>
               <code value="48018-6"/>
-              <display value="Gene studied [ID]"/>
             </coding>
           </code>
           <valueCodeableConcept>
@@ -561,11 +583,15 @@
         </component>
         <component>
           <code>
-            <text value="Copy Number"/>
+            <coding>
+              <system value="http://loinc.org"/>
+              <code value="82155-3"/>
+            </coding>
           </code>
           <valueQuantity>
             <value value="2"/>
-            <unit value="copies"/>
+            <system value="http://unitsofmeasure.org"/>
+            <code value="1"/>
           </valueQuantity>
         </component>
       </Observation>

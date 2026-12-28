@@ -1,9 +1,5 @@
 # Taillenumfang Beispiel - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Taillenumfang Beispiel**
-
 ## Beispiel Observation: Taillenumfang Beispiel
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Taillenumfang](StructureDefinition-mii-pr-seltene-taillenumfang.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Taillenumfang](StructureDefinition-mii-pr-seltene-taillenumfang.md) version: 2027.0.0-ballot
 
 **status**: Final
 

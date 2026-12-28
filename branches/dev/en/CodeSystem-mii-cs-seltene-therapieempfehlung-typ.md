@@ -1,18 +1,6 @@
 # MII CS SE Therapieempfehlung Typ - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS SE Therapieempfehlung Typ**
-
 ## CodeSystem: MII CS SE Therapieempfehlung Typ 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-therapieempfehlung-typ | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-26 | *Computable Name*:MII_CS_Seltene_TherapieempfehlungTyp |
-
- 
-Therapietyp (kausal vs. symptomatisch) für Therapieempfehlungen bei seltenen Erkrankungen, abgeleitet aus MV GenomSeq 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -47,14 +35,11 @@ This Code system is referenced in the definition of the following value sets:
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -119,6 +104,10 @@ This Code system is referenced in the definition of the following value sets:
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-02"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-therapieempfehlung-typ",
   "version" : "2027.0.0-ballot",
@@ -126,7 +115,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS SE Therapieempfehlung Typ",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,9 +1,5 @@
 # Beispiel Ernährungstherapie-Empfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Ernährungstherapie-Empfehlung**
-
 ## Beispiel ServiceRequest: Beispiel Ernährungstherapie-Empfehlung
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
 
 **status**: Active
 
@@ -28,7 +24,7 @@ Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-
 
 **occurrence**: 2024-01-01 --> (ongoing)
 
-**reasonReference**: [Condition Phenylketonuria](Condition-mii-exa-seltene-condition-pku-diagnosis.md)
+**reasonReference**: [Condition Phenylketonurie](Condition-mii-exa-seltene-condition-pku-diagnosis.md)
 
 **note**: 
 

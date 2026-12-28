@@ -1,8 +1,5 @@
 # Extensions - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Extensions**
-
 ## Extensions
 
 This page lists the FHIR extensions defined by the **Seltene Erkrankungen** module (naming convention `MII_EX_<Module>_<Name>`). Extensions carry information the base resources and profiles cannot express; the profiles that use them are on the [Profiles](profiles.md) page.

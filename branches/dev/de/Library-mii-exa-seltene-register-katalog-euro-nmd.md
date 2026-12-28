@@ -1,16 +1,6 @@
 # Beispiel Register-Katalogeintrag (Library) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Register-Katalogeintrag (Library)**
-
 ## Library: Beispiel Register-Katalogeintrag (Library) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/Library/mii-exa-seltene-register-katalog-euro-nmd | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:ERNEuroNMDRegistry |
-| *Weitere Identifikatoren:*https://ern-euro-nmd.eu/fhir/sid/registry#EURO-NMD-REG | |
 
 -------
 
@@ -18,7 +8,27 @@
 
 -------
 
-**Exception parsing generated Narrative (see /tmp/liquid-cdad786b-50f1-43e8-86f3-9d8665f2e13e.html): unexpected non-end of element null::a at line 135 column 50**
+* Metadata: Title
+  * ?: ERN EURO-NMD Patient Registry — Katalogeintrag
+* Metadata: Version
+  * ?: 2027.0.0-ballot
+* Metadata: Identifier
+  * ?: EURO-NMD-REG
+* Metadata: Jurisdiction
+  * ?: Germany
+* Metadata: Steward (Publisher)
+  * ?: Medizininformatik Initiative
+* Metadata: Steward Contact
+  * ?: Medizininformatik Initiative
+* Metadata: Type
+  * ?: [http://terminology.hl7.org/CodeSystem/library-type](http://terminology.hl7.org/7.5.0/CodeSystem-library-type.html)#asset-collection
+* Metadata:  Parameters
+* Metadata: Parameter
+  * ?: None
+* Metadata:  Citations and References
+* Metadata: Documentation
+  * ?: **Document**:[https://ern-euro-nmd.eu/registry/ ![](external.png)](https://ern-euro-nmd.eu/registry/)
+* Metadata: Generated using version 0.5.8 of the sample-content-ig Liquid templates
 
 
 
@@ -43,7 +53,7 @@
       "code" : "asset-collection"
     }]
   },
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-12-28T14:19:46+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -61,7 +71,6 @@
   }],
   "relatedArtifact" : [{
     "type" : "documentation",
-    "url" : "https://ern-euro-nmd.eu/registry/",
     "document" : {
       "url" : "https://ern-euro-nmd.eu/registry/"
     }

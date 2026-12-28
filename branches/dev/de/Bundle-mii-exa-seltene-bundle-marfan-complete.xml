@@ -304,7 +304,7 @@
           </detail>
         </evidence>
         <note>
-          <text value="FBN1-Mutation c.3217G&gt;A (p.Gly1073Arg) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose."/>
+          <text value="FBN1-Mutation c.3217G&gt;A (p.Glu1073Lys) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose."/>
         </note>
       </Condition>
     </resource>
@@ -814,6 +814,9 @@
     <resource>
       <Observation>
         <id value="mii-exa-seltene-variant-fbn1-001"/>
+        <meta>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"/>
+        </meta>
         <language value="de"/>
         <text>
           <status value="generated"/>
@@ -825,11 +828,17 @@
             <code value="laboratory"/>
           </coding>
         </category>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v2-0074"/>
+            <code value="GE"/>
+          </coding>
+        </category>
         <code>
           <coding>
             <system value="http://loinc.org"/>
-            <code value="55233-1"/>
-            <display value="Genetic analysis master panel"/>
+            <code value="69548-6"/>
+            <display value="Genetic variant assessment"/>
           </coding>
         </code>
         <subject>
@@ -838,9 +847,9 @@
         <effectiveDateTime value="2024-12-20"/>
         <valueCodeableConcept>
           <coding>
-            <system value="http://snomed.info/sct"/>
-            <code value="10828004"/>
-            <display value="Positive"/>
+            <system value="http://loinc.org"/>
+            <code value="LA9633-4"/>
+            <display value="Present"/>
           </coding>
         </valueCodeableConcept>
         <interpretation>
@@ -851,6 +860,9 @@
           </coding>
         </interpretation>
         <note>
+          <text value="Klinische Bewertung der Variante: pathogen."/>
+        </note>
+        <note>
           <text value="Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom"/>
         </note>
         <component>
@@ -858,7 +870,6 @@
             <coding>
               <system value="http://loinc.org"/>
               <code value="48018-6"/>
-              <display value="Gene studied [ID]"/>
             </coding>
           </code>
           <valueCodeableConcept>
@@ -874,11 +885,13 @@
             <coding>
               <system value="http://loinc.org"/>
               <code value="48004-6"/>
-              <display value="DNA change (c.HGVS)"/>
             </coding>
           </code>
           <valueCodeableConcept>
-            <text value="c.3217G&gt;A"/>
+            <coding>
+              <system value="http://varnomen.hgvs.org"/>
+              <code value="NM_000138.5:c.3217G&gt;A"/>
+            </coding>
           </valueCodeableConcept>
         </component>
         <component>
@@ -886,26 +899,12 @@
             <coding>
               <system value="http://loinc.org"/>
               <code value="48005-3"/>
-              <display value="Amino acid change (pHGVS)"/>
-            </coding>
-          </code>
-          <valueCodeableConcept>
-            <text value="p.Gly1073Arg"/>
-          </valueCodeableConcept>
-        </component>
-        <component>
-          <code>
-            <coding>
-              <system value="http://loinc.org"/>
-              <code value="53037-8"/>
-              <display value="Genetic variation clinical significance [Imp]"/>
             </coding>
           </code>
           <valueCodeableConcept>
             <coding>
-              <system value="http://loinc.org"/>
-              <code value="LA6668-3"/>
-              <display value="Pathogenic"/>
+              <system value="http://varnomen.hgvs.org"/>
+              <code value="NP_000129.3:p.Glu1073Lys"/>
             </coding>
           </valueCodeableConcept>
         </component>

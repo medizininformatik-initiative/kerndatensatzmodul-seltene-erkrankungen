@@ -1,8 +1,5 @@
 # Capability Statements - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Capability Statements**
-
 ## Capability Statements
 
 The CapabilityStatement defines the expected capabilities of a conformant system implementing the Rare Diseases core data set module of the Medical Informatics Initiative.

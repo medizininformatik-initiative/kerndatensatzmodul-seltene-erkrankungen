@@ -1,9 +1,5 @@
 # Beispiel Registerteilnahme — ERN EURO-NMD - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Registerteilnahme — ERN EURO-NMD**
-
 ## Beispiel ResearchSubject: Beispiel Registerteilnahme — ERN EURO-NMD
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Registerteilnahme](StructureDefinition-mii-pr-seltene-registerteilnahme.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Registerteilnahme](StructureDefinition-mii-pr-seltene-registerteilnahme.md) version: 2027.0.0-ballot
 
 **MII EX SE Register**: [ERN EURO-NMD Patient Registry — Katalogeintrag](Library-mii-exa-seltene-register-katalog-euro-nmd.md)
 

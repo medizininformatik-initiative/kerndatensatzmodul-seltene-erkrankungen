@@ -1,9 +1,5 @@
 # Klinische Beurteilung - Nachsorge - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Klinische Beurteilung - Nachsorge**
-
 ## Beispiel ClinicalImpression: Klinische Beurteilung - Nachsorge
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene-clinical-impression.md) version: 2027.0.0-ballot
+Profil: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene-clinical-impression.md) version: 2027.0.0-ballot
 
 **status**: Completed
 

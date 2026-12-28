@@ -1,9 +1,5 @@
 # Beispiel Physiotherapie bei SMA - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Physiotherapie bei SMA**
-
 ## Example ServiceRequest: Beispiel Physiotherapie bei SMA
 
 -------

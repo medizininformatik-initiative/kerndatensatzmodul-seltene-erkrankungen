@@ -1,9 +1,5 @@
 # SMA Patient - Neugeborenes Mädchen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **SMA Patient - Neugeborenes Mädchen**
-
 ## Example Patient: SMA Patient - Neugeborenes Mädchen
 
 -------

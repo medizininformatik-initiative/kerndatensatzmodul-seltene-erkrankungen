@@ -1,8 +1,5 @@
 # Guidance - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
 Following the model of the European data set ([CDS-ERDRI.eu](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/JRC-2018-00192-00-00-DE-TRA-00-Final.pdf)) and the French data set ([SDM-MR.fr](https://www.bndmr.fr/les-donnees-collectees/le-set-de-donnees-minimal/)), this IG derives the goal of striving for the documentation of uniform, interoperable minimal base data sets in as many institutions as possible, at as many clinical workstations as possible, for as many people affected by rare diseases as possible, as well as by affected persons themselves.

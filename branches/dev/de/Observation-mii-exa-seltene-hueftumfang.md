@@ -1,9 +1,5 @@
 # Hüftumfang Beispiel - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Hüftumfang Beispiel**
-
 ## Beispiel Observation: Hüftumfang Beispiel
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Hüftumfang](StructureDefinition-mii-pr-seltene-hueftumfang.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Hüftumfang](StructureDefinition-mii-pr-seltene-hueftumfang.md) version: 2027.0.0-ballot
 
 **status**: Final
 

@@ -1,9 +1,5 @@
 # Echokardiographie - Aortenwurzeldurchmesser - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Echokardiographie - Aortenwurzeldurchmesser**
-
 ## Beispiel Observation: Echokardiographie - Aortenwurzeldurchmesser
 
 -------

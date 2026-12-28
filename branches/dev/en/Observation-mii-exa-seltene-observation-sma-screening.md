@@ -1,9 +1,5 @@
 # SMA Neugeborenenscreening Ergebnis - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **SMA Neugeborenenscreening Ergebnis**
-
 ## Example Observation: SMA Neugeborenenscreening Ergebnis
 
 -------

@@ -1,18 +1,6 @@
 # MII Profile SE Symptom Condition - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Profile SE Symptom Condition**
-
 ## Resource Profile: MII Profile SE Symptom Condition 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-symptom-condition | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-26 | *Computable Name*:MII_PR_Seltene_Symptom_Condition |
-
- 
-Profile for symptom-based conditions in the context of rare diseases. This profile captures symptomatic conditions with temporal characteristics, complementing the HPO Assessment Observation profile. 
 
 This profile describes symptom-based conditions in the context of rare diseases. It records symptomatic conditions with temporal characteristics and complements the HPO assessment observation profile.
 
@@ -94,7 +82,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -113,6 +101,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
   },
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "shareable"
   },
@@ -121,29 +117,26 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
     "valueCode" : "publishable"
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
-    "valueMarkdown" : "Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
+    "valueMarkdown" : "Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-        "code" : "C4873"
+        "code" : "C4876"
       }]
     }
   },
@@ -152,7 +145,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "info@medizininformatik-initiative.de"
       }]
     }
   },
@@ -201,6 +194,16 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-18"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-symptom-condition",
   "version" : "2027.0.0-ballot",
@@ -208,7 +211,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
   "title" : "MII Profile SE Symptom Condition",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -348,61 +351,15 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
     {
       "id" : "Condition.code.coding",
       "path" : "Condition.code.coding",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "pattern",
-          "path" : "$this"
-        }],
-        "description" : "Slicing für verschiedene Codesysteme zur Symptom-Codierung",
-        "ordered" : false,
-        "rules" : "open"
-      },
       "mustSupport" : true
     },
     {
-      "id" : "Condition.code.coding:hpoCoding",
+      "id" : "Condition.code.coding:sct",
       "path" : "Condition.code.coding",
-      "sliceName" : "hpoCoding",
-      "short" : "HPO Code für das Symptom",
-      "definition" : "Human Phenotype Ontology Code zur Beschreibung des phänotypischen Symptoms",
-      "min" : 0,
-      "max" : "1",
-      "patternCoding" : {
-        "system" : "http://human-phenotype-ontology.org"
-      },
-      "mustSupport" : true,
-      "mapping" : [{
-        "identity" : "SE-LogicalModel",
-        "map" : "anamneseUndDiagnostik.phaenotypisierung.hpoTerm",
-        "comment" : "HPO-Term des Symptoms"
-      }]
-    },
-    {
-      "id" : "Condition.code.coding:hpoCoding.system",
-      "path" : "Condition.code.coding.system",
-      "min" : 1
-    },
-    {
-      "id" : "Condition.code.coding:hpoCoding.code",
-      "path" : "Condition.code.coding.code",
-      "min" : 1
-    },
-    {
-      "id" : "Condition.code.coding:hpoCoding.display",
-      "path" : "Condition.code.coding.display",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Condition.code.coding:snomedCoding",
-      "path" : "Condition.code.coding",
-      "sliceName" : "snomedCoding",
+      "sliceName" : "sct",
       "short" : "SNOMED CT Code für das Symptom",
       "definition" : "SNOMED CT Code zur klinischen Beschreibung des Symptoms",
-      "min" : 0,
       "max" : "1",
-      "patternCoding" : {
-        "system" : "http://snomed.info/sct"
-      },
       "mustSupport" : true,
       "mapping" : [{
         "identity" : "SE-LogicalModel",
@@ -411,31 +368,27 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
       }]
     },
     {
-      "id" : "Condition.code.coding:snomedCoding.system",
+      "id" : "Condition.code.coding:sct.system",
       "path" : "Condition.code.coding.system",
       "min" : 1
     },
     {
-      "id" : "Condition.code.coding:snomedCoding.code",
+      "id" : "Condition.code.coding:sct.code",
       "path" : "Condition.code.coding.code",
       "min" : 1
     },
     {
-      "id" : "Condition.code.coding:snomedCoding.display",
+      "id" : "Condition.code.coding:sct.display",
       "path" : "Condition.code.coding.display",
       "mustSupport" : true
     },
     {
-      "id" : "Condition.code.coding:icd10GMCoding",
+      "id" : "Condition.code.coding:icd10-gm",
       "path" : "Condition.code.coding",
-      "sliceName" : "icd10GMCoding",
+      "sliceName" : "icd10-gm",
       "short" : "ICD-10-GM Code für das Symptom",
       "definition" : "ICD-10 German Modification Code für die Symptom-Klassifikation",
-      "min" : 0,
       "max" : "1",
-      "patternCoding" : {
-        "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm"
-      },
       "mustSupport" : true,
       "mapping" : [{
         "identity" : "SE-LogicalModel",
@@ -444,17 +397,46 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
       }]
     },
     {
-      "id" : "Condition.code.coding:icd10GMCoding.system",
+      "id" : "Condition.code.coding:icd10-gm.system",
       "path" : "Condition.code.coding.system",
       "min" : 1
     },
     {
-      "id" : "Condition.code.coding:icd10GMCoding.code",
+      "id" : "Condition.code.coding:icd10-gm.code",
       "path" : "Condition.code.coding.code",
       "min" : 1
     },
     {
-      "id" : "Condition.code.coding:icd10GMCoding.display",
+      "id" : "Condition.code.coding:icd10-gm.display",
+      "path" : "Condition.code.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.code.coding:hpo",
+      "path" : "Condition.code.coding",
+      "sliceName" : "hpo",
+      "short" : "HPO Code für das Symptom",
+      "definition" : "Human Phenotype Ontology Code zur Beschreibung des phänotypischen Symptoms",
+      "max" : "1",
+      "mustSupport" : true,
+      "mapping" : [{
+        "identity" : "SE-LogicalModel",
+        "map" : "anamneseUndDiagnostik.phaenotypisierung.hpoTerm",
+        "comment" : "HPO-Term des Symptoms"
+      }]
+    },
+    {
+      "id" : "Condition.code.coding:hpo.system",
+      "path" : "Condition.code.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "Condition.code.coding:hpo.code",
+      "path" : "Condition.code.coding.code",
+      "min" : 1
+    },
+    {
+      "id" : "Condition.code.coding:hpo.display",
       "path" : "Condition.code.coding.display",
       "mustSupport" : true
     },
@@ -525,7 +507,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
       "id" : "Condition.onset[x]",
       "path" : "Condition.onset[x]",
       "short" : "Beginn der Symptom-Erkrankung",
-      "definition" : "Geschätztes oder tatsächliches Datum, Alter oder Zeitraum, wann die Symptom-Erkrankung begann. Die Lebensphase steht kodiert in der Extension lebensphase auf onsetPeriod.start bzw. onsetPeriod.end.",
+      "definition" : "Geschätztes oder tatsächliches Datum, Alter oder Zeitraum, wann die Symptom-Erkrankung begann. Die Lebensphase steht kodiert in der Extension lebensphase auf onsetRange.",
       "type" : [{
         "code" : "dateTime"
       },
@@ -537,6 +519,32 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
       },
       {
         "code" : "Range"
+      }]
+    },
+    {
+      "id" : "Condition.onset[x]:onsetDateTime",
+      "path" : "Condition.onset[x]",
+      "sliceName" : "onsetDateTime",
+      "type" : [{
+        "code" : "dateTime"
+      }],
+      "mapping" : [{
+        "identity" : "SE-LogicalModel",
+        "map" : "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.zeitraumSymptom",
+        "comment" : "Startdatum des Symptoms"
+      }]
+    },
+    {
+      "id" : "Condition.onset[x]:onsetAge",
+      "path" : "Condition.onset[x]",
+      "sliceName" : "onsetAge",
+      "type" : [{
+        "code" : "Age"
+      }],
+      "mapping" : [{
+        "identity" : "SE-LogicalModel",
+        "map" : "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.alterSymptom",
+        "comment" : "Alter bei Symptombeginn"
       }]
     },
     {
@@ -557,21 +565,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
       }]
     },
     {
-      "id" : "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von",
-      "path" : "Condition.onset[x].start.extension",
-      "sliceName" : "lebensphase-von",
-      "short" : "Lebensphase bei Symptombeginn"
-    },
-    {
-      "id" : "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von.value[x]",
-      "path" : "Condition.onset[x].start.extension.value[x]",
-      "mapping" : [{
-        "identity" : "SE-LogicalModel",
-        "map" : "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.lebensphase",
-        "comment" : "Lebensphase bei Symptombeginn"
-      }]
-    },
-    {
       "id" : "Condition.onset[x]:onsetPeriod.end",
       "path" : "Condition.onset[x].end",
       "mapping" : [{
@@ -581,61 +574,31 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
       }]
     },
     {
-      "id" : "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis",
-      "path" : "Condition.onset[x].end.extension",
-      "sliceName" : "lebensphase-bis",
-      "short" : "Lebensphase bei Symptomende"
+      "id" : "Condition.onset[x]:onsetRange",
+      "path" : "Condition.onset[x]",
+      "sliceName" : "onsetRange",
+      "type" : [{
+        "code" : "Range"
+      }]
     },
     {
-      "id" : "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis.value[x]",
-      "path" : "Condition.onset[x].end.extension.value[x]",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn",
+      "path" : "Condition.onset[x].extension",
+      "sliceName" : "Lebensphase-Beginn",
+      "short" : "Lebensphase bei Symptombeginn"
+    },
+    {
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x]",
+      "path" : "Condition.onset[x].extension.value[x]",
       "mapping" : [{
         "identity" : "SE-LogicalModel",
         "map" : "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.lebensphase",
-        "comment" : "Lebensphase bei Symptomende"
-      }]
-    },
-    {
-      "id" : "Condition.onset[x]:onsetDateTime",
-      "path" : "Condition.onset[x]",
-      "sliceName" : "onsetDateTime",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "dateTime"
-      }],
-      "mapping" : [{
-        "identity" : "SE-LogicalModel",
-        "map" : "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.zeitraumSymptom",
-        "comment" : "Startdatum des Symptoms"
-      }]
-    },
-    {
-      "id" : "Condition.onset[x]:onsetAge",
-      "path" : "Condition.onset[x]",
-      "sliceName" : "onsetAge",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Age"
-      }],
-      "mapping" : [{
-        "identity" : "SE-LogicalModel",
-        "map" : "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.alterSymptom",
-        "comment" : "Alter bei Symptombeginn"
+        "comment" : "Lebensphase bei Symptombeginn"
       }]
     },
     {
       "id" : "Condition.abatement[x]",
       "path" : "Condition.abatement[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      },
       "short" : "Auflösung der Symptom-Erkrankung",
       "definition" : "Datum, Alter oder Zeitraum, wann die Symptom-Erkrankung abgeklungen ist oder in Remission ging",
       "type" : [{
@@ -649,15 +612,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
       },
       {
         "code" : "Range"
-      }],
-      "mustSupport" : true
+      }]
     },
     {
       "id" : "Condition.abatement[x]:abatementDateTime",
       "path" : "Condition.abatement[x]",
       "sliceName" : "abatementDateTime",
-      "min" : 0,
-      "max" : "1",
       "type" : [{
         "code" : "dateTime"
       }],
@@ -736,8 +696,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-sy
       "id" : "Condition.note",
       "path" : "Condition.note",
       "short" : "Zusätzliche Anmerkungen zur Symptom-Erkrankung",
-      "definition" : "Zusätzliche Beschreibung der Symptom-Erkrankung, die in anderen Feldern nicht erfasst ist",
-      "mustSupport" : true
+      "definition" : "Zusätzliche Beschreibung der Symptom-Erkrankung, die in anderen Feldern nicht erfasst ist"
     }]
   }
 }

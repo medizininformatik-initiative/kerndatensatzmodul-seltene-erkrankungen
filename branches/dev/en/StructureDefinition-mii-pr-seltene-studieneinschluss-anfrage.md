@@ -1,18 +1,6 @@
 # MII PR SE Studieneinschluss Anfrage - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR SE Studieneinschluss Anfrage**
-
 ## Resource Profile: MII PR SE Studieneinschluss Anfrage 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-26 | *Computable Name*:MII_PR_Seltene_Studieneinschluss_Anfrage |
-
- 
-Anfrage zum Studieneinschluss 
 
 This profile describes a request for the enrollment of a patient with a rare disease in a clinical study. It enables the structured recording of study requests and their status in the context of care and research for rare diseases. It is modeled on the MTB implementation (Molecular Tumor Board).
 
@@ -30,7 +18,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -65,6 +53,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -144,7 +133,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
   "title" : "MII PR SE Studieneinschluss Anfrage",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

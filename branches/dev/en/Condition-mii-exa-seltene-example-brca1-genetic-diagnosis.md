@@ -1,9 +1,5 @@
 # Hereditäres Mamma- und Ovarialkarzinom-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Hereditäres Mamma- und Ovarialkarzinom-Syndrom**
-
 ## Example Condition: Hereditäres Mamma- und Ovarialkarzinom-Syndrom
 
 -------

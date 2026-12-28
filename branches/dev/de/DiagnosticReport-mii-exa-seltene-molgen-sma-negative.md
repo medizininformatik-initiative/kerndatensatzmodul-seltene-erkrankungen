@@ -1,9 +1,5 @@
 # SMA Genetik - Negativbefund - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **SMA Genetik - Negativbefund**
-
 ## Beispiel DiagnosticReport: SMA Genetik - Negativbefund
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-## Genetic analysis report (Laboratory) 
+### Genetic analysis report (Laboratory) 
 
 | | |
 | :--- | :--- |
@@ -22,7 +18,7 @@
 **Report Details**
 
 * **Code**: [Genetic variant assessment](Observation-mii-exa-seltene-molgen-smn1-normal-copies.md)
-  * **Value**: Normal result
+  * **Wert**: Absent
   * **Flags**: Final,Normal
   * **Note**: > Normale Kopienanzahl des SMN1-Gens. SMA ausgeschlossen.
 

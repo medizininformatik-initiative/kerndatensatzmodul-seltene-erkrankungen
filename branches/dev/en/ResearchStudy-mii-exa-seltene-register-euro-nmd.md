@@ -1,9 +1,5 @@
 # Beispiel Register als ResearchStudy — ERN EURO-NMD - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Register als ResearchStudy — ERN EURO-NMD**
-
 ## Example ResearchStudy: Beispiel Register als ResearchStudy — ERN EURO-NMD
 
 -------

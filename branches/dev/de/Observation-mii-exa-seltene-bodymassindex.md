@@ -1,9 +1,5 @@
 # Body Mass Index (BMI) Example - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Body Mass Index (BMI) Example**
-
 ## Beispiel Observation: Body Mass Index (BMI) Example
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [Body Mass Index (BMI) of the patient](StructureDefinition-mii-pr-seltene-bodymassindex.md) version: 2027.0.0-ballot
+Profil: [Body Mass Index (BMI) of the patient](StructureDefinition-mii-pr-seltene-bodymassindex.md) version: 2027.0.0-ballot
 
 **status**: Final
 

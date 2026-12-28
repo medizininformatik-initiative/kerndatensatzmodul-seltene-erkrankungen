@@ -1,9 +1,5 @@
 # Katarakt bilateral - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Katarakt bilateral**
-
 ## Beispiel Condition: Katarakt bilateral
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
 
 **Condition Asserted Date**: 2024-10-15
 
@@ -37,7 +33,7 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 | | | |
 | :--- | :--- | :--- |
 | - | **Code** | **Detail** |
-| * | Cataract | [Observation Cataract](Observation-mii-exa-seltene-symptom-cataract.md) |
+| * | Cataract | [Observation Katarakt bilateral](Observation-mii-exa-seltene-symptom-cataract.md) |
 
 **note**: 
 

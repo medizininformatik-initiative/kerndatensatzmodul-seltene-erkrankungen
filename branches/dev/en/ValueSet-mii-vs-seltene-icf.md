@@ -1,18 +1,6 @@
 # MII VS SE ICF Categories - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS SE ICF Categories**
-
 ## ValueSet: MII VS SE ICF Categories 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-icf | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-26 | *Computable Name*:MII_VS_Seltene_ICF |
-
- 
-All categories of the WHO International Classification of Functioning, Disability and Health. Defined intensionally over the whole classification rather than enumerated: which categories are relevant depends entirely on the disease, and any curated subset would be wrong for the next rare disease. German display text comes from the BfArM language supplement, so the value set does not need a German twin. 
 
  **References** 
 
@@ -57,14 +45,11 @@ All categories of the WHO International Classification of Functioning, Disabilit
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -133,6 +118,10 @@ All categories of the WHO International Classification of Functioning, Disabilit
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/valueset-supplement",
     "valueCanonical" : "https://terminologien.bfarm.de/fhir/CodeSystem/icf-translation|2005"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-02"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-icf",
   "version" : "2027.0.0-ballot",
@@ -140,7 +129,7 @@ All categories of the WHO International Classification of Functioning, Disabilit
   "title" : "MII VS SE ICF Categories",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

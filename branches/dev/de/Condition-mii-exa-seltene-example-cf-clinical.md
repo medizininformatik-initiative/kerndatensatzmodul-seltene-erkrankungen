@@ -1,9 +1,5 @@
 # Mukoviszidose - Klinischer Verdacht - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Mukoviszidose - Klinischer Verdacht**
-
 ## Beispiel Condition: Mukoviszidose - Klinischer Verdacht
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
 
 **Condition Asserted Date**: 2024-08-10
 
@@ -30,11 +26,11 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 
 **recordedDate**: 2024-08-10
 
-> **evidence****code**: Asthma**detail**: [Observation Asthma](Observation-mii-exa-seltene-recurrent-respiratory-infections.md)
+> **evidence****code**: Asthma**detail**: [Observation Rezidivierende Atemwegsinfektionen](Observation-mii-exa-seltene-recurrent-respiratory-infections.md)
 
-> **evidence****code**: Chronic diarrhea**detail**: [Observation Chronic diarrhea](Observation-mii-exa-seltene-chronic-diarrhea.md)
+> **evidence****code**: Chronic diarrhea**detail**: [Observation Chronische Diarrhoe](Observation-mii-exa-seltene-chronic-diarrhea.md)
 
-> **evidence****code**: Failure to thrive**detail**: [Observation Failure to thrive](Observation-mii-exa-seltene-failure-to-thrive.md)
+> **evidence****code**: Failure to thrive**detail**: [Observation Gedeihstörung](Observation-mii-exa-seltene-failure-to-thrive.md)
 
 **note**: 
 

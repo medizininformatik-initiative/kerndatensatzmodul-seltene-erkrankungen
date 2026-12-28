@@ -1,11 +1,8 @@
 # Metadaten-Übersicht - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Metadaten-Übersicht**
-
 ## Metadaten-Übersicht
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Diese Seite beschreibt die maschinenlesbaren Metadaten des Moduls **Seltene Erkrankungen**. Sie existieren, damit die Artefakte dieses Leitfadens auffindbar, bewertbar, validierbar, zitierbar, steuerbar und wiederverwendbar sind — für Menschen wie für Software.
 
@@ -17,13 +14,13 @@ Was unten folgt, ist ausschließlich das, was **dieses** Modul deklariert.
 
 Das Vorgehen ist vorläufig: Es hält den derzeit genutzten CRMI-Ansatz fest und kann angepasst werden, wenn CRMI reift, sich der KDS-Veröffentlichungsprozess weiterentwickelt und die FAIR-Bewertung von FHIR-Leitfäden konkreter wird.
 
-#### Geltungsbereich
+### Geltungsbereich
 
 CRMI-Metadaten beschreiben die FHIR-Spezifikationsartefakte selbst. Sie sind überwiegend beschreibend und ändern die klinischen oder technischen Konformitätsanforderungen der Profile, ValueSets, CodeSysteme, logischen Modelle, CapabilityStatements und Beispiele **nicht**. Eine Ausnahme sind die Manifest-Parameter: Sie dokumentieren und stützen den Veröffentlichungs- und Validierungskontext — Terminologie-Expansion und kanonische Versions-Pinnung — und können damit die erzeugte Ausgabe und die Validierungsergebnisse beeinflussen.
 
 Die Metadaten sind in den erzeugten FHIR-Ressourcen einsehbar, insbesondere in den JSON- und XML-Darstellungen, die von jeder Artefaktseite verlinkt sind, sowie im [herunterladbaren Paket](downloads.md).
 
-#### Abdeckung des CRMI-Artefaktmanagements
+### Abdeckung des CRMI-Artefaktmanagements
 
 CRMI gliedert das Artefaktmanagement in Lebenszyklus-Phasen und begleitende Aspekte. Dieser Leitfaden setzt nicht jede CRMI-Fähigkeit um, sondern die Teile, die für die Veröffentlichung eines KDS-Moduls unmittelbar nützlich sind.
 
@@ -39,7 +36,7 @@ CRMI gliedert das Artefaktmanagement in Lebenszyklus-Phasen und begleitende Aspe
 
 Dieser Leitfaden definiert keine `CRMIManifestLibrary`, keine CRMI-Repository-Operationen wie `$package` oder `$data-requirements`, keine Veröffentlichung über ein Knowledge Artifact Repository, keine Syndication-Feeds und keine Artefakt-Signierung. Das kann künftige Arbeit am Release-Workflow aufgreifen.
 
-#### Von diesem Leitfaden deklarierte CRMI-Metadaten
+### Von diesem Leitfaden deklarierte CRMI-Metadaten
 
 Die folgenden CRMI-Metadaten werden in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-seltene-erkrankungen/blob/main/sushi-config.yaml) gesetzt und landen in der erzeugten `ImplementationGuide`-Ressource.
 
@@ -62,7 +59,7 @@ In diesem Gerüst nicht aktiviert, aber als auskommentierte Blöcke in `sushi-co
 * [Artifact Related Artifact](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html) — eine Literaturangabe zum Modul.
 * [CQF Expansion Parameters](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-cqf-expansionParameters.html) zusammen mit einer [CRMI-Manifest-Parameters](https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-manifestparameters.html)-Ressource und den Parametern `path-expansion-params` / `pin-manifest`.
 
-##### CRMI-Profile auf den eigenen Artefakten
+#### CRMI-Profile auf den eigenen Artefakten
 
 Seit dem 2026-09-11 beansprucht jedes Artefakt dieses Moduls die passenden CRMI-Profile und trägt dieselben Governance-Metadaten wie der `ImplementationGuide` selbst. Die Regeln stehen in [`input/fsh/rulesets/crmi.fsh`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-seltene-erkrankungen/blob/main/input/fsh/rulesets/crmi.fsh), aus `kerndatensatz-basis` portiert, und werden über je ein Sammel-RuleSet pro Artefakttyp angewandt:
 
@@ -79,11 +76,11 @@ Neben dem Profilanspruch trägt jedes Artefakt `cqf-knowledgeCapability`, `artif
 
 > **Offener Punkt für den Ballot:** Drei Profile leiten von einem Profil eines Nachbarmoduls ab — die beiden Diagnoseprofile vom `Diagnose`-Profil aus `kerndatensatz-base`, die Therapieempfehlung vom `MedicationRequest`-Profil aus `kerndatensatz-medikation`. Eine abgeleitete `StructureDefinition` erbt die Metadaten-Extensions ihres Elternprofils, und die nennen den Autor des **Elternmoduls**. Diese drei beanspruchen deshalb nur die CRMI-Profile und wiederholen die Metadaten nicht: Ein andersartiger Wert lässt sich am selben Extension-Index nicht ersetzen, ohne dass beide stehen bleiben. Ob ein abgeleitetes Profil die Governance-Metadaten seines Elternmoduls überhaupt erben sollte, ist eine Frage der MII-weiten Konventionen und nicht dieses Moduls.
 
-##### CodeSystem-Supplements
+#### CodeSystem-Supplements
 
 Veröffentlicht ein Modul CodeSystem-Supplements, ist zu beachten: Das CRMI-Profil **ShareableCodeSystem** verlangt `CodeSystem.caseSensitive`, während die FHIR-Validierung warnt, dass ein Supplement `caseSensitive` nicht erneut angeben sollte, weil das dem ergänzten CodeSystem widersprechen könnte. [kerndatensatz-basis](https://github.com/medizininformatik-initiative/kerndatensatz-basis) beansprucht deshalb bei Supplements nur das **Publishable**-CRMI-Profil und lässt das Shareable-Profil weg.
 
-#### Versionierung und Paket-Provenienz
+### Versionierung und Paket-Provenienz
 
 Das menschenlesbare Versionsschema beschreibt die Seite [Versionierung](version-history.md). Dieser Abschnitt beschreibt, wie diese Politik als CRMI-Metadaten ausgedrückt wird.
 
@@ -98,7 +95,7 @@ Das Modul verwendet die Kalender-Versionierung in der SemVer-kompatiblen numeris
 
 `resource-effectivePeriod` ergänzt dies um den vorgesehenen Geltungszeitraum. Version, Versionsalgorithmus, Versionspolitik, Paketquelle und Geltungszeitraum zusammen erlauben Lesenden und Werkzeugen die Entscheidung, ob ein Artefakt zum erwarteten Release gehört und ob seine Metadaten zur implementierten Version passen.
 
-#### Manifest und Reproduzierbarkeit
+### Manifest und Reproduzierbarkeit
 
 Kanonische Referenzen werden im gebauten Paket gepinnt (`pin-canonicals: pin-all` in `sushi-config.yaml`); das ist eine CRMI-Erwartung und macht die Ausgabe stabil.
 
@@ -113,7 +110,7 @@ Das Saatgut pinnt die beiden Dinge, die der Build nicht selbst herleiten kann:
 
 Alles Weitere im publizierten Manifest ist die Mitschrift des Builds über das, was er aufgelöst hat — und damit die Stelle, an der nachzusehen ist, wenn eine Expansion exakt reproduziert werden soll.
 
-#### Bezug zu FAIR
+### Bezug zu FAIR
 
 Die [FAIR-Prinzipien](https://www.go-fair.org/fair-principles/) beschreiben Ziele dafür, digitale Objekte auffindbar (Findable), zugänglich (Accessible), interoperabel (Interoperable) und wiederverwendbar (Reusable) zu machen. Dieser Abschnitt ist eine informative Selbsteinschätzung, wie die CRMI-Metadaten dieses Leitfadens eine FAIR-konforme Veröffentlichung von FHIR-Spezifikationsartefakten unterstützen.
 
@@ -146,7 +143,7 @@ Die mitgelieferten Beispielinstanzen zeigen FAIR-relevante FHIR-Strukturen für 
 
 Die Tabelle führt bewusst nur die Indikatoren der Priorität **Essential** auf. Die Indikatoren **Important** und **Useful** werden hier nicht bewertet: Dieser Abschnitt ist eine informative Selbsteinschätzung, und eine längere Tabelle würde ein Maß an förmlicher Prüfung nahelegen, das nicht stattgefunden hat. Die vollständige Tabelle führt `kerndatensatz-basis` für Module, die das ganze Bild wollen.
 
-#### Praktische Nutzung
+### Praktische Nutzung
 
 Implementierende können diese Metadaten nutzen, um
 

@@ -1,9 +1,5 @@
 # SMN1 Gen - Homozygote Deletion - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **SMN1 Gen - Homozygote Deletion**
-
 ## Beispiel Observation: SMN1 Gen - Homozygote Deletion
 
 -------
@@ -12,17 +8,19 @@
 
 -------
 
+Profil: [MII PR MolGen Variante](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html) version: 2027.0.2
+
 **status**: Final
 
-**category**: Laboratory
+**category**: Laboratory, Genetik
 
-**code**: Genetic analysis master panel
+**code**: Genetic variant assessment
 
 **subject**: [Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)](Patient-mii-exa-seltene-patient-sma-001.md)
 
 **effective**: 2024-07-26
 
-**value**: Positive
+**value**: Present
 
 **interpretation**: Positive
 
@@ -39,7 +37,7 @@ Homozygote Deletion des SMN1-Gens, krankheitsursächlich für SMA
 
 > **component****code**: Allelic state**value**: Homozygous
 
-> **component****code**: Copy Number**value**: 0 copies
+> **component****code**: Genomic structural variant copy number**value**: 0 1 (Details: UCUM code1 = '1')
 
 
 
@@ -49,18 +47,27 @@ Homozygote Deletion des SMN1-Gens, krankheitsursächlich für SMA
 {
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-variant-smn1-001",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"]
+  },
   "status" : "final",
   "category" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
       "code" : "laboratory"
     }]
+  },
+  {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v2-0074",
+      "code" : "GE"
+    }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "55233-1",
-      "display" : "Genetic analysis master panel"
+      "code" : "69548-6",
+      "display" : "Genetic variant assessment"
     }]
   },
   "subject" : {
@@ -69,9 +76,9 @@ Homozygote Deletion des SMN1-Gens, krankheitsursächlich für SMA
   "effectiveDateTime" : "2024-07-26",
   "valueCodeableConcept" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "10828004",
-      "display" : "Positive"
+      "system" : "http://loinc.org",
+      "code" : "LA9633-4",
+      "display" : "Present"
     }]
   },
   "interpretation" : [{
@@ -88,8 +95,7 @@ Homozygote Deletion des SMN1-Gens, krankheitsursächlich für SMA
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48018-6",
-        "display" : "Gene studied [ID]"
+        "code" : "48018-6"
       }]
     },
     "valueCodeableConcept" : {
@@ -104,20 +110,22 @@ Homozygote Deletion des SMN1-Gens, krankheitsursächlich für SMA
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "62374-4",
-        "display" : "Human reference sequence assembly version"
+        "code" : "62374-4"
       }]
     },
     "valueCodeableConcept" : {
-      "text" : "GRCh38"
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "LA26806-2",
+        "display" : "GRCh38"
+      }]
     }
   },
   {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "53034-5",
-        "display" : "Allelic state"
+        "code" : "53034-5"
       }]
     },
     "valueCodeableConcept" : {
@@ -130,11 +138,15 @@ Homozygote Deletion des SMN1-Gens, krankheitsursächlich für SMA
   },
   {
     "code" : {
-      "text" : "Copy Number"
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "82155-3"
+      }]
     },
     "valueQuantity" : {
       "value" : 0,
-      "unit" : "copies"
+      "system" : "http://unitsofmeasure.org",
+      "code" : "1"
     }
   }]
 }

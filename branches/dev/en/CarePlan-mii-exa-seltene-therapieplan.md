@@ -1,9 +1,5 @@
 # Therapieplan Example - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Therapieplan Example**
-
 ## Example CarePlan: Therapieplan Example
 
 -------
@@ -24,9 +20,9 @@ Profile: [MII PR SE Therapieplan](StructureDefinition-mii-pr-seltene-therapiepla
 
 **created**: 2023-03-28
 
-> **activity****reference**: [MedicationRequest: status = active; intent = proposal; category = Gentherapie,Kausal; medication[x] = ONASEMNOGENE ABEPARVOVEC; note = Einmalige intravenöse Infusion der Gentherapie](MedicationRequest-mii-exa-seltene-therapieempfehlung-gentherapie-sma.md)
+> **activity****reference**: [MedicationRequest: status = active; intent = proposal; category = Gentherapie,Kausal; medication[x] = Zolgensma; note = Einmalige intravenöse Infusion der Gentherapie](MedicationRequest-mii-exa-seltene-therapieempfehlung-gentherapie-sma.md)
 
-> **activity****reference**: [ServiceRequest Physical therapy procedure](ServiceRequest-mii-exa-seltene-therapieempfehlung-physiotherapie-sma.md)
+> **activity****reference**: [ServiceRequest Physiotherapie zur Erhaltung der motorischen Funktionen](ServiceRequest-mii-exa-seltene-therapieempfehlung-physiotherapie-sma.md)
 
 > **activity****reference**: [ServiceRequest Referral to clinical trial (procedure)](ServiceRequest-mii-exa-seltene-studieneinschluss-anfrage.md)
 

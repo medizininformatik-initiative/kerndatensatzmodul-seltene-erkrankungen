@@ -1,9 +1,5 @@
 # SMA - Genetisch ausgeschlossen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **SMA - Genetisch ausgeschlossen**
-
 ## Beispiel Condition: SMA - Genetisch ausgeschlossen
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
 
 **Condition Asserted Date**: 2024-07-26
 

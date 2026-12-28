@@ -1,15 +1,12 @@
 # CodeSystems - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **CodeSystems**
-
 ## CodeSystems
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 > **Hinweis zum BfArM Terminologieserver:** Die nachfolgend beschriebenen Kodesysteme ICD-10-GM und ORPHAcodes können über den [Terminologieserver des BfArM](https://www.bfarm.de/DE/Kodiersysteme/Terminologieserver/_node.html) abgerufen und in FHIR-basierten Systemen genutzt werden. Der Server stellt diese Terminologien als FHIR-konforme CodeSystem- und ValueSet-Ressourcen zur Verfügung.
 
-# ICD-10-GM (Internationale statistische Klassifikation der Krankheiten und verwandter Gesundheitsprobleme - German Modification)
+### ICD-10-GM (Internationale statistische Klassifikation der Krankheiten und verwandter Gesundheitsprobleme - German Modification)
 
 **ICD-10-GM** ist die deutsche Modifikation der internationalen Diagnosenklassifikation ICD-10 der WHO. Sie dient als gesetzlich vorgeschriebene Klassifikation zur Verschlüsselung von Diagnosen in der ambulanten und stationären Versorgung in Deutschland. Die ICD-10-GM wird jährlich vom BfArM (Bundesinstitut für Arzneimittel und Medizinprodukte) aktualisiert und an die Bedürfnisse des deutschen Gesundheitswesens angepasst. Für Seltene Erkrankungen enthält die ICD-10-GM nur wenige spezifische Kodes (z.B. Q87.4 für das Marfan-Syndrom). Die meisten Seltenen Erkrankungen werden unter Sammelkodes (sogenannte Resteklassen) gruppiert (z.B. Q87.8 für sonstige näher bezeichnete angeborene Fehlbildungssyndrome).
 
@@ -18,7 +15,7 @@
 * [ICD-10-GM Übersicht](https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html)
 * [ICD-10-GM Download](https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/Download/_node.html)
 
-# ORPHAcodes (Orphanet Nomenclature of Rare Diseases)
+### ORPHAcodes (Orphanet Nomenclature of Rare Diseases)
 
 **ORPHAcodes** sind eindeutige numerische Identifikatoren für seltene Erkrankungen aus der Orphanet-Datenbank. Orphanet ist das europäische Referenzportal für Informationen zu seltenen Erkrankungen und Orphan Drugs. Die Orphanet-Nomenklatur bietet eine präzisere Klassifikation seltener Erkrankungen als ICD-10 und ermöglicht eine eindeutige Identifikation von über 6.000 seltenen Erkrankungen. Die Codes werden international für Forschung, Diagnostik und epidemiologische Zwecke verwendet. In Deutschland ist die Kodierung mit ORPHAcodes für die Dokumentation in Zentren für Seltene Erkrankungen und für die Datenerhebung im Rahmen der Medizininformatik-Initiative von besonderer Bedeutung.
 
@@ -33,7 +30,7 @@ Beispiele:
 * [ORPHAcodes auf Orphadata](https://www.orphacode.org/)
 * [Orphanet Deutschland](https://www.orpha.net/consor/cgi-bin/index.php?lng=DE)
 
-# Datei Alpha-ID-SE (Mapping-Datei für Seltene Erkrankungen)
+### Datei Alpha-ID-SE (Mapping-Datei für Seltene Erkrankungen)
 
 > **Hinweis:** Die **Datei Alpha-ID-SE** ist eine **Mapping-Datei**, kein eigenständiges Kodiersystem. Sie dient der Verknüpfung von ORPHAcodes mit ICD-10-GM-Kodes und deutschen Bezeichnungen.
 
@@ -54,7 +51,7 @@ Gemäß dem Digitale-Versorgung-und-Pflege-Modernisierungs-Gesetz (DVPMG) ist di
 * [Datei Alpha-ID-SE Download](https://www.bfarm.de/DE/Kodiersysteme/Terminologien/Alpha-ID-SE/Download/_node.html)
 * [Alpha-ID Terminologie](https://www.bfarm.de/DE/Kodiersysteme/Terminologien/Alpha-ID/_node.html)
 
-# HPO (Human Phenotype Ontology)
+### HPO (Human Phenotype Ontology)
 
 **HPO** wird zur präzisen und hierarchischen **Beschreibung klinischer Phänotypen und Symptome** beim Menschen genutzt. Die Ontologie umfasst strukturierte Begriffe (sogenannte „Terms") für phänotypische Merkmale und ermöglicht die computergestützte Auswertung sowie den Vergleich von Patienten- oder Krankheitsdaten. HPO kommt insbesondere bei der Diagnostik Seltener Erkrankungen, in der Forschung und beim Austausch zwischen medizinischen Datenbanken zum Einsatz.
 
@@ -65,17 +62,17 @@ Auch **FHIR** (Fast Healthcare Interoperable Resources) integriert HPO, um klini
 * FHIR-HPO-Terminologie: [HL7 HPO NamingSystem](https://terminology.hl7.org/5.2.0/NamingSystem-HPO.html)
 * FHIR-HPO Codesystem: [HL7 FHIR HPO CodeSystem](https://build.fhir.org/ig/HL7/UTG/CodeSystem-HPO.html)
 
-# OMIM (Online Mendelian Inheritance in Man)
+### OMIM (Online Mendelian Inheritance in Man)
 
 **OMIM** ist eine frei zugängliche medizinische Online-Datenbank, die menschliche Gene und die mit ihnen verbundenen genetisch bedingten Erkrankungen katalogisiert. Sie enthält detaillierte Informationen zu Genen, Mutationen, klinischen Symptomen, Erbgängen und den molekulargenetischen Grundlagen. OMIM dient als zentrale Ressource für die genetische Forschung und Diagnostik, indem sie Zusammenhänge zwischen Genotyp und Phänotyp aufzeigt und regelmäßig aktualisiert wird.
 
-# MONDO (Monarch Disease Ontology) - Sekundäre Harmonisierungsontologie
+### MONDO (Monarch Disease Ontology) - Sekundäre Harmonisierungsontologie
 
 > **Hinweis:** MONDO ist in diesem Implementierungsleitfaden eine **sekundäre Harmonisierungsontologie** und **kein primäres Diagnoseziel**. Die primäre Dokumentation von Diagnosen erfolgt weiterhin über die etablierten Kodiersysteme ICD-10-GM und ORPHAcodes. MONDO-Codes können optional ergänzend angegeben werden, um die internationale Interoperabilität zu verbessern.
 
 **MONDO** (Monarch Disease Ontology) ist eine integrierte Ontologie, die verschiedene Krankheitsklassifikationen harmonisiert und zusammenführt. MONDO wurde vom Monarch Initiative Konsortium entwickelt, um Krankheitsdaten aus unterschiedlichen Quellen interoperabel zu machen.
 
-## Zweck der MONDO-Integration
+#### Zweck der MONDO-Integration
 
 MONDO wird in diesem Modul als **Sekundärkodierung für internationale Interoperabilität** verwendet:
 
@@ -87,7 +84,7 @@ MONDO wird in diesem Modul als **Sekundärkodierung für internationale Interope
 
 1. **Semantische Interoperabilität:**MONDO ermöglicht die Verknüpfung von Daten, die mit unterschiedlichen nationalen Klassifikationen kodiert wurden
 
-## Verwendung in FHIR-Profilen
+#### Verwendung in FHIR-Profilen
 
 In den FHIR-Profilen dieses Moduls wird MONDO als **optionaler** Coding-Slice bereitgestellt:
 
@@ -95,7 +92,7 @@ In den FHIR-Profilen dieses Moduls wird MONDO als **optionaler** Coding-Slice be
 * MONDO-Codes haben das Präfix "MONDO:" gefolgt von einer siebenstelligen Nummer (z.B. MONDO:0007947 für Marfan-Syndrom)
 * Die Angabe von MONDO-Codes ist **nicht verpflichtend**, kann aber die internationale Datenaustauschbarkeit verbessern
 
-## Beispiele für MONDO-Codes
+#### Beispiele für MONDO-Codes
 
 | | | |
 | :--- | :--- | :--- |

@@ -1,9 +1,5 @@
 # ICF example — activities and participation (chapter d), capacity vs performance - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **ICF example — activities and participation (chapter d), capacity vs performance**
-
 ## Example Observation: ICF example — activities and participation (chapter d), capacity vs performance
 
 -------

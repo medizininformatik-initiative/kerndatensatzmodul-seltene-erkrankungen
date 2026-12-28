@@ -1,9 +1,5 @@
 # HPO Assessment mit Änderungsstatus - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **HPO Assessment mit Änderungsstatus**
-
 ## Example Observation: HPO Assessment mit Änderungsstatus
 
 -------

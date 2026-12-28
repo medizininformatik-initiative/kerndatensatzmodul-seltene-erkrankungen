@@ -1,9 +1,5 @@
 # Muskelbiopsie - Normalbefund - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muskelbiopsie - Normalbefund**
-
 ## Beispiel DiagnosticReport: Muskelbiopsie - Normalbefund
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-## Comprehensive pathology report panel (Laboratory) 
+### Comprehensive pathology report panel (Laboratory) 
 
 | | |
 | :--- | :--- |

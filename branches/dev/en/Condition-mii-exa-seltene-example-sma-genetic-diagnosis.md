@@ -1,9 +1,5 @@
 # SMA Typ 1 - Genetisch bestätigte Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **SMA Typ 1 - Genetisch bestätigte Diagnose**
-
 ## Example Condition: SMA Typ 1 - Genetisch bestätigte Diagnose
 
 -------

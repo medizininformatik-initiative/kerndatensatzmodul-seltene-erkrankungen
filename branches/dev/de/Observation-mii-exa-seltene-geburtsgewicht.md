@@ -1,9 +1,5 @@
 # Beispiel Geburtsgewicht - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Geburtsgewicht**
-
 ## Beispiel Observation: Beispiel Geburtsgewicht
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Geburtsgewicht](StructureDefinition-mii-pr-seltene-geburtsgewicht.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Geburtsgewicht](StructureDefinition-mii-pr-seltene-geburtsgewicht.md) version: 2027.0.0-ballot
 
 **status**: Final
 

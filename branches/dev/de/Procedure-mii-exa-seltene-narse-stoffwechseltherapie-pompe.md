@@ -1,9 +1,5 @@
 # Beispiel NARSE Stoffwechseltherapie bei Morbus Pompe - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel NARSE Stoffwechseltherapie bei Morbus Pompe**
-
 ## Beispiel Procedure: Beispiel NARSE Stoffwechseltherapie bei Morbus Pompe
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Seltene Erkrankungen Therapie Durchgeführt](StructureDefinition-mii-pr-seltene-therapie-durchgefuehrt.md) version: 2027.0.0-ballot
+Profil: [MII PR Seltene Erkrankungen Therapie Durchgeführt](StructureDefinition-mii-pr-seltene-therapie-durchgefuehrt.md) version: 2027.0.0-ballot
 
 **status**: In Progress
 

@@ -1,9 +1,5 @@
 # Marfan Patient - 19-jähriger Mann - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Marfan Patient - 19-jähriger Mann**
-
 ## Example Patient: Marfan Patient - 19-jähriger Mann
 
 -------

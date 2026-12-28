@@ -1,9 +1,5 @@
 # Studieneinschlussempfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Studieneinschlussempfehlung**
-
 ## Beispiel ServiceRequest: Studieneinschlussempfehlung
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Studieneinschluss Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Studieneinschluss Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md) version: 2027.0.0-ballot
 
 **status**: Active
 

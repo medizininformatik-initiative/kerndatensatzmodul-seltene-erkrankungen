@@ -3,6 +3,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"13"}
     h3,h4,h5,h6{--heading-prefix:"13"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Seltene Erkrankungen</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -269,9 +272,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -284,6 +288,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -291,7 +296,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Changelog</b></li>
@@ -329,6 +334,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
@@ -350,7 +356,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h4 id="breaking-changes">Breaking changes</h4>
 
 <ul>
-  <li><code class="language-plaintext highlighter-rouge">change</code> <strong><code class="language-plaintext highlighter-rouge">mii-pr-seltene-symptom-condition</code> now derives from the Symptom module</strong> (<code class="language-plaintext highlighter-rouge">MII_PR_Symptom_Condition</code>, package <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.symptom</code> 2027.0.0-ballot) instead of plain <code class="language-plaintext highlighter-rouge">Condition</code>. Deriving from <code class="language-plaintext highlighter-rouge">Condition</code> was a deliberate choice in July 2026 (issue #32), because the Symptom module existed only as a release candidate. It now has the same ballot standing as the other dependencies, and its Condition profile carries the fhir.de <code class="language-plaintext highlighter-rouge">lebensphase</code> extension on <code class="language-plaintext highlighter-rouge">onsetPeriod.start</code> and <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code>, in a context the extension allows. The life phase at symptom onset therefore has a coded slot; before it was mapped to <code class="language-plaintext highlighter-rouge">onsetString</code>, free text without a value set. <code class="language-plaintext highlighter-rouge">string</code> is removed from <code class="language-plaintext highlighter-rouge">onset[x]</code> and <code class="language-plaintext highlighter-rouge">abatement[x]</code>; all own rules (HPO binding, coding slices, HPO severity) stay on top. The example <code class="language-plaintext highlighter-rouge">mii-exa-seltene-symptom-condition</code> shows a <code class="language-plaintext highlighter-rouge">Period</code> with the life phase</li>
+  <li><code class="language-plaintext highlighter-rouge">change</code> <strong><code class="language-plaintext highlighter-rouge">mii-pr-seltene-symptom-condition</code> now derives from the Symptom module</strong> (<code class="language-plaintext highlighter-rouge">MII_PR_Symptom_Condition</code>, package <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.symptom</code> 2027.0.0) instead of plain <code class="language-plaintext highlighter-rouge">Condition</code>. Deriving from <code class="language-plaintext highlighter-rouge">Condition</code> was a deliberate choice in July 2026 (issue #32), because the Symptom module existed only as a release candidate. It is now released like the other dependencies, and its Condition profile carries the fhir.de <code class="language-plaintext highlighter-rouge">lebensphase</code> extension on <code class="language-plaintext highlighter-rouge">onsetRange</code> (slice <code class="language-plaintext highlighter-rouge">Lebensphase-Beginn</code>), in a context the extension allows. The ballot version of the Symptom module placed it on <code class="language-plaintext highlighter-rouge">onsetPeriod.start</code> and <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code>; with 2027.0.0 there is one life phase per symptom, at onset, and this module follows. The life phase at symptom onset therefore has a coded slot; before it was mapped to <code class="language-plaintext highlighter-rouge">onsetString</code>, free text without a value set. <code class="language-plaintext highlighter-rouge">string</code> is removed from <code class="language-plaintext highlighter-rouge">onset[x]</code> and <code class="language-plaintext highlighter-rouge">abatement[x]</code>; the own rules (HPO binding, HPO severity) stay on top. The coding slices for HPO, SNOMED CT and ICD-10-GM are now the ones of the Symptom module (<code class="language-plaintext highlighter-rouge">hpo</code>, <code class="language-plaintext highlighter-rouge">sct</code>, <code class="language-plaintext highlighter-rouge">icd10-gm</code>, restricted to 0..1) instead of own slices <code class="language-plaintext highlighter-rouge">hpoCoding</code>, <code class="language-plaintext highlighter-rouge">snomedCoding</code> and <code class="language-plaintext highlighter-rouge">icd10GMCoding</code> on the same systems; only <code class="language-plaintext highlighter-rouge">mondoCoding</code> remains a slice of this module. The example <code class="language-plaintext highlighter-rouge">mii-exa-seltene-symptom-condition</code> shows a <code class="language-plaintext highlighter-rouge">Range</code> with the life phase</li>
 </ul>
 
 <h4 id="new-features">New features</h4>
@@ -362,12 +368,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h4 id="changes">Changes</h4>
 
 <ul>
-  <li><code class="language-plaintext highlighter-rouge">change</code> <strong>Lebensphase at diagnosis is now Must Support</strong> in <code class="language-plaintext highlighter-rouge">mii-pr-seltene-clinical-diagnosis</code> and <code class="language-plaintext highlighter-rouge">mii-pr-seltene-genetic-diagnosis</code>. The base Diagnose profile allows the fhir.de extension <code class="language-plaintext highlighter-rouge">lebensphase</code> on <code class="language-plaintext highlighter-rouge">onsetAge</code> but does not flag it; the logical model carries <code class="language-plaintext highlighter-rouge">zeitpunktKlinischeDia</code> and <code class="language-plaintext highlighter-rouge">zeitpunktGenDia</code> as data elements of their own, so the module now requires support for it. The logical-model mappings for both elements point at the fhir.de extension instead of the removed module extension <code class="language-plaintext highlighter-rouge">mii-ext-seltene-onset-age</code>; the Marfan and CF clinical examples now carry the age at diagnosis. They do not carry the life phase yet: the fhir.de extension allows only <code class="language-plaintext highlighter-rouge">dateTime</code>, <code class="language-plaintext highlighter-rouge">Period</code> and <code class="language-plaintext highlighter-rouge">Range</code> as context, so the validator rejects it on <code class="language-plaintext highlighter-rouge">onsetAge</code> where the base profile currently places it. Once the base module moves the slice to <code class="language-plaintext highlighter-rouge">onsetRange</code> (HDB-1075), the path follows with the dependency bump and the examples get the life phase</li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">change</code> <strong>SNOMED CT pin moved to the German Edition 2026-11-15</strong> (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, based on International 2026-10-01; before: International 2026-07-01 in the manifest, International 2025-07-01 in the alias) in the expansion manifest and the <code class="language-plaintext highlighter-rouge">$sct</code> alias, following the MII Terminology Version Policy for v2027.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">build</code> <strong>Dependencies raised to the pins of the Meta module</strong>: <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.1.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0 → 5.4.1. The MII modules Meta, Base, Study, Medication and Symptom move from 2027.0.0-ballot to the released 2027.0.0; Molecular Genetics moves from 2027.0.0-ballot.1 to 2027.0.2.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">change</code> <strong>The variant examples are instances of the Molecular Genetics profile</strong> <code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code> (2027.0.2) and claim it in <code class="language-plaintext highlighter-rouge">meta.profile</code>; before they were unprofiled <code class="language-plaintext highlighter-rouge">Observation</code> resources. This concerns the eight variants linked from the genetic diagnosis examples and the three in the SMA and Marfan case bundles. They carry the second category <code class="language-plaintext highlighter-rouge">GE</code>, the code <code class="language-plaintext highlighter-rouge">69548-6</code>, the result as present/absent, and their details in the slices of the profile (gene, HGVS with reference sequence, allelic state, copy number, DNA region). The clinical significance, which the variant profile does not carry, moved to a note. The variant descriptions were checked against RefSeq, ClinVar, HGNC and VariantValidator, which corrected three values: the FBN1 variant <code class="language-plaintext highlighter-rouge">c.3217G&gt;A</code> is <code class="language-plaintext highlighter-rouge">p.Glu1073Lys</code> (not <code class="language-plaintext highlighter-rouge">p.Gly1073Arg</code>), the ClinVar entry of BRCA1 <code class="language-plaintext highlighter-rouge">c.68_69del</code> is VCV000017662 (not 17668), and the genomic range of the DMD deletion of exons 45 to 47 did not match those exons. <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.genomics-reporting</code> 3.0.0 is a direct dependency for this, in the version Molecular Genetics pins</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">change</code> <strong>Lebensphase at diagnosis is now Must Support</strong> in <code class="language-plaintext highlighter-rouge">mii-pr-seltene-clinical-diagnosis</code> and <code class="language-plaintext highlighter-rouge">mii-pr-seltene-genetic-diagnosis</code>. The base Diagnose profile allows the fhir.de extension <code class="language-plaintext highlighter-rouge">lebensphase</code> on <code class="language-plaintext highlighter-rouge">onsetRange</code> but does not flag it; the logical model carries <code class="language-plaintext highlighter-rouge">zeitpunktKlinischeDia</code> and <code class="language-plaintext highlighter-rouge">zeitpunktGenDia</code> as data elements of their own, so the module now requires support for it. The logical-model mappings for both elements point at the fhir.de extension instead of the removed module extension <code class="language-plaintext highlighter-rouge">mii-ext-seltene-onset-age</code>; the Marfan and CF clinical examples now carry the age at diagnosis. Up to Base 2027.0.0-ballot the slice sat on <code class="language-plaintext highlighter-rouge">onsetAge</code>, a context the fhir.de extension does not allow; Base 2027.0.0 moved it to <code class="language-plaintext highlighter-rouge">onsetRange</code> (HDB-1075) and the Must Support flag and the mappings follow. The two examples keep the age and therefore carry no life phase, since <code class="language-plaintext highlighter-rouge">onset[x]</code> holds one type per instance</p>
+  </li>
 </ul>
 
 <h4 id="bug-fixes">Bug fixes</h4>
 
 <ul>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>All profiles, extensions, logical models, value sets and code systems carry a <code class="language-plaintext highlighter-rouge">date</code></strong>, as the CRMI publishable profiles they claim require; it is set in one place (<code class="language-plaintext highlighter-rouge">PR_CS_VS_Date</code> in <code class="language-plaintext highlighter-rouge">input/fsh/rulesets/version.fsh</code>) and equals the date of the Implementation Guide</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>The version policy code is pinned to its code system version</strong> (<code class="language-plaintext highlighter-rouge">artifact-version-policy-codes|3.0.0#package</code>), as in the other MII modules. Without the pin a validator resolves the code system in an older version that does not know <code class="language-plaintext highlighter-rouge">package</code></li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>HPO slice in <code class="language-plaintext highlighter-rouge">mii-pr-seltene-symptom-condition</code> uses the preferred HPO URI</strong> <code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code>, as the alias, every HPO value set and every example of this module do. The slice <code class="language-plaintext highlighter-rouge">hpoCoding</code> was patterned on the OBO URI <code class="language-plaintext highlighter-rouge">http://purl.obolibrary.org/obo/hp.owl</code>, which HL7's naming system lists as non-preferred and which no instance in the module used, so the Must-Support slice never matched a coding</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>ICF value set now references the BfArM language supplement</strong> (HDB-1125). The BfArM base code system <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/sid/icf</code> carries codes and hierarchy only, no display in any language; the German designations live in the supplement <code class="language-plaintext highlighter-rouge">icf-translation</code>, which a terminology server applies only when it is referenced. <code class="language-plaintext highlighter-rouge">mii-vs-seltene-icf</code> now carries the <code class="language-plaintext highlighter-rouge">valueset-supplement</code> extension pointing at the supplement, so expansions with <code class="language-plaintext highlighter-rouge">displayLanguage=de</code> return German text and German displays validate. Verified against the SU-TermServ staging server, which has carried the BfArM package since 2026-11-05; production has not followed yet</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> the four ICF examples carry the German designation from the supplement instead of an English text the base code system cannot validate</li>
@@ -559,9 +578,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -570,7 +591,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Nov 26, 2026 18:07+0000">2026-11-26</span>
+          Generated 
+  <span title="2026-12-28 14:19:00 +0000">
+    2026-12-28
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -580,9 +605,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -593,10 +617,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

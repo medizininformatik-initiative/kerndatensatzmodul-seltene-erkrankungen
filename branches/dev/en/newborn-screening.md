@@ -1,9 +1,5 @@
 # Newborn Screening - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Newborn Screening**
-
 ## Newborn Screening
 
 Newborn screening is where a rare disease is most often found first. In Germany it is the one population-wide programme that systematically detects rare conditions before symptoms appear — which makes its results a natural starting point for the patient journeys this module describes.

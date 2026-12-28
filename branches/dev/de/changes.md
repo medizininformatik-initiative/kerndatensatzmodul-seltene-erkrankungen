@@ -1,39 +1,43 @@
 # Änderungshistorie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Änderungshistorie**
-
 ## Änderungshistorie
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, beginnend mit den Unterschieden zwischen der Ballotierungs- und der finalen Version 2026.
 
 -------
 
-## Ballot-Auflösung (nach 2027.0.0-ballot.rc1, unveröffentlicht)
+### Ballot-Auflösung (nach 2027.0.0-ballot.rc1, unveröffentlicht)
 
-### Breaking Changes
+#### Breaking Changes
 
-* `change` **`mii-pr-seltene-symptom-condition` erbt jetzt vom Modul Symptom** (`MII_PR_Symptom_Condition`, Paket `de.medizininformatikinitiative.kerndatensatz.symptom` 2027.0.0-ballot) statt von `Condition`. Die Ableitung von `Condition` war im Juli 2026 bewusst gewählt (Issue #32), weil das Modul Symptom nur als Release Candidate vorlag. Inzwischen hat es denselben Ballot-Stand wie die übrigen Abhängigkeiten, und sein Condition-Profil trägt die fhir.de-Extension `lebensphase` an `onsetPeriod.start` und `onsetPeriod.end`, in einem Kontext, den die Extension zulässt. Die Lebensphase bei Symptombeginn hat damit einen kodierten Platz; vorher lief sie auf `onsetString`, Freitext ohne ValueSet. `string` entfällt in `onset[x]` und `abatement[x]`; alle eigenen Regeln (HPO-Bindung, Coding-Slices, HPO-Schweregrad) bleiben darüber bestehen. Das Beispiel `mii-exa-seltene-symptom-condition` zeigt eine `Period` mit Lebensphase
+* `change` **`mii-pr-seltene-symptom-condition` erbt jetzt vom Modul Symptom** (`MII_PR_Symptom_Condition`, Paket `de.medizininformatikinitiative.kerndatensatz.symptom` 2027.0.0) statt von `Condition`. Die Ableitung von `Condition` war im Juli 2026 bewusst gewählt (Issue #32), weil das Modul Symptom nur als Release Candidate vorlag. Inzwischen ist es wie die übrigen Abhängigkeiten veröffentlicht, und sein Condition-Profil trägt die fhir.de-Extension `lebensphase` an `onsetRange` (Slice `Lebensphase-Beginn`), in einem Kontext, den die Extension zulässt. Die Ballotfassung des Moduls Symptom führte sie an `onsetPeriod.start` und `onsetPeriod.end`; mit 2027.0.0 gibt es eine Lebensphase je Symptom, die bei Beginn, und dieses Modul folgt dem. Die Lebensphase bei Symptombeginn hat damit einen kodierten Platz; vorher lief sie auf `onsetString`, Freitext ohne ValueSet. `string` entfällt in `onset[x]` und `abatement[x]`; die eigenen Regeln (HPO-Bindung, HPO-Schweregrad) bleiben darüber bestehen. Die Coding-Slices für HPO, SNOMED CT und ICD-10-GM sind jetzt die des Moduls Symptom (`hpo`, `sct`, `icd10-gm`, auf 0..1 eingeschränkt) statt eigener Slices `hpoCoding`, `snomedCoding` und `icd10GMCoding` auf denselben Systemen; eigen bleibt nur `mondoCoding`. Das Beispiel `mii-exa-seltene-symptom-condition` zeigt eine `Range` mit Lebensphase
 
-### Neue Funktionen
+#### Neue Funktionen
 
 * `feat` **Mapping zum Modellvorhaben Genomsequenzierung (KDK Seltene Erkrankungen, BfArM-Schema v2.3)**, nach dem Muster des Moduls Onkologie. Neu sind das Logical Model `mii-lm-seltene-mvgenomseq` (Teile `case`, `plan`, `followUp`, Feldnamen unverändert aus dem JSON-Schema), die ConceptMap `mii-cm-seltene-to-mvgenomseq` (Profilelement zu KDK-Feld, 10 Profile, 47 Zuordnungen) und die ConceptMap `mii-cm-seltene-therapieempfehlung-to-mvgenomseq` für die Therapie-Codes, die vom KDK abweichen (`gene-therapy` gegenüber `genetic`, kebab-case gegenüber camelCase). Die neue Seite [Mapping Modellvorhaben Genomsequenzierung](mapping-mvgenomseq.md) zeigt Abdeckung, Zuordnungen und die KDK-Felder ohne Quelle, erzeugt von `scripts/generate-mvgenomseq-mapping.py`. `metaData` (Person, Consent) und `molecular` (Molekulargenetik) sind wie in der Onkologie nicht Gegenstand. Der auskommentierte Mapping-Block zum Modellvorhaben in `mii-lm-seltene` ist entfernt: Er beschrieb einen älteren Schemastand und mischte Felder der Onkologie hinein
 
-### Änderungen
+#### Änderungen
 
-* `change` **Lebensphase bei Diagnose ist jetzt Must Support** in `mii-pr-seltene-clinical-diagnosis` und `mii-pr-seltene-genetic-diagnosis`. Das Basisprofil Diagnose lässt die fhir.de-Extension `lebensphase` an `onsetAge` zu, kennzeichnet sie aber nicht; das Logical Model führt `zeitpunktKlinischeDia` und `zeitpunktGenDia` als eigene Datenelemente, also verlangt das Modul jetzt ihre Unterstützung. Die Mappings beider Elemente im Logical Model zeigen auf die fhir.de-Extension statt auf die entfernte Modul-Extension `mii-ext-seltene-onset-age`; die klinischen Beispiele Marfan und CF tragen jetzt das Alter bei Diagnose. Die Lebensphase tragen sie noch nicht: Die fhir.de-Extension erlaubt als Kontext nur `dateTime`, `Period` und `Range`, der Validator lehnt sie deshalb an `onsetAge` ab, wo das Basisprofil sie derzeit platziert. Sobald das Basismodul den Slice nach `onsetRange` verlegt (HDB-1075), folgt der Pfad mit dem Abhängigkeits-Update und die Beispiele bekommen die Lebensphase
+* `change` **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2026-07-01 im Manifest, International 2025-07-01 im Alias) im Expansions-Manifest und im `$sct`-Alias, gemäß der MII Terminology Version Policy für v2027.
+* `build` **Abhängigkeiten auf die Pins des Meta-Moduls angehoben**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.1.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.2.0 → 5.4.1. Die MII-Module Meta, Basis, Studie, Medikation und Symptom wechseln von 2027.0.0-ballot auf die veröffentlichte 2027.0.0; Molekulargenetik wechselt von 2027.0.0-ballot.1 auf 2027.0.2.
+* `change` **Die Varianten-Beispiele sind Instanzen des Profils `MII_PR_MolGen_Variante`** des Moduls Molekulargenetik (2027.0.2) und beanspruchen es in `meta.profile`; vorher waren es unprofilierte `Observation`-Ressourcen. Das betrifft die acht Varianten, auf die die Beispiele der genetischen Diagnose verweisen, und die drei in den Fallbündeln SMA und Marfan. Sie tragen die zweite Kategorie `GE`, den Code `69548-6`, das Ergebnis als vorhanden/nicht vorhanden und ihre Angaben in den Slices des Profils (Gen, HGVS mit Referenzsequenz, Zygotie, Kopienzahl, DNA-Region). Die klinische Bewertung, die das Varianten-Profil nicht führt, steht jetzt in einer Anmerkung. Die Variantenangaben sind gegen RefSeq, ClinVar, HGNC und VariantValidator geprüft; dabei wurden drei Werte korrigiert: Die FBN1-Variante `c.3217G>A` ist `p.Glu1073Lys` (nicht `p.Gly1073Arg`), der ClinVar-Eintrag zu BRCA1 `c.68_69del` ist VCV000017662 (nicht 17668), und der genomische Bereich der DMD-Deletion der Exons 45 bis 47 passte nicht zu diesen Exons. `hl7.fhir.uv.genomics-reporting` 3.0.0 ist dafür direkte Abhängigkeit, in der Version, die Molekulargenetik pinnt
+* `change` **Lebensphase bei Diagnose ist jetzt Must Support** in `mii-pr-seltene-clinical-diagnosis` und `mii-pr-seltene-genetic-diagnosis`. Das Basisprofil Diagnose lässt die fhir.de-Extension `lebensphase` an `onsetRange` zu, kennzeichnet sie aber nicht; das Logical Model führt `zeitpunktKlinischeDia` und `zeitpunktGenDia` als eigene Datenelemente, also verlangt das Modul jetzt ihre Unterstützung. Die Mappings beider Elemente im Logical Model zeigen auf die fhir.de-Extension statt auf die entfernte Modul-Extension `mii-ext-seltene-onset-age`; die klinischen Beispiele Marfan und CF tragen jetzt das Alter bei Diagnose. Bis Basis 2027.0.0-ballot lag der Slice an `onsetAge`, einem Kontext, den die fhir.de-Extension nicht zulässt; Basis 2027.0.0 hat ihn nach `onsetRange` verlegt (HDB-1075), Must Support und Mappings folgen. Die beiden Beispiele behalten das Alter und tragen deshalb keine Lebensphase, weil `onset[x]` je Instanz nur einen Typ hält
 
-### Fehlerbehebungen
+#### Fehlerbehebungen
 
+* `fix` **Alle Profile, Extensions, Logical Models, ValueSets und CodeSystems tragen ein `date`**, wie es die beanspruchten CRMI-Publishable-Profile verlangen; es wird an einer Stelle gesetzt (`PR_CS_VS_Date` in `input/fsh/rulesets/version.fsh`) und entspricht dem Datum des Implementation Guides
+* `fix` **Der Version-Policy-Code ist auf die Version seines CodeSystems gepinnt** (`artifact-version-policy-codes|3.0.0#package`), wie in den übrigen MII-Modulen. Ohne Pin löst ein Validator das CodeSystem in einer älteren Fassung auf, die `package` nicht kennt
 * `fix` **HPO-Slice in `mii-pr-seltene-symptom-condition` nutzt die bevorzugte HPO-URI** `http://human-phenotype-ontology.org`, wie der Alias, alle HPO-ValueSets und alle Beispiele des Moduls. Der Slice `hpoCoding` war auf die OBO-URI `http://purl.obolibrary.org/obo/hp.owl` gepatternt, die das NamingSystem von HL7 als nicht bevorzugt führt und die keine Instanz des Moduls verwendete; der Must-Support-Slice traf deshalb nie ein Coding
 * `fix` **ICF-ValueSet verweist auf das BfArM-Sprachsupplement** (HDB-1125). Das Basis-CodeSystem des BfArM `http://hl7.org/fhir/sid/icf` trägt nur Codes und Hierarchie, in keiner Sprache ein Display; die deutschen Bezeichnungen stehen im Supplement `icf-translation`, das ein Terminologieserver nur anwendet, wenn es referenziert ist. `mii-vs-seltene-icf` trägt jetzt die Extension `valueset-supplement` mit Verweis auf das Supplement, sodass Expansionen mit `displayLanguage=de` deutschen Text liefern und deutsche Displays validieren. Geprüft gegen den Staging-Server der SU-TermServ, der das BfArM-Paket seit 2026-11-05 führt; die Produktion ist noch nicht nachgezogen
 * `fix` die vier ICF-Beispiele tragen die deutsche Bezeichnung aus dem Supplement statt eines englischen Textes, den das Basis-CodeSystem nicht validieren kann
 
 -------
 
-## Version 2027.0.0-ballot.rc1
+### Version 2027.0.0-ballot.rc1
 
-### Neue Funktionen
+#### Neue Funktionen
 
 * `feat` **JARDIN-Datenpunkte** aus der Gegenüberstellung des europäischen Minimaldatensatzes mit dem Modul (Issues #35, #36, #38). Alle drei sind konkrete Datenbedarfe eines europäischen Referenznetzwerks, keiner davon ist auf seltene Erkrankungen beschränkt — die Profile sagen das im Kopfkommentar auch selbst 
 * `feat` prä-/perinatale Angaben: `mii-pr-seltene-gestationsalter`, `mii-pr-seltene-geburtsgewicht`, `mii-pr-seltene-geburtslaenge`. Kein angebundenes MII-Modul deckte sie ab; Mehrlingsschwangerschaften und pränatal diagnostizierte Fehlbildungen wurden bewusst **nicht** profiliert, weil `Patient.multipleBirth[x]` und die bestehenden Condition-Profile mit HPO-Onset das leisten
@@ -45,7 +49,7 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 * `feat` Logical Model `mii-lm-seltene` wieder im Build und auf der Datensatzseite vollständig als Tabelle gerendert
 * `feat` 13 neue Beispielinstanzen, angebunden an das bestehende SMA-Fallbeispiel
 
-### Breaking Changes
+#### Breaking Changes
 
 * `remove` Extension `mii-ex-seltene-empfehlung-evidenzgraduierung` entfernt, samt ihrer Verwendung in den drei Therapieempfehlungs-Profilen. Sie war eine Kopie aus dem MTB-Modul, deren `system`-Discriminator nie einen Wert trug — der Pflicht-Slice `Evidenzgrad 1..1` war von keiner Instanz erfüllbar. Publiziert, aber unbenutzbar, und von keinem Beispiel verwendet. Die Skalenfrage verhandelt Ballot-Ticket HDB-543 und ist onkologisch geprägt; für seltene Erkrankungen wurde sie nie beantwortet
 * `remove` sechs Extensions entfernt, die **nie an ein Profil angeschlossen waren**: `mii-ex-seltene-age-of-onset`, `mii-ex-seltene-genetic-basis`, `mii-ex-seltene-inheritance-pattern`, `mii-ext-seltene-onset-age`, `mii-ext-seltene-phenotypic-pattern`, `mii-ext-seltene-syndrome-category`. Die Git-Historie kennt keinen Commit, der eine von ihnen per `named` in ein Profil aufgenommen hätte; publiziert waren sie dennoch seit 2026.0.1. `age-of-onset` und `onset-age` waren zudem dasselbe Konzept unter zwei IDs — angelegt am 31.07. und 07.08.2025, eine Woche auseinander, wobei die zweite Gruppe die erste unter der Konvention `mii-ex-` neu anlegte, ohne die erste zu entfernen. Von elf Extensions bleiben fünf, und die sind alle in Gebrauch. Die zugehörigen ValueSets bleiben bestehen, sie sind auch eigenständig brauchbar
@@ -55,7 +59,7 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 * `change` Beispielinstanz `example` umbenannt in `mii-exa-seltene-patient`, profiliert auf `MII_PR_Person_Patient`
 * `change` alle Konformitätsressourcen tragen jetzt `2027.0.0-ballot.rc1`. `sushi-config.yaml`, `input/fsh/rulesets/version.fsh` und `package.json` behaupteten drei verschiedene Stände; 56 Ressourcen trugen die Version des bereits publizierten Vorgängers `2026.0.1`, neun gar keine. Die `meta.profile`-Claims der Beispiele ziehen mit
 
-### Fehlerbehebungen
+#### Fehlerbehebungen
 
 * `fix` **zwei Beispiele widersprachen sich fachlich.** Die Deletion der Exons 45-47 im DMD-Gen wurde an einer Stelle als „Out-of-frame … Duchenne-Muskeldystrophie" geführt, im Ausschlussbeispiel dagegen als „In-frame … vereinbar mit Becker, NICHT Duchenne". Die Arithmetik entscheidet: `c.6439`–`c.6912` sind 474 Basen, 474 ÷ 3 = 158 — das Leseraster bleibt erhalten. Die Deletion ist in-frame und führt zu Becker. Variante und diagnostischer Bericht sind korrigiert (`conclusionCode` jetzt OMIM 300376 Becker); das bestätigte Duchenne-Beispiel hat mit der Deletion des Exons 45 einen echten out-of-frame Beleg erhalten (176 Basen, nicht durch drei teilbar)
 * `fix` **13 Referenzen liefen ins Leere.** Beispiele verwiesen auf Ressourcen, die nie existierten — darunter alle fünf Belege der Ausschlussbeispiele, obwohl gerade diese Seite den Ausschluss als dokumentationspflichtig herausstellt. Acht Verweise ließen sich auf vorhandene Beispiele umbiegen, für die übrigen sind die fehlenden Ressourcen angelegt worden: Linsenbefund und Beighton-Score als ausgeschlossene HPO-Phänotypen (`component[status] = Absent`), Laktat, Muskelbiopsie, CFTR-Anlageträgerschaft, PAH-Variante, zwei generische Kontakte und ein Beispiel für die Studieneinschluss-Anfrage, die bisher als einziges Profil ohne Beispiel dastand. Sämtliche neuen Codes gegen tx.fhir.org, die HPO-API und genenames.org geprüft — vier davon waren im ersten Anlauf falsch
@@ -76,26 +80,26 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 * `fix` das Logical Model hat `familienanamnese.todDurchSE` und `familienanamnese.dokumentationsdatum` erhalten — beide Datenpunkte führt das Familienanamnese-Profil, das Modell kannte sie nicht
 * `fix` fünf Verweise auf `Patient/example-patient`, eine nie definierte Instanz
 
-### Dokumentation
+#### Dokumentation
 
 * `docs` der Leitfaden zu klinischer und genetischer Diagnose zeigt statt FSH-Blöcken drei Diagramme (Strukturvergleich, Parallelmodell, Entscheidungsbaum). Der bisherige `plantuml`-Block wurde nie gerendert und war zudem syntaktisch defekt; der englischen Fassung fehlte der Entscheidungsbaum ganz
 * `docs` die Datensatzseite rendert das Logical Model als Tabelle mit 71 Datenelementen, erzeugt durch `scripts/generate-lm-table.py`
 * `docs` neue Seite zum Neugeborenenscreening
 
-### Governance
+#### Governance
 
 * `chore` Lizenz auf IG-Ebene als `CC-BY-4.0` deklariert (Gate-A-Entscheidung). Das Modul deklarierte zuvor weder in `sushi-config.yaml` noch in `package.json` noch als LICENSE-Datei eine Lizenz; auf Artefakt-Ebene war CC-BY-4.0 über `LicenseCodeableCCBY40` bereits in Gebrauch
 
 -------
 
-## Version 2026.0.1 (Patch-Release)
+### Version 2026.0.1 (Patch-Release)
 
-### Abhängigkeiten
+#### Abhängigkeiten
 
 * `chore` Abhängigkeit auf Modul Studie von `2026.0.0-ballot` auf `2026.0.2` aktualisiert
 * `chore` Abhängigkeit auf Modul ICU auf `2026.0.x` (resolved: `2026.0.2`) aktualisiert
 
-### Fehlerbehebungen
+#### Fehlerbehebungen
 
 * `fix` ICU-Kopfumfang-Alias auf umbenanntes Profil `mii-pr-icu-muv-kopfumfang` aktualisiert
 * `fix` Korrekter SNOMED-Code für Kopfumfang (363812007 statt 363811000)
@@ -103,7 +107,7 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 * `fix` FamilyMemberHistory.condition zum Penetrance-Extension-Context hinzugefügt
 * `fix` CPS Version über RuleSet statt Hardcoding, SupportProfile ohne Version-Suffix
 
-### CI/CD und Tooling
+#### CI/CD und Tooling
 
 * `feat` Validierungsregeln (qc/custom.rules.yaml) für Ressourcenvalidierung hinzugefügt
 * `feat` Zentralisiertes `/build-package` Kommando hinzugefügt
@@ -116,11 +120,11 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 
 -------
 
-## Version 2026.0.0 (Finale Version)
+### Version 2026.0.0 (Finale Version)
 
 Diese Version ist die finale Veröffentlichung des MII Moduls Seltene Erkrankungen nach erfolgreichem Ballot-Verfahren.
 
-### Änderungen seit v2026.0.0-rc.1
+#### Änderungen seit v2026.0.0-rc.1
 
 * `chore` Alle Ressourcen auf Status "active" gesetzt
 * `refactor` Diagnose-Abhängigkeit durch Base-Modul ersetzt für bessere Modularität
@@ -128,14 +132,14 @@ Diese Version ist die finale Veröffentlichung des MII Moduls Seltene Erkrankung
 
 -------
 
-## Änderungen Version v2026.0.0-rc.1 (Release Candidate 1)
+### Änderungen Version v2026.0.0-rc.1 (Release Candidate 1)
 
-### Neue Funktionen
+#### Neue Funktionen
 
 * `feat` MetaProfile RuleSet für alle Beispiel-Instanzen mit versionierter Profil-URL hinzugefügt
 * `feat` Therapietyp-Kategorie (kausal/symptomatisch) für Therapieempfehlungen hinzugefügt
 
-### Dokumentationsverbesserungen
+#### Dokumentationsverbesserungen
 
 * `docs` HPO-Phänotypisierung Dokumentation aktualisiert entsprechend HL7 Phenomics IG Pattern (HDB-755, HDB-737)
 * `docs` Klarstellung: Eine FamilyMemberHistory-Ressource pro Familienmitglied (HDB-750)
@@ -144,7 +148,7 @@ Diese Version ist die finale Veröffentlichung des MII Moduls Seltene Erkrankung
 * `docs` HPO vs Symptom Unterscheidung mit Marfan-Beispiel dokumentiert (HDB-738)
 * `docs` Dokumentationsklarstellungen (HDB-741, HDB-739)
 
-### Fehlerbehebungen
+#### Fehlerbehebungen
 
 * `fix` Inkorrekte oBDS-Mappings aus Therapieplan-Seite entfernt (HDB-751)
 * `fix` Inkorrekte oBDS-Mappings aus Messbefunde-Profilen entfernt (HDB-751)
@@ -154,7 +158,7 @@ Diese Version ist die finale Veröffentlichung des MII Moduls Seltene Erkrankung
 * `fix` 21 Validierungsfehler mit Terminologie- und Beispielkorrekturen behoben
 * `fix` HPO Assessment-Profil nach HL7 Phenomics IG Pattern refaktoriert
 
-### Validierung und Qualitätsverbesserungen (aus Ballot-Feedback)
+#### Validierung und Qualitätsverbesserungen (aus Ballot-Feedback)
 
 * `fix` SNOMED CT-basiertes ValueSet für "Von SE betroffen" erstellt mit Codes 373066001 "Yes", 373067005 "No", 261665006 "Unknown". HL7 v2 Codes für Rückwärtskompatibilität beibehalten.
 * `fix` Kombiniertes Symptom Change Status ValueSet erstellt: MVGenomSeq Codes (newly-added, improved, degraded, no-longer-observed, unchanged) mit SNOMED CT Mapping (385425000 Improved, 231877006 Worse, 385630006 Maintained, 2667000 Absent)

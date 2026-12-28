@@ -1,9 +1,5 @@
 # Beispiel Gestationsalter bei Geburt - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Gestationsalter bei Geburt**
-
 ## Beispiel Observation: Beispiel Gestationsalter bei Geburt
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Gestationsalter bei Geburt](StructureDefinition-mii-pr-seltene-gestationsalter.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Gestationsalter bei Geburt](StructureDefinition-mii-pr-seltene-gestationsalter.md) version: 2027.0.0-ballot
 
 **status**: Final
 

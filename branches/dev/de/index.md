@@ -1,16 +1,8 @@
 # Startseite - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
-
 ## Startseite
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ImplementationGuide/mii-ig-seltene | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_IG_Seltene_Erkrankungen |
-
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-Moduls Seltene Erkrankungen der Medizininformatik-Initiative. Im Folgenden werden die Use Cases des Moduls, sowie die dazugehörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.
 
@@ -19,11 +11,11 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 | Status | Active |
 | Realm | DE |
 
-## Impressum
+### Impressum
 
 Dieser Leitfaden ist im Rahmen der Medizininformatik Initiative erstellt worden und unterliegt per Governance-Prozess dem Abstimmungsverfahren des Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V.
 
-## Ansprechpartner
+### Ansprechpartner
 
 * Josef Schepers, Berlin Institute of Health (Charité) - Modulsprecher
 * Michéle Zoch, Uniklinik Dresden - Modulsprecher
@@ -47,7 +39,7 @@ Fragen zu der vorliegenden Publikation können jederzeit unter [chat.fhir.org](h
 
 Anmerkungen und Kritik werden in Form von 'Issues' im [GitHub-Projekt](https://github.com/medizininformatik-initiative/kerndatensatzmodul-seltene-erkrankungen/issues) stets gern entgegengenommen.
 
-## Autoren (in alphabetischer Reihenfolge)
+### Autoren (in alphabetischer Reihenfolge)
 
 * Thomas Debertshäuser, Berlin Institute of Health (Charité)
 * Miriam Hübner, Berlin Institute of Health (Charité)
@@ -55,7 +47,7 @@ Anmerkungen und Kritik werden in Form von 'Issues' im [GitHub-Projekt](https://g
 * Marco Scharschmidt, Berlin Institute of Health (Charité)
 * Josef Schepers, Berlin Institute of Health (Charité)
 
-## Copyright-Hinweis, Nutzungshinweise
+### Copyright-Hinweis, Nutzungshinweise
 
 Copyright © 2019+: TMF e. V., Charlottenstraße 42, 10117 Berlin
 
@@ -65,13 +57,13 @@ Zu den Nutzungsrechten der zugrunde liegenden FHIR-Technologie siehe die FHIR-Ba
 
 Einige verwendete Codesysteme werden von anderen Organisationen herausgegeben und gepflegt. Es gilt das Copyright der dort jeweils aufgeführten Herausgeber (Publisher).
 
-## Disclaimer
+### Disclaimer
 
 Der Inhalt dieses Dokuments ist öffentlich. Zu beachten ist, dass Teile dieses Dokuments auf FHIR Version R4 beruhen, für die Copyright HL7 International gilt.
 
-## Beschreibung des Moduls
+### Beschreibung des Moduls
 
-### Einleitung
+#### Einleitung
 
 Obwohl geschätzt wird, dass von **Seltenen Erkrankungen (SE)** in Deutschland rund 4 Millionen Menschen (5 % der Bevölkerung) betroffen sind, gelten die davon Betroffenen als die Waisenkinder der Medizin und der MII. Daher fordert das Nationale Aktionsbündnis für Menschen mit Seltenen Erkrankungen (NAMSE), dass die Digitalisierung der Krankenversorgungs‐ und Gesundheitssysteme dieser großen Bevölkerungsgruppe in besonderem Maße zu Gute kommen muss.
 

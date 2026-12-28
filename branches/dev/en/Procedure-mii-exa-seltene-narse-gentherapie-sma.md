@@ -1,9 +1,5 @@
 # Beispiel NARSE Gentherapie bei SMA - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel NARSE Gentherapie bei SMA**
-
 ## Example Procedure: Beispiel NARSE Gentherapie bei SMA
 
 -------

@@ -6,6 +6,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -23,9 +24,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -50,6 +51,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -65,10 +67,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"18.174"}
     h3,h4,h5,h6{--heading-prefix:"18.174"}</style>
@@ -141,10 +144,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Seltene Erkrankungen</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
@@ -157,7 +160,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -232,18 +235,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/Bundle-mii-exa-seltene-bundle-sma-complete.json.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/Bundle-mii-exa-seltene-bundle-sma-complete.json.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -254,7 +259,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='artifacts.html'><b>Artefaktübersicht</b></a></li><li><b>SMA Fallbeispiel - Vollständiges Transaction Bundle</b></li>
@@ -272,6 +277,7 @@
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 8" class="col-12">
 <!--ReleaseHeader--><p id="publish-box">MII IG Kerndatensatz-Modul Seltene Erkrankungen - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
 
 
 
@@ -325,8 +331,8 @@
 
   <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code style="white-space: pre; text-wrap: nowrap;">{
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">resourceType</a>" : "Bundle",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.id">id</a>" : "mii-exa-seltene-bundle-sma-complete",
-  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.language">language</a>" : "de",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-bundle-sma-complete",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.type">type</a>" : "transaction",
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.timestamp">timestamp</a>" : "2024-08-12T14:00:00Z",
   "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry">entry</a>" : [
@@ -334,9 +340,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:6830d99e-9bbe-48ed-8927-ff28eadc42e0",
       "<a href="http://hl7.org/fhir/R4/patient.html#Patient">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/patient.html">resourceType</a>" : "Patient",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.id">id</a>" : "mii-exa-seltene-patient-sma-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Patient.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-patient-sma-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/patient.html#Patient.identifier">identifier</a>" : [
@@ -357,17 +363,17 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:117180a6-0392-47c5-8841-aa5b57d0e47e",
       "<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/condition.html">resourceType</a>" : "Condition",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a>" : "mii-exa-seltene-condition-sma-suspected",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-condition-sma-suspected",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-seltene-clinical-diagnosis.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"
+            <a href="StructureDefinition-mii-pr-seltene-clinical-diagnosis.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueDateTime</a>" : "2024-07-18"
@@ -415,10 +421,10 @@
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.text">text</a>" : "Verdacht auf Spinale Muskelatrophie"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-seltene-encounter-screening-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-seltene-encounter-screening-001"
+          <a href="Encounter-mii-exa-seltene-encounter-screening-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-seltene-encounter-screening-001"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.recordedDate">recordedDate</a>" : "2024-07-18",
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.evidence">evidence</a>" : [
@@ -430,7 +436,7 @@
             ],
             "<a href="http://hl7.org/fhir/R4/condition.html#Condition.evidence.detail">detail</a>" : [
               {
-                <a href="Observation-mii-exa-seltene-observation-sma-screening.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-sma-screening"
+                <a href="Observation-mii-exa-seltene-observation-sma-screening.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-sma-screening"
               }
             ]
           }
@@ -450,17 +456,17 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:7041e5af-feab-4650-af1b-e2051ba0a95a",
       "<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/condition.html">resourceType</a>" : "Condition",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a>" : "mii-exa-seltene-condition-sma-clinical",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-condition-sma-clinical",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-seltene-clinical-diagnosis.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"
+            <a href="StructureDefinition-mii-pr-seltene-clinical-diagnosis.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueDateTime</a>" : "2024-07-22"
@@ -518,10 +524,10 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-seltene-encounter-ambulant-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-seltene-encounter-ambulant-001"
+          <a href="Encounter-mii-exa-seltene-encounter-ambulant-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-seltene-encounter-ambulant-001"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.onset_x_">onsetDateTime</a>" : "2024-07-01",
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.recordedDate">recordedDate</a>" : "2024-07-22",
@@ -534,7 +540,7 @@
             ],
             "<a href="http://hl7.org/fhir/R4/condition.html#Condition.evidence.detail">detail</a>" : [
               {
-                <a href="Observation-mii-exa-seltene-observation-troponin-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-troponin-001"
+                <a href="Observation-mii-exa-seltene-observation-troponin-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-troponin-001"
               }
             ]
           }
@@ -554,17 +560,17 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:9596df71-0f1b-495f-bf1c-16708dc952bf",
       "<a href="http://hl7.org/fhir/R4/condition.html#Condition">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/condition.html">resourceType</a>" : "Condition",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.id">id</a>" : "mii-exa-seltene-condition-sma-genetic",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-condition-sma-genetic",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-seltene-genetic-diagnosis.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis|2027.0.0-ballot"
+            <a href="StructureDefinition-mii-pr-seltene-genetic-diagnosis.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis|2027.0.0-ballot"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#Condition.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Condition.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueDateTime</a>" : "2024-07-26"
@@ -618,7 +624,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.onset_x_">onsetDateTime</a>" : "2024-07-01",
         "<a href="http://hl7.org/fhir/R4/condition.html#Condition.recordedDate">recordedDate</a>" : "2024-07-26",
@@ -637,10 +643,10 @@
             ],
             "<a href="http://hl7.org/fhir/R4/condition.html#Condition.evidence.detail">detail</a>" : [
               {
-                <a href="Observation-mii-exa-seltene-variant-smn1-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-variant-smn1-001"
+                <a href="Observation-mii-exa-seltene-variant-smn1-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-variant-smn1-001"
               },
               {
-                <a href="Observation-mii-exa-seltene-variant-smn2-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-variant-smn2-001"
+                <a href="Observation-mii-exa-seltene-variant-smn2-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-variant-smn2-001"
               }
             ]
           },
@@ -658,7 +664,7 @@
             ],
             "<a href="http://hl7.org/fhir/R4/condition.html#Condition.evidence.detail">detail</a>" : [
               {
-                <a href="DiagnosticReport-mii-exa-seltene-molgen-diagnostic-implication-sma.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "DiagnosticReport/mii-exa-seltene-molgen-diagnostic-implication-sma"
+                <a href="DiagnosticReport-mii-exa-seltene-molgen-diagnostic-implication-sma.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "DiagnosticReport/mii-exa-seltene-molgen-diagnostic-implication-sma"
               }
             ]
           }
@@ -678,17 +684,17 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:00e23000-f21c-470d-8f71-1942f0f72efe",
       "<a href="http://hl7.org/fhir/R4/familymemberhistory.html#FamilyMemberHistory">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/familymemberhistory.html">resourceType</a>" : "FamilyMemberHistory",
-        "<a href="http://hl7.org/fhir/R4/resource.html#FamilyMemberHistory.id">id</a>" : "mii-exa-seltene-family-history-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#FamilyMemberHistory.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-family-history-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-seltene-familienanamnese.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-familienanamnese|2027.0.0-ballot"
+            <a href="StructureDefinition-mii-pr-seltene-familienanamnese.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-familienanamnese|2027.0.0-ballot"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#FamilyMemberHistory.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#FamilyMemberHistory.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions"
         },
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#FamilyMemberHistory.extension">extension</a>" : [
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.extension">extension</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-von-se-betroffen",
             "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueCodeableConcept</a>" : {
@@ -704,7 +710,7 @@
         ],
         "<a href="http://hl7.org/fhir/R4/familymemberhistory.html#FamilyMemberHistory.status">status</a>" : "completed",
         "<a href="http://hl7.org/fhir/R4/familymemberhistory.html#FamilyMemberHistory.patient">patient</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/familymemberhistory.html#FamilyMemberHistory.date">date</a>" : "2024-07-22",
         "<a href="http://hl7.org/fhir/R4/familymemberhistory.html#FamilyMemberHistory.relationship">relationship</a>" : {
@@ -740,9 +746,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:07ff35a6-561b-4a3b-bfc0-be528e6ab5a4",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-observation-sma-screening",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-observation-sma-screening",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -766,7 +772,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-07-18",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueCodeableConcept</a>" : {
@@ -848,9 +854,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:89231fbc-2218-499e-b3f5-c11368975c6e",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-variant-smn1-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-variant-smn1-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+            <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"
+          ]
+        },
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -862,27 +873,35 @@
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "laboratory"
               }
             ]
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://terminology.hl7.org/CodeSystem/v2-0074",
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "GE"
+              }
+            ]
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.code">code</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "55233-1",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Genetic analysis master panel"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "69548-6",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Genetic variant assessment"
             }
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-07-26",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueCodeableConcept</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
             {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://snomed.info/sct",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "10828004",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Positive"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "LA9633-4",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Present"
             }
           ]
         },
@@ -908,8 +927,7 @@
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "48018-6",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Gene studied [ID]"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "48018-6"
                 }
               ]
             },
@@ -928,13 +946,18 @@
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "62374-4",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Human reference sequence assembly version"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "62374-4"
                 }
               ]
             },
             "<a href="http://hl7.org/fhir/R4/observation.html#Observation.component.value_x_">valueCodeableConcept</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.text">text</a>" : "GRCh38"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "LA26806-2",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "GRCh38"
+                }
+              ]
             }
           },
           {
@@ -942,8 +965,7 @@
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "53034-5",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Allelic state"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "53034-5"
                 }
               ]
             },
@@ -959,11 +981,17 @@
           },
           {
             "<a href="http://hl7.org/fhir/R4/observation.html#Observation.component.code">code</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.text">text</a>" : "Copy Number"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "82155-3"
+                }
+              ]
             },
             "<a href="http://hl7.org/fhir/R4/observation.html#Observation.component.value_x_">valueQuantity</a>" : {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.value">value</a>" : 0,
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.unit">unit</a>" : "copies"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.system">system</a>" : "http://unitsofmeasure.org",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.code">code</a>" : "1"
             }
           }
         ]
@@ -977,9 +1005,14 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:3325c12d-0646-433e-8e46-042168eccf92",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-variant-smn2-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-variant-smn2-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+            <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"
+          ]
+        },
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -991,19 +1024,27 @@
                 "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "laboratory"
               }
             ]
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://terminology.hl7.org/CodeSystem/v2-0074",
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "GE"
+              }
+            ]
           }
         ],
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.code">code</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
             {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "55233-1",
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Genetic analysis master panel"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "69548-6",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Genetic variant assessment"
             }
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-07-26",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.note">note</a>" : [
@@ -1017,8 +1058,7 @@
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
                 {
                   "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "48018-6",
-                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.display">display</a>" : "Gene studied [ID]"
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "48018-6"
                 }
               ]
             },
@@ -1034,11 +1074,17 @@
           },
           {
             "<a href="http://hl7.org/fhir/R4/observation.html#Observation.component.code">code</a>" : {
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.text">text</a>" : "Copy Number"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://loinc.org",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "82155-3"
+                }
+              ]
             },
             "<a href="http://hl7.org/fhir/R4/observation.html#Observation.component.value_x_">valueQuantity</a>" : {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.value">value</a>" : 2,
-              "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.unit">unit</a>" : "copies"
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.system">system</a>" : "http://unitsofmeasure.org",
+              "<a href="http://hl7.org/fhir/R4/datatypes.html#Quantity#Quantity.code">code</a>" : "1"
             }
           }
         ]
@@ -1052,9 +1098,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:127dc51a-19ad-44ff-bf75-b1804d232109",
       "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/procedure.html">resourceType</a>" : "Procedure",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.id">id</a>" : "mii-exa-seltene-procedure-gentherapy-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Procedure.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Procedure.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-procedure-gentherapy-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.status">status</a>" : "completed",
@@ -1083,12 +1129,12 @@
           "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.text">text</a>" : "Gentherapie mit Onasemnogene abeparvovec (Zolgensma)"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.performed_x_">performedDateTime</a>" : "2024-07-29",
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.reasonReference">reasonReference</a>" : [
           {
-            <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
+            <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/procedure.html#Procedure.note">note</a>" : [
@@ -1106,9 +1152,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:ccdcbdd3-8153-4ef2-8d76-1ee0f681328b",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-observation-alt-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-observation-alt-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -1132,7 +1178,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-07-29",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.interpretation">interpretation</a>" : [
@@ -1161,9 +1207,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:bb92ee35-b577-42a8-bf9a-b51cbe5debae",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-observation-ast-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-observation-ast-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -1187,7 +1233,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-07-29",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.interpretation">interpretation</a>" : [
@@ -1216,9 +1262,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:38b52a28-bfa6-451f-8dad-9d0b8a8466bc",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-observation-plt-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-observation-plt-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -1242,7 +1288,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-07-29",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.interpretation">interpretation</a>" : [
@@ -1271,9 +1317,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:ab5b69cf-4eae-4aa3-8ce4-5b5eb1a4a46a",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-observation-troponin-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-observation-troponin-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -1297,7 +1343,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-07-22",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueQuantity</a>" : {
@@ -1327,9 +1373,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:23b8775e-4704-4037-930e-68d1628cf0b8",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-observation-troponin-002",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-observation-troponin-002",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -1353,7 +1399,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-07-28",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueQuantity</a>" : {
@@ -1383,9 +1429,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:7d919637-556d-441d-8145-706eb3543fa3",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-observation-troponin-003",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-observation-troponin-003",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -1409,7 +1455,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-08-01",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueQuantity</a>" : {
@@ -1439,9 +1485,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:0ccc9861-03d4-403b-a650-a9f24d64a615",
       "<a href="http://hl7.org/fhir/R4/observation.html#Observation">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/observation.html">resourceType</a>" : "Observation",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.id">id</a>" : "mii-exa-seltene-observation-troponin-004",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Observation.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Observation.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-observation-troponin-004",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.status">status</a>" : "final",
@@ -1465,7 +1511,7 @@
           ]
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.effective_x_">effectiveDateTime</a>" : "2024-08-12",
         "<a href="http://hl7.org/fhir/R4/observation.html#Observation.value_x_">valueQuantity</a>" : {
@@ -1500,28 +1546,28 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:81c1e902-ea19-4d32-adbf-3ee234509cf6",
       "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html">resourceType</a>" : "ClinicalImpression",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ClinicalImpression.id">id</a>" : "mii-exa-seltene-clinical-impression-erstvorstellung",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ClinicalImpression.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-clinical-impression-erstvorstellung",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-seltene-clinical-impression.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression|2027.0.0-ballot"
+            <a href="StructureDefinition-mii-pr-seltene-clinical-impression.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression|2027.0.0-ballot"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ClinicalImpression.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ClinicalImpression.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.status">status</a>" : "completed",
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-seltene-encounter-ambulant-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-seltene-encounter-ambulant-001"
+          <a href="Encounter-mii-exa-seltene-encounter-ambulant-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-seltene-encounter-ambulant-001"
         },
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.effective_x_">effectiveDateTime</a>" : "2024-07-22",
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.date">date</a>" : "2024-07-22",
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.problem">problem</a>" : [
           {
-            <a href="Condition-mii-exa-seltene-condition-sma-suspected.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-suspected"
+            <a href="Condition-mii-exa-seltene-condition-sma-suspected.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-suspected"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.investigation">investigation</a>" : [
@@ -1531,7 +1577,7 @@
             },
             "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.investigation.item">item</a>" : [
               {
-                <a href="FamilyMemberHistory-mii-exa-seltene-family-history-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "FamilyMemberHistory/mii-exa-seltene-family-history-001"
+                <a href="FamilyMemberHistory-mii-exa-seltene-family-history-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "FamilyMemberHistory/mii-exa-seltene-family-history-001"
               }
             ]
           },
@@ -1541,7 +1587,7 @@
             },
             "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.investigation.item">item</a>" : [
               {
-                <a href="Observation-mii-exa-seltene-observation-troponin-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-troponin-001"
+                <a href="Observation-mii-exa-seltene-observation-troponin-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-troponin-001"
               }
             ]
           }
@@ -1550,12 +1596,12 @@
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.finding">finding</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.finding.itemReference">itemReference</a>" : {
-              <a href="Condition-mii-exa-seltene-condition-sma-clinical.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-clinical"
+              <a href="Condition-mii-exa-seltene-condition-sma-clinical.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-clinical"
             }
           },
           {
             "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.finding.itemReference">itemReference</a>" : {
-              <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
+              <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
             }
           },
           {
@@ -1569,7 +1615,7 @@
               ]
             },
             "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.finding.itemReference">itemReference</a>" : {
-              <a href="Observation-mii-exa-seltene-observation-troponin-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-troponin-001"
+              <a href="Observation-mii-exa-seltene-observation-troponin-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-troponin-001"
             }
           }
         ],
@@ -1602,34 +1648,34 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:b764f4a2-50c0-4624-ad49-8eb9405aaf9d",
       "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html">resourceType</a>" : "ClinicalImpression",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ClinicalImpression.id">id</a>" : "mii-exa-seltene-clinical-impression-nachsorge",
-        "<a href="http://hl7.org/fhir/R4/resource.html#ClinicalImpression.meta">meta</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-clinical-impression-nachsorge",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
-            <a href="StructureDefinition-mii-pr-seltene-clinical-impression.html" style="color: Maroon">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression|2027.0.0-ballot"
+            <a href="StructureDefinition-mii-pr-seltene-clinical-impression.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression|2027.0.0-ballot"
           ]
         },
-        "<a href="http://hl7.org/fhir/R4/resource.html#ClinicalImpression.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#ClinicalImpression.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.status">status</a>" : "completed",
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.encounter">encounter</a>" : {
-          <a href="Encounter-mii-exa-seltene-encounter-nachsorge-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-seltene-encounter-nachsorge-001"
+          <a href="Encounter-mii-exa-seltene-encounter-nachsorge-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Encounter/mii-exa-seltene-encounter-nachsorge-001"
         },
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.effective_x_">effectiveDateTime</a>" : "2024-08-12",
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.date">date</a>" : "2024-08-12",
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.previous">previous</a>" : {
-          <a href="ClinicalImpression-mii-exa-seltene-clinical-impression-erstvorstellung.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ClinicalImpression/mii-exa-seltene-clinical-impression-erstvorstellung"
+          <a href="ClinicalImpression-mii-exa-seltene-clinical-impression-erstvorstellung.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "ClinicalImpression/mii-exa-seltene-clinical-impression-erstvorstellung"
         },
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.problem">problem</a>" : [
           {
-            <a href="Condition-mii-exa-seltene-condition-sma-clinical.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-clinical"
+            <a href="Condition-mii-exa-seltene-condition-sma-clinical.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-clinical"
           },
           {
-            <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
+            <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
           }
         ],
         "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.summary">summary</a>" : "Erste Nachsorge 14 Tage nach Gentherapie. Klinisch stabil. Troponin T weiter erhöht (106 ng/l), war jedoch bereits prätherapeutisch erhöht.",
@@ -1645,7 +1691,7 @@
               ]
             },
             "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.finding.itemReference">itemReference</a>" : {
-              <a href="Observation-mii-exa-seltene-observation-troponin-004.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-troponin-004"
+              <a href="Observation-mii-exa-seltene-observation-troponin-004.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Observation/mii-exa-seltene-observation-troponin-004"
             },
             "<a href="http://hl7.org/fhir/R4/clinicalimpression.html#ClinicalImpression.finding.basis">basis</a>" : "Troponin-Verlauf: 22.07: 92 ng/l, 28.07: 58 ng/l, 01.08: 57 ng/l, 12.08: 106 ng/l"
           },
@@ -1715,9 +1761,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:8320638f-eca2-4586-b173-bd0c49d9ae9d",
       "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/encounter.html">resourceType</a>" : "Encounter",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.id">id</a>" : "mii-exa-seltene-encounter-screening-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Encounter.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-encounter-screening-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.status">status</a>" : "finished",
@@ -1738,7 +1784,7 @@
           }
         ],
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.period">period</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Period#Period.start">start</a>" : "2024-07-18",
@@ -1759,9 +1805,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:98afd481-d1d6-4c2e-9d1c-51c651964e5f",
       "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/encounter.html">resourceType</a>" : "Encounter",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.id">id</a>" : "mii-exa-seltene-encounter-ambulant-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Encounter.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-encounter-ambulant-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.status">status</a>" : "finished",
@@ -1782,7 +1828,7 @@
           }
         ],
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.period">period</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Period#Period.start">start</a>" : "2024-07-22",
@@ -1791,7 +1837,7 @@
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.diagnosis">diagnosis</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.diagnosis.condition">condition</a>" : {
-              <a href="Condition-mii-exa-seltene-condition-sma-clinical.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-clinical"
+              <a href="Condition-mii-exa-seltene-condition-sma-clinical.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-clinical"
             },
             "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.diagnosis.use">use</a>" : {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
@@ -1814,9 +1860,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:bdb5bd40-064b-4b79-aab6-8d9cc9db4873",
       "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/encounter.html">resourceType</a>" : "Encounter",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.id">id</a>" : "mii-exa-seltene-encounter-stationaer-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Encounter.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-encounter-stationaer-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.status">status</a>" : "finished",
@@ -1837,7 +1883,7 @@
           }
         ],
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.period">period</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Period#Period.start">start</a>" : "2024-07-29",
@@ -1846,7 +1892,7 @@
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.diagnosis">diagnosis</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.diagnosis.condition">condition</a>" : {
-              <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
+              <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
             },
             "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.diagnosis.use">use</a>" : {
               "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
@@ -1869,9 +1915,9 @@
       "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:f8e29cb1-a8a9-4d56-ac0e-65fca096f860",
       "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter">resource</a>" : {
         "<a href="http://hl7.org/fhir/R4/encounter.html">resourceType</a>" : "Encounter",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.id">id</a>" : "mii-exa-seltene-encounter-nachsorge-001",
-        "<a href="http://hl7.org/fhir/R4/resource.html#Encounter.language">language</a>" : "de",
-        "<a href="http://hl7.org/fhir/R4/domainresource.html#Encounter.text">text</a>" : {
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-exa-seltene-encounter-nachsorge-001",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.status">status</a>" : "finished",
@@ -1892,7 +1938,7 @@
           }
         ],
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.subject">subject</a>" : {
-          <a href="Patient-mii-exa-seltene-patient-sma-001.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
+          <a href="Patient-mii-exa-seltene-patient-sma-001.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Patient/mii-exa-seltene-patient-sma-001"
         },
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.period">period</a>" : {
           "<a href="http://hl7.org/fhir/R4/datatypes.html#Period#Period.start">start</a>" : "2024-08-12",
@@ -1901,7 +1947,7 @@
         "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.diagnosis">diagnosis</a>" : [
           {
             "<a href="http://hl7.org/fhir/R4/encounter.html#Encounter.diagnosis.condition">condition</a>" : {
-              <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" style="color: Maroon">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
+              <a href="Condition-mii-exa-seltene-condition-sma-genetic.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "Condition/mii-exa-seltene-condition-sma-genetic"
             }
           }
         ]
@@ -1931,9 +1977,11 @@
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -1942,7 +1990,11 @@
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Nov 26, 2026 18:07+0000">2026-11-26</span>
+          Erstellt 
+  <span title="2026-12-28 14:19:00 +0000">
+    2026-12-28
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -1952,9 +2004,8 @@
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -1965,10 +2016,25 @@
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

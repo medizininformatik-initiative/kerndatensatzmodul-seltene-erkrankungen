@@ -1,9 +1,5 @@
 # Beispiel Früherkennungsprogramm-Empfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Früherkennungsprogramm-Empfehlung**
-
 ## Beispiel ServiceRequest: Beispiel Früherkennungsprogramm-Empfehlung
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
 
 **status**: Draft
 
@@ -26,7 +22,7 @@ Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-
 
 **subject**: [Anonymous Patient Male, DoB: 2005-01-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#MRF-2024-001)](Patient-mii-exa-seltene-patient-marfan-001.md)
 
-**reasonReference**: [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-clinical.md)
+**reasonReference**: [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-clinical.md)
 
 **note**: 
 

@@ -1,9 +1,5 @@
 # Marfan-Syndrom - Genetische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Marfan-Syndrom - Genetische Diagnose**
-
 ## Beispiel Condition: Marfan-Syndrom - Genetische Diagnose
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
 
 **Condition Asserted Date**: 2024-12-20
 
@@ -33,13 +29,13 @@ Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-geneti
 | | | |
 | :--- | :--- | :--- |
 | - | **Code** | **Detail** |
-| * | Genetic finding | [Observation Genetic analysis master panel](Observation-mii-exa-seltene-variant-fbn1-001.md) |
+| * | Genetic finding | [Observation Genetic variant assessment](Observation-mii-exa-seltene-variant-fbn1-001.md) |
 
 **note**: 
 
 > 
 
-FBN1-Mutation c.3217G>A (p.Gly1073Arg) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose.
+FBN1-Mutation c.3217G>A (p.Glu1073Lys) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose.
 
 
 
@@ -112,7 +108,7 @@ FBN1-Mutation c.3217G>A (p.Gly1073Arg) nachgewiesen, krankheitsursächlich. Gene
     }]
   }],
   "note" : [{
-    "text" : "FBN1-Mutation c.3217G>A (p.Gly1073Arg) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose."
+    "text" : "FBN1-Mutation c.3217G>A (p.Glu1073Lys) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose."
   }]
 }
 

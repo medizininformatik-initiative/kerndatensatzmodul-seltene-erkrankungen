@@ -1,18 +1,6 @@
 # MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes**
-
 ## ConceptMap: MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ConceptMap/mii-cm-seltene-therapieempfehlung-to-mvgenomseq | *Version*:2027.0.0-ballot |
-| Draft as of 2026-11-26 | *Computable Name*:MII_CM_Seltene_Therapieempfehlung_To_MVGenomSeq |
-
- 
-Übersetzt die Codes der MVGenomSeq-Kategorien an den Therapieempfehlungen (Therapietyp, Therapiestrategie) in die Wertelisten des KDK Seltene Erkrankungen, Schema v2.3 (RareDiseasesPlan.recommendedTherapies.type und .strategy). Das Modul führt die Codes in kebab-case, der KDK in camelCase; gene-therapy heißt im KDK genetic. 
 
 
 

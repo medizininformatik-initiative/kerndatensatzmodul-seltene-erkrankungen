@@ -1,9 +1,5 @@
 # mii-exa-seltene-familienanamnese - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-seltene-familienanamnese**
-
 ## Beispiel FamilyMemberHistory: mii-exa-seltene-familienanamnese
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Familienanamnese](StructureDefinition-mii-pr-seltene-familienanamnese.md) version: 2027.0.0-ballot
 
 **MII EX SE Von SE betroffen**: Yes
 
@@ -28,7 +24,7 @@ Profile: [MII PR SE Familienanamnese](StructureDefinition-mii-pr-seltene-familie
 
 **deceased**: 2004
 
-**reasonCode**: 666
+**reasonCode**: Osteogenesis imperfecta
 
 > **condition****code**: Sonstige näher bezeichnete Affektionen der Netzhaut
 

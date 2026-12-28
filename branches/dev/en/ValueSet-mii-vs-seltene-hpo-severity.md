@@ -1,19 +1,6 @@
 # HPO Severity - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **HPO Severity**
-
 ## ValueSet: HPO Severity 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-severity | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-26 | *Computable Name*:MII_VS_Seltene_HPOSeverity |
-| **Copyright/Legal**: This value set includes content from Human Phenotype Ontology (HPO). | |
-
- 
-HPO codes for describing severity of phenotypic abnormalities. Follows HL7 Phenomics IG component pattern. 
 
  **References** 
 
@@ -25,8 +12,6 @@ HPO codes for describing severity of phenotypic abnormalities. Follows HL7 Pheno
  
 
 ### Expansion
-
-No Expansion for this valueset (Unknown Code System)
 
 -------
 
@@ -61,14 +46,11 @@ No Expansion for this valueset (Unknown Code System)
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -133,6 +115,10 @@ No Expansion for this valueset (Unknown Code System)
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-02"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-severity",
   "version" : "2027.0.0-ballot",
@@ -140,7 +126,7 @@ No Expansion for this valueset (Unknown Code System)
   "title" : "HPO Severity",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

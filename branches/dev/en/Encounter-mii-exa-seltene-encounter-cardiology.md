@@ -1,9 +1,5 @@
 # Kardiologische Erstvorstellung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kardiologische Erstvorstellung**
-
 ## Example Encounter: Kardiologische Erstvorstellung
 
 -------
@@ -14,7 +10,7 @@
 
 **status**: Finished
 
-**class**: [ActCode: AMB](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
+**class**: [ActCode: AMB](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
 **type**: Seen in cardiac clinic (finding)
 
@@ -29,7 +25,7 @@
 | | | |
 | :--- | :--- | :--- |
 | - | **Condition** | **Use** |
-| * | [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-clinical.md) | Admission diagnosis |
+| * | [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-clinical.md) | Admission diagnosis |
 
 
 

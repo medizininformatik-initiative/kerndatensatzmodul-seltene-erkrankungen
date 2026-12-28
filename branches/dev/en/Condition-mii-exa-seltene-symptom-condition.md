@@ -1,9 +1,5 @@
 # MII Example SE Symptom Condition - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example SE Symptom Condition**
-
 ## Example Condition: MII Example SE Symptom Condition
 
 -------
@@ -28,7 +24,7 @@ Profile: [MII Profile SE Symptom Condition](StructureDefinition-mii-pr-seltene-s
 
 **subject**: [Example Patient](Patient-mii-exa-seltene-patient.md)
 
-**onset**: 2022 --> (ongoing)
+**onset**: ?-?
 
 **recordedDate**: 2024-01-15
 
@@ -106,20 +102,17 @@ Patient reports progressive muscle weakness affecting daily activities, particul
     "reference" : "Patient/mii-exa-seltene-patient",
     "display" : "Example Patient"
   },
-  "onsetPeriod" : {
-    "start" : "2022",
-    "_start" : {
-      "extension" : [{
-        "url" : "http://fhir.de/StructureDefinition/lebensphase",
-        "valueCodeableConcept" : {
-          "coding" : [{
-            "system" : "http://snomed.info/sct",
-            "code" : "263659003",
-            "display" : "Adolescence (qualifier value)"
-          }]
-        }
-      }]
-    }
+  "onsetRange" : {
+    "extension" : [{
+      "url" : "http://fhir.de/StructureDefinition/lebensphase",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://snomed.info/sct",
+          "code" : "263659003",
+          "display" : "Adolescence (qualifier value)"
+        }]
+      }
+    }]
   },
   "recordedDate" : "2024-01-15",
   "evidence" : [{

@@ -1,9 +1,5 @@
 # Beispiel Aortenwurzelersatz bei Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Aortenwurzelersatz bei Marfan-Syndrom**
-
 ## Example ServiceRequest: Beispiel Aortenwurzelersatz bei Marfan-Syndrom
 
 -------

@@ -137,10 +137,8 @@
     ],
     "http://fhir.de/StructureDefinition/lebensphase": [
       "Condition.abatement[x]",
-      "Condition.onsetPeriod.start",
-      "Condition.onset[x]",
-      "Condition.onset[x].end",
-      "Condition.onset[x].start"
+      "Condition.onsetRange",
+      "Condition.onset[x]"
     ],
     "http://fhir.de/StructureDefinition/seitenlokalisation": [
       "Condition.code.coding",
@@ -213,6 +211,9 @@
       "Bundle.entry.resource",
       "Condition"
     ],
+    "http://hl7.org/fhir/StructureDefinition/condition-dueTo": [
+      "Condition"
+    ],
     "http://hl7.org/fhir/StructureDefinition/condition-related": [
       "Condition"
     ],
@@ -247,9 +248,6 @@
     "http://hl7.org/fhir/StructureDefinition/package-source": [
       "ImplementationGuide"
     ],
-    "http://hl7.org/fhir/StructureDefinition/regex": [
-      "StructureDefinition.snapshot.element.type"
-    ],
     "http://hl7.org/fhir/StructureDefinition/request-statusReason": [
       "ServiceRequest"
     ],
@@ -283,6 +281,7 @@
       "ImplementationGuide.publisher",
       "ImplementationGuide.title",
       "StructureDefinition.publisher",
+      "StructureDefinition.snapshot.element.comment",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
       "ValueSet.publisher"
@@ -296,19 +295,20 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
     ],
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/mii-ex-molgen-familiare-linie": [
       "FamilyMemberHistory.relationship.coding"

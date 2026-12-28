@@ -1,9 +1,5 @@
 # Stationärer Aufenthalt zur Gentherapie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Stationärer Aufenthalt zur Gentherapie**
-
 ## Beispiel Encounter: Stationärer Aufenthalt zur Gentherapie
 
 -------
@@ -14,7 +10,7 @@
 
 **status**: Finished
 
-**class**: [ActCode: IMP](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP) (inpatient encounter)
+**class**: [ActCode: IMP](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP) (inpatient encounter)
 
 **type**: Hospital admission
 

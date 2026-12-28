@@ -1,10 +1,8 @@
 # Anleitung für Implementierende - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Implementierende**
-
 ## Anleitung für Implementierende
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Das Modul Seltene Erkrankungen ist ein KDS-Modul für die Basismodule der Medizininformatik-Initiative in Deutschland und steht daher im direkten Zusammenhang zu den Basismodulen Person, Diagnose, Labor, Prozedur oder Medikation sowie zu den anderen KDS-Modulen wie Symptom/Klinischer Phänotyp oder dem Molekulargenetischer Befundbericht, s. Abb. MII-KDS_2025-06-12_de auf [MII KDS](https://www.medizininformatik-initiative.de/de/der-kerndatensatz-der-medizininformatik-initiative).
 
@@ -21,13 +19,13 @@ Wie auf der [UML-Seite](uml-diagrams.md) gezeigt, ist das mit folgenden anderen 
 * Forschungsvorhaben
 * sowie bei Bedarf die indikationsspezifischen KDS-Module (Onkologie bei seltenen erblichen Tumorerkrankungen, Kardiologie bei relevanten Phänotypen etc)
 
-## Zukünftige Entwicklungen
+### Zukünftige Entwicklungen
 
-### Interoperabilität mit nationalen und europäischen Registern
+#### Interoperabilität mit nationalen und europäischen Registern
 
 Für die nahtlose Integration mit bestehenden Registersystemen und Zielspezifikationen im Bereich Seltene Erkrankungen sind folgende Entwicklungen geplant:
 
-#### ConceptMaps und StructureMaps
+##### ConceptMaps und StructureMaps
 
 **Technische Mappings zu:**
 
@@ -48,7 +46,7 @@ Die Implementierung erfolgt über:
 * **StructureMaps** für strukturelle Transformationen zwischen Datenformaten
 * Automatisierte Validierung der Mappings
 
-### Ausweitung der "FAIRen" SE-Datenerhebung am Klinischen Arbeitsplatz nach französischem Vorbild
+#### Ausweitung der "FAIRen" SE-Datenerhebung am Klinischen Arbeitsplatz nach französischem Vorbild
 
 Eine der vier Basen der FAIR-Prinzipien ist die Reusability (R), die Mehrfachnutzung von einmal erhobenen Daten für verschiedene erlaubte Zwecke. Das Kernparadigma der Medizininformatik-Initiative in Deutschland ist die Mehrfachnutzung der an Klinischen Arbeitsplätzen erhobenen Daten. Und wenn bei mehrfach benötigten Daten Lücken identifiziert werden - wie das bei der ORPHA-Kodierung der SE-Diagnosen in Deutschland lange Zeit der Fall war - , darf geprüft werden, inwieweit es gelingt, die (zusätzlichen) Ressourcen für die Erhebung an einem Ort zu fokussieren. Wenn die Arbeitsprozesse es erlauben, können die Klinischen Arbeitsplätze oder die klinischen Patientenakten die richtigen Stellen sein. Als Vorbild kann die Datenerhebung für das Zentralregister für Seltene Erkrankungen (Banque Nationale de Données Maladies Rares, BNDMR) in Frankreich dienen.
 
@@ -56,7 +54,7 @@ In Frankreich basiert die vorrangige Strategie der Datenerfassung für die mehrf
 
 In Deutschland kann der Verbundene Modus in Klinischen Arbeitsplatzsystemen oder Facharztakten vorrangig für den Deutschen SE-Minimalbasisdatensatz (MBDS-SE.de) im Modul SE des MII KDS so gestaltet werden, dass die beabsichtigt geteilten Daten über die Datenintegrationszentren breit für die Gemeinsame Nutzung im Netzwerk Universitätsmedizin zur Verfügung stehen. Diese Zukunft hat für das wichtigste Element, die ORPHAcode-Kodierung, schon an sehr vielen Standorten und für weitere Merkmale des Moduls SE schon an einigen Standorten begonnen.
 
-### FHIR Questionnaires für strukturierte Datenerhebung
+#### FHIR Questionnaires für strukturierte Datenerhebung
 
 Zur Vereinfachung der Datenerfassung sind standardisierte FHIR Questionnaires in Entwicklung:
 
@@ -73,11 +71,11 @@ Die Questionnaires werden:
 * Conditional Logic für dynamische Formulare bieten
 * Gegen Terminologieserver validiert werden
 
-### Mitwirkung und Feedback
+#### Mitwirkung und Feedback
 
 Die zukünftigen Entwicklungen sollen erfolgt in enger Abstimmung mit den Zentren für Seltene Erkrankungen (ZSE) und den bestehenden Registerbetreibern sowie dem NUM-FOSA Seltene Erkrankungen erfolgen. Feedback und Vorschläge können über das Modulteam Seltene Erkrankungen in die MII eingebracht werden.
 
-### Hinweise zur Implementierung
+#### Hinweise zur Implementierung
 
 Bei der Implementierung des KDS-Moduls **Seltene Erkrankungen** sind besonder folgende Punkte (aufsteigend sortiert) wichtig:
 
@@ -85,7 +83,7 @@ Bei der Implementierung des KDS-Moduls **Seltene Erkrankungen** sind besonder fo
 1. Phänotypisierung nach der**Human Phenotype Ontology**([HPO](https://hpo.jax.org/)),
 1. Abbildung der Familienanamnese des Indexpatienten.
 
-### Referenzen
+#### Referenzen
 
 * Grundlage des KDS-Moduls Seltene Erkrankungen ist hauptsächlich der europäische Basis-Datensatz für Seltene Erkrankungen der European Rare Disease Registry Infrastructure - ERDRI ([ERDRI CDS](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/JRC-2018-00192-00-00-DE-TRA-00-Final.pdf)). Ziel dabei ist die Harmonisierung der verwendeten Datenelemente und Datenstrukturen in bestehenden und zukünftigen Registern in Europa. Die Verwendung des "Satzes gemeinsamer Datenelemente für die Registrierung seltener Krankheiten" ("Set of common data elements for rare diseases registration") durch jedes Register ist ein erster Schritt auf dem Weg zu diesem Ziel und zur Interoperabilität der Register für seltene Erkrankungen europaweit.
 * Eine weitere wichtige Referenz ist der Datensatz des [Nationalen Registers für Seltene Erkrankungen (NARSE)](https://www.narse.de/), welches von der Eva Luise und Horst Köhler Stiftung angestoßen wurde und vom Berlin Institute of Health in der Charité (BIH@Charité) umgesetzt wird.

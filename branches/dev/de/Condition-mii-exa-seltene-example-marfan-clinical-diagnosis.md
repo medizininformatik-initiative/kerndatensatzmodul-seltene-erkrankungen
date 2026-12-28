@@ -1,9 +1,5 @@
 # Marfan-Syndrom - Klinische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Marfan-Syndrom - Klinische Diagnose**
-
 ## Beispiel Condition: Marfan-Syndrom - Klinische Diagnose
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
 
 **Condition Asserted Date**: 2024-12-15
 
@@ -32,13 +28,13 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 
 **recordedDate**: 2024-12-15
 
-> **evidence****code**: Aortenwurzeldilatation**detail**: [Observation Aortic root aneurysm](Observation-mii-exa-seltene-aortic-root-dilatation.md)
+> **evidence****code**: Aortenwurzeldilatation**detail**: [Observation Aortenwurzeldilatation](Observation-mii-exa-seltene-aortic-root-dilatation.md)
 
-> **evidence****code**: Linsenluxation**detail**: [Observation Ectopia lentis](Observation-mii-exa-seltene-lens-dislocation.md)
+> **evidence****code**: Linsenluxation**detail**: [Observation Linsenluxation](Observation-mii-exa-seltene-lens-dislocation.md)
 
-> **evidence****code**: Hochwuchs**detail**: [Observation Tall stature](Observation-mii-exa-seltene-tall-stature.md)
+> **evidence****code**: Hochwuchs**detail**: [Observation Hochwuchs](Observation-mii-exa-seltene-tall-stature.md)
 
-> **evidence****code**: Arachnodaktylie**detail**: [Observation Arachnodactyly](Observation-mii-exa-seltene-arachnodactyly.md)
+> **evidence****code**: Arachnodaktylie**detail**: [Observation Arachnodaktylie](Observation-mii-exa-seltene-arachnodactyly.md)
 
 **note**: 
 

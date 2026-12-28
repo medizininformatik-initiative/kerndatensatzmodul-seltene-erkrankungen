@@ -1,9 +1,5 @@
 # Duchenne ausgeschlossen - Becker bestätigt - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Duchenne ausgeschlossen - Becker bestätigt**
-
 ## Example Condition: Duchenne ausgeschlossen - Becker bestätigt
 
 -------

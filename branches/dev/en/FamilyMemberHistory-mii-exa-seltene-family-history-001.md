@@ -1,9 +1,5 @@
 # Familienanamnese - Urgroßmutter mit Muskelerkrankung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Familienanamnese - Urgroßmutter mit Muskelerkrankung**
-
 ## Example FamilyMemberHistory: Familienanamnese - Urgroßmutter mit Muskelerkrankung
 
 -------

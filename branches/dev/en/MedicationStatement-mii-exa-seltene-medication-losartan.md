@@ -1,9 +1,5 @@
 # Losartan Therapie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Losartan Therapie**
-
 ## Example MedicationStatement: Losartan Therapie
 
 -------
@@ -20,7 +16,7 @@
 
 **effective**: 2024-12-15
 
-**reasonReference**: [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-clinical.md)
+**reasonReference**: [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-clinical.md)
 
 **note**: 
 

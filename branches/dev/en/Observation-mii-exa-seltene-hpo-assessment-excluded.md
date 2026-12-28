@@ -1,9 +1,5 @@
 # HPO Assessment - Excluded Phenotype - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **HPO Assessment - Excluded Phenotype**
-
 ## Example Observation: HPO Assessment - Excluded Phenotype
 
 -------

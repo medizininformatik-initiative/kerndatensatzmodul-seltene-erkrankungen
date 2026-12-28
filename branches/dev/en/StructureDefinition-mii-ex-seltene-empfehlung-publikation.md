@@ -1,17 +1,6 @@
 # MII EX SE Empfehlung Publikation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX SE Empfehlung Publikation**
-
 ## Extension: MII EX SE Empfehlung Publikation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-publikation | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-26 | *Computable Name*:MII_EX_Seltene_Empfehlung_Publikation |
-
-Verweis auf Publikation der (einzelnen) Empfehlung
 
 **Context of Use**
 
@@ -25,7 +14,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -60,6 +49,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-seltene-em
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -139,7 +129,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-seltene-em
   "title" : "MII EX SE Empfehlung Publikation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

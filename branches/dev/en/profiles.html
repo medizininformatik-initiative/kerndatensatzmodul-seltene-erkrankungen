@@ -3,6 +3,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"4"}
     h3,h4,h5,h6{--heading-prefix:"4"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Seltene Erkrankungen</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -269,9 +272,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -284,6 +288,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -291,7 +296,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Profiles</b></li>
@@ -329,36 +334,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-    <p><!-- white space is critical inside of capture --></p>
-<div class="markdown-toc">
-<ul id="markdown-toc">
-  <li><a href="#implementation-note-for-disease-specific-codes" id="markdown-toc-implementation-note-for-disease-specific-codes">Implementation note for disease-specific codes</a></li>
-  <li><a href="#laboratory-parameters-inherit-do-not-redefine" id="markdown-toc-laboratory-parameters-inherit-do-not-redefine">Laboratory parameters: inherit, do not redefine</a></li>
-  <li><a href="#profile-groups" id="markdown-toc-profile-groups">Profile groups</a>    <ul>
-      <li><a href="#history-and-diagnostics" id="markdown-toc-history-and-diagnostics">History and diagnostics</a></li>
-      <li><a href="#diagnosis" id="markdown-toc-diagnosis">Diagnosis</a></li>
-      <li><a href="#measurement-findings" id="markdown-toc-measurement-findings">Measurement findings</a></li>
-      <li><a href="#family-history" id="markdown-toc-family-history">Family history</a></li>
-      <li><a href="#therapy-and-research" id="markdown-toc-therapy-and-research">Therapy and research</a></li>
-      <li><a href="#therapy-profiles" id="markdown-toc-therapy-profiles">Therapy (profiles)</a></li>
-      <li><a href="#study" id="markdown-toc-study">Study</a></li>
-    </ul>
-  </li>
-</ul>
 
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 <!-- TODO:REVIEW machine translation of source pages profiles-overview.md + 7 family index pages (de) — Migration 2026-08-28, page-map.tsv -->
 <p>Where possible, the work on the core data set specifications is based on international standards and terminologies. The <a href="https://hl7.org/fhir/uv/ips/history.html" target="_blank">International Patient Summary</a> deserves particular mention here. Adaptation to the general conditions of the German healthcare system is achieved by using the <a href="https://simplifier.net/basisprofil-de-r4" target="_blank">German FHIR base profiles</a> of HL7 Germany. In addition, compatibility with the FHIR specifications of the <a href="https://simplifier.net/organization/kassenrztlichebundesvereinigungkbv" target="_blank">National Association of Statutory Health Insurance Physicians (KBV)</a> and <a href="https://simplifier.net/organization/gematik" target="_blank">gematik</a> is sought.</p>
 
 <p>All elements of the core data set, adapted to the details and requirements of the use cases of the Medical Informatics Initiative, are described below in the form of FHIR StructureDefinitions. The rationale for adapting the FHIR profiles is explained in textual form beneath the respective profiles.</p>
 
-<h3 id="implementation-note-for-disease-specific-codes">Implementation note for disease-specific codes</h3>
+<h4 id="implementation-note-for-disease-specific-codes">Implementation note for disease-specific codes</h4>
 
 <blockquote>
   <p><strong>Note:</strong> The technical implementation of profiles for disease-specific codes (including relevant diagnoses, symptoms, procedures, medications, etc.) can, for example, be realized as a project-specific specification and migrated into the Rare Diseases module in the long term. This allows flexible adaptation to the special requirements of individual projects while at the same time aiming at later standardization and integration into the core module.</p>
 </blockquote>
 
-<h3 id="laboratory-parameters-inherit-do-not-redefine">Laboratory parameters: inherit, do not redefine</h3>
+<h4 id="laboratory-parameters-inherit-do-not-redefine">Laboratory parameters: inherit, do not redefine</h4>
 
 <blockquote class="ig-highlight ig-highlight-blue">
   <p><strong>Rule (decided 2026-09-04).</strong> This module defines <strong>no</strong> laboratory profiles,
@@ -372,13 +364,13 @@ which belong to <strong>Molekulargenetischer Befund</strong> — that module <em
 dependency and its profiles are referenced, not copied.</p>
 </blockquote>
 
-<h2 id="profile-groups">Profile groups</h2>
+<h3 id="profile-groups">Profile groups</h3>
 
-<h3 id="history-and-diagnostics">History and diagnostics</h3>
+<h4 id="history-and-diagnostics">History and diagnostics</h4>
 
 <p>This area comprises all FHIR profiles for the structured recording of history and diagnostics in patients with rare diseases. The profiles enable standardized documentation of the diagnostic process from the initial examination through phenotyping to the final diagnosis.</p>
 
-<h4 id="core-areas">Core areas</h4>
+<h5 id="core-areas">Core areas</h5>
 
 <p>History and diagnostics are structured into the following main areas:</p>
 
@@ -391,27 +383,27 @@ dependency and its profiles are referenced, not copied.</p>
 
 <p>These profiles form the basis for comprehensive and interoperable documentation of the diagnostic path in rare diseases.</p>
 
-<h3 id="diagnosis">Diagnosis</h3>
+<h4 id="diagnosis">Diagnosis</h4>
 
 <p>The diagnosis of rare diseases is made in two complementary dimensions, represented by separate FHIR profiles:</p>
 
-<h4 id="clinical-diagnosis">Clinical diagnosis</h4>
+<h5 id="clinical-diagnosis">Clinical diagnosis</h5>
 
 <p>The clinical diagnosis is based on the observation and assessment of phenotypic features, clinical symptoms and examination findings. It is coded using standardized terminologies such as ICD-10-GM, ORPHAcodes and the Alpha-ID-SE file.</p>
 
-<h4 id="genetic-diagnosis">Genetic diagnosis</h4>
+<h5 id="genetic-diagnosis">Genetic diagnosis</h5>
 
 <p>The genetic diagnosis documents the molecular genetic findings and identified gene variants. It complements the clinical diagnosis with the genetic component and enables a precise etiological classification of the disease.</p>
 
 <p>Both diagnosis types are essential for the complete understanding and optimal care of patients with rare diseases.</p>
 
-<h3 id="measurement-findings">Measurement findings</h3>
+<h4 id="measurement-findings">Measurement findings</h4>
 
 <p>The recording of measurement findings plays an important role in the diagnostics and follow-up of rare diseases. These profiles enable the standardized documentation of various physical measurement parameters relevant for assessment and monitoring.</p>
 
-<h4 id="available-measurement-profiles">Available measurement profiles</h4>
+<h5 id="available-measurement-profiles">Available measurement profiles</h5>
 
-<h5 id="anthropometric-measurements">Anthropometric measurements</h5>
+<h6 id="anthropometric-measurements">Anthropometric measurements</h6>
 
 <ul>
   <li><strong><a href="StructureDefinition-mii-pr-seltene-bodymassindex.html">Body mass index observation</a></strong>: recording of the BMI as an important parameter for metabolic diseases and syndromes with weight changes</li>
@@ -421,7 +413,7 @@ dependency and its profiles are referenced, not copied.</p>
   <li><strong>Waist-to-hip ratio</strong>: calculation of the waist-to-hip ratio from waist and hip circumference</li>
 </ul>
 
-<h5 id="laboratory-parameters">Laboratory parameters</h5>
+<h6 id="laboratory-parameters">Laboratory parameters</h6>
 
 <ul>
   <li><strong><a href="StructureDefinition-mii-pr-seltene-blutgruppe.html">Blood group observation</a></strong>: structured recording of the blood group including the AB0 system and Rhesus factor</li>
@@ -429,11 +421,11 @@ dependency and its profiles are referenced, not copied.</p>
 
 <p>These measurement findings complement clinical phenotyping and support the holistic assessment of the health status of patients with rare diseases.</p>
 
-<h3 id="family-history">Family history</h3>
+<h4 id="family-history">Family history</h4>
 
 <p>The family history is of central importance in rare diseases, since about 80% of these diseases are of genetic origin. The structured recording of the family history makes it possible to recognize inheritance patterns, identify persons at risk and offer targeted genetic counseling.</p>
 
-<h4 id="relevance-for-rare-diseases">Relevance for rare diseases</h4>
+<h5 id="relevance-for-rare-diseases">Relevance for rare diseases</h5>
 
 <ul>
   <li><strong>Inheritance patterns</strong>: identification of autosomal-dominant, autosomal-recessive, X-linked or mitochondrial inheritance</li>
@@ -444,11 +436,11 @@ dependency and its profiles are referenced, not copied.</p>
 
 <p>The FamilyMemberHistory profile records not only the presence of diseases in relatives, but also their degree of kinship, sex and vital status, in order to obtain a complete picture of the familial burden.</p>
 
-<h3 id="therapy-and-research">Therapy and research</h3>
+<h4 id="therapy-and-research">Therapy and research</h4>
 
 <p>This area documents therapeutic measures and participation in research projects for patients with rare diseases. The structured recording of therapies and study participation is essential for the quality of care and the further development of treatment options.</p>
 
-<h4 id="therapy">Therapy</h4>
+<h5 id="therapy">Therapy</h5>
 
 <p>Therapy documentation covers both drug-based and non-drug treatment approaches:</p>
 <ul>
@@ -458,7 +450,7 @@ dependency and its profiles are referenced, not copied.</p>
   <li>Combination therapies</li>
 </ul>
 
-<h4 id="research-and-studies">Research and studies</h4>
+<h5 id="research-and-studies">Research and studies</h5>
 
 <p>Involvement in research projects is particularly important for rare diseases:</p>
 <ul>
@@ -469,13 +461,13 @@ dependency and its profiles are referenced, not copied.</p>
 
 <p>These profiles support the networking of care and research and contribute to improving the evidence base for rare diseases.</p>
 
-<h3 id="therapy-profiles">Therapy (profiles)</h3>
+<h4 id="therapy-profiles">Therapy (profiles)</h4>
 
 <p>The therapy profiles of the Rare Diseases module enable structured documentation of therapy recommendations and plans for patients with rare diseases. The profiles clearly distinguish between drug-based and non-drug therapy approaches.</p>
 
-<h4 id="overview-of-the-therapy-profiles">Overview of the therapy profiles</h4>
+<h5 id="overview-of-the-therapy-profiles">Overview of the therapy profiles</h5>
 
-<h5 id="therapy-recommendations">Therapy recommendations</h5>
+<h6 id="therapy-recommendations">Therapy recommendations</h6>
 
 <p><strong>Drug therapies (MedicationRequest-based):</strong></p>
 <ul>
@@ -508,7 +500,7 @@ dependency and its profiles are referenced, not copied.</p>
   </li>
 </ul>
 
-<h5 id="therapy-planning">Therapy planning</h5>
+<h6 id="therapy-planning">Therapy planning</h6>
 
 <ul>
   <li><a href="StructureDefinition-mii-pr-seltene-therapieplan.html"><strong>Therapy plan</strong></a> — overarching treatment plan (CarePlan)
@@ -520,9 +512,9 @@ dependency and its profiles are referenced, not copied.</p>
   </li>
 </ul>
 
-<h4 id="implementation-notes">Implementation notes</h4>
+<h5 id="implementation-notes">Implementation notes</h5>
 
-<h5 id="distinguishing-the-therapy-types">Distinguishing the therapy types</h5>
+<h6 id="distinguishing-the-therapy-types">Distinguishing the therapy types</h6>
 
 <p>The clear separation between drug-based and non-drug therapies is achieved by:</p>
 
@@ -547,7 +539,7 @@ dependency and its profiles are referenced, not copied.</p>
   </li>
 </ol>
 
-<h5 id="workflow">Workflow</h5>
+<h6 id="workflow">Workflow</h6>
 
 <ol>
   <li><strong>Recommendation</strong>: therapy proposals as "proposal" with status "draft"</li>
@@ -556,7 +548,7 @@ dependency and its profiles are referenced, not copied.</p>
   <li><strong>Monitoring</strong>: follow-up via Observation and DiagnosticReport</li>
 </ol>
 
-<h4 id="background-model-project-genome-sequencing">Background: Model Project Genome Sequencing</h4>
+<h5 id="background-model-project-genome-sequencing">Background: Model Project Genome Sequencing</h5>
 
 <blockquote>
   <p><strong>Note:</strong> The distinction between <strong>therapy plan</strong> and <strong>therapy recommendation</strong> stems from the requirements of the <strong>Model Project Genome Sequencing</strong> for rare diseases.</p>
@@ -575,21 +567,21 @@ dependency and its profiles are referenced, not copied.</p>
 
 <p>This separation enables clear traceability of decision-making: which therapies were recommended, which were actually planned and implemented, and what deviations existed between recommendation and implementation.</p>
 
-<h4 id="application-examples">Application examples</h4>
+<h5 id="application-examples">Application examples</h5>
 
-<h5 id="marfan-syndrome">Marfan syndrome</h5>
+<h6 id="marfan-syndrome">Marfan syndrome</h6>
 <ul>
   <li>Drug-based: ACE inhibitor (losartan) to slow progression</li>
   <li>Non-drug: aortic root replacement in case of dilatation</li>
 </ul>
 
-<h5 id="spinal-muscular-atrophy-sma">Spinal muscular atrophy (SMA)</h5>
+<h6 id="spinal-muscular-atrophy-sma">Spinal muscular atrophy (SMA)</h6>
 <ul>
   <li>Drug-based: gene therapy (onasemnogene abeparvovec)</li>
   <li>Non-drug: physiotherapy to preserve function</li>
 </ul>
 
-<h4 id="quality-assurance">Quality assurance</h4>
+<h5 id="quality-assurance">Quality assurance</h5>
 
 <p>All therapy recommendations should:</p>
 <ul>
@@ -599,11 +591,11 @@ dependency and its profiles are referenced, not copied.</p>
   <li>Maintain status correctly (draft → active → completed)</li>
 </ul>
 
-<h3 id="study">Study</h3>
+<h4 id="study">Study</h4>
 
 <p>The study profiles of the Rare Diseases module enable structured documentation of study information and study enrollment requests for patients with rare diseases.</p>
 
-<h4 id="demarcation-from-the-research-study-module">Demarcation from the Research Study module</h4>
+<h5 id="demarcation-from-the-research-study-module">Demarcation from the Research Study module</h5>
 
 <blockquote>
   <p><strong>Note:</strong> Detailed information on medical research projects and studies is represented in the <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html">Research Study module (Modul Medizinische Forschungsvorhaben)</a> of the Medical Informatics Initiative.</p>
@@ -611,9 +603,9 @@ dependency and its profiles are referenced, not copied.</p>
   <p>However, the <strong>study enrollment request</strong> profile is currently not contained in the Research Study module and is therefore defined here in the Rare Diseases module. This profile is based on the corresponding <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html">study enrollment request profile from the MTB module</a> and was adapted to the requirements of rare diseases.</p>
 </blockquote>
 
-<h4 id="overview-of-the-study-profiles">Overview of the study profiles</h4>
+<h5 id="overview-of-the-study-profiles">Overview of the study profiles</h5>
 
-<h5 id="study-information">Study information</h5>
+<h6 id="study-information">Study information</h6>
 <ul>
   <li><strong>ResearchStudy</strong>: base profile for study information
     <ul>
@@ -623,7 +615,7 @@ dependency and its profiles are referenced, not copied.</p>
   </li>
 </ul>
 
-<h5 id="study-enrollment">Study enrollment</h5>
+<h6 id="study-enrollment">Study enrollment</h6>
 <ul>
   <li><a href="StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.html"><strong>Study enrollment request</strong></a> — ServiceRequest-based profile
     <ul>
@@ -634,9 +626,9 @@ dependency and its profiles are referenced, not copied.</p>
   </li>
 </ul>
 
-<h4 id="implementation-notes-1">Implementation notes</h4>
+<h5 id="implementation-notes-1">Implementation notes</h5>
 
-<h5 id="integration-with-other-modules">Integration with other modules</h5>
+<h6 id="integration-with-other-modules">Integration with other modules</h6>
 <ol>
   <li><strong>Research Study module</strong>:
     <ul>
@@ -660,15 +652,15 @@ dependency and its profiles are referenced, not copied.</p>
   </li>
 </ol>
 
-<h4 id="application-examples-1">Application examples</h4>
+<h5 id="application-examples-1">Application examples</h5>
 
-<h5 id="rare-genetic-diseases">Rare genetic diseases</h5>
+<h6 id="rare-genetic-diseases">Rare genetic diseases</h6>
 <ul>
   <li>Gene therapy studies</li>
   <li>Registry-based studies</li>
 </ul>
 
-<h5 id="orphan-drug-development">Orphan drug development</h5>
+<h6 id="orphan-drug-development">Orphan drug development</h6>
 <ul>
   <li>Phase I/II studies for rare diseases</li>
   <li>Compassionate use programs</li>
@@ -822,9 +814,11 @@ dependency and its profiles are referenced, not copied.</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -833,7 +827,11 @@ dependency and its profiles are referenced, not copied.</p>
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Nov 26, 2026 18:07+0000">2026-11-26</span>
+          Generated 
+  <span title="2026-12-28 14:19:00 +0000">
+    2026-12-28
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -843,9 +841,8 @@ dependency and its profiles are referenced, not copied.</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -856,10 +853,25 @@ dependency and its profiles are referenced, not copied.</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

@@ -1,9 +1,5 @@
 # Generalisierte Hypermobilitaet - ausgeschlossen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Generalisierte Hypermobilitaet - ausgeschlossen**
-
 ## Example Observation: Generalisierte Hypermobilitaet - ausgeschlossen
 
 -------

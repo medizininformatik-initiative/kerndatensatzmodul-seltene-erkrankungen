@@ -1,33 +1,32 @@
 # Fallbeispiel Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Fallbeispiel Marfan-Syndrom**
-
 ## Fallbeispiel Marfan-Syndrom
 
-# Marfan-Syndrom Fallbeispiel - Semantische Annotationen
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-## Übersicht
+### Marfan-Syndrom Fallbeispiel - Semantische Annotationen
+
+#### Übersicht
 
 Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel eines Marfan-Syndroms bei einem 19-jährigen männlichen Patienten.
 
-## Zeitlicher Verlauf
+#### Zeitlicher Verlauf
 
-### 1. Augenärztliche Vorstellung (15.10.2024)
+##### 1. Augenärztliche Vorstellung (15.10.2024)
 
 * **Anlass**: Katarakt-Konsultation
 * **Befund**: Katarakt beidseits
 * **Setting**: Ambulant
 * **Weiteres Vorgehen**: OP-Planung
 
-### 2. Katarakt-Operation (12.11.2024)
+##### 2. Katarakt-Operation (12.11.2024)
 
 * **Prozedur**: Phakoemulsifikation mit Linsenimplantation
 * **Setting**: Ambulant/Tagesklinik
 * **Komplikationen**: Keine
 * **Befund**: Erfolgreiche Linsenimplantation
 
-### 3. Kardiologische Erstvorstellung (15.12.2024)
+##### 3. Kardiologische Erstvorstellung (15.12.2024)
 
 * **Einweisungsgrund**: Thoraxschmerzen, Verdacht auf Marfan-Syndrom
 * **Diagnose**: Marfan-Syndrom bestätigt
@@ -38,15 +37,15 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
  
 * **Therapie**: Losartan 50mg 1x täglich initiiert
 
-### 4. Geplante Aortenwurzelersatz-OP (15.03.2025)
+##### 4. Geplante Aortenwurzelersatz-OP (15.03.2025)
 
 * **Prozedur**: Composite-Graft-Implantation (David-OP)
 * **Setting**: Stationär geplant
 * **Indikation**: Progrediente Aortenwurzeldilatation bei Marfan-Syndrom
 
-## Semantische Annotationen
+#### Semantische Annotationen
 
-### Patient
+##### Patient
 
 * **Geschlecht**: Männlich
 * **Geburtsdatum**: ~2005 (19 Jahre alt)
@@ -56,9 +55,9 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * Marfanoider Habitus
  
 
-### Phänotypische Merkmale
+##### Phänotypische Merkmale
 
-#### Skelettale Manifestationen
+###### Skelettale Manifestationen
 
 1. **Hochwuchs**:
 * **HPO**: HP:0000098 "Tall stature"
@@ -70,7 +69,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Beschreibung**: Rechtes Bein verkürzt
 * **SNOMED CT**: 707738004 "Leg length discrepancy"
 
-#### Kardiovaskuläre Manifestationen
+###### Kardiovaskuläre Manifestationen
 
 1. **Thoraxschmerzen**:
 * **HPO**: HP:0100749 "Chest pain"
@@ -92,7 +91,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **SNOMED CT**: 48724000 "Mitral valve regurgitation"
 * **Schweregrad**: Grad I (mild)
 
-#### Ophthalmologische Manifestationen
+###### Ophthalmologische Manifestationen
 
 1. **Katarakt**:
 * **HPO**: HP:0000518 "Cataract"
@@ -100,7 +99,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **SNOMED CT**: 193570009 "Cataract"
 * **Lokalisation**: Bilateral
 
-### Diagnosen
+##### Diagnosen
 
 1. **Hauptdiagnose**:
 * **Bezeichnung**: Marfan-Syndrom
@@ -116,7 +115,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **ICD-10-GM**: H26.9 "Katarakt, nicht näher bezeichnet"
 * **Status**: Operativ behandelt
 
-### Prozeduren
+##### Prozeduren
 
 1. **Katarakt-Operation**:
 * **OPS-Code**: 5-144.5a "Extrakapsuläre Extraktion der Linse [ECCE]: Phakoemulsifikation: Mit Einführung einer kapselfixierten Hinterkammerlinse, monofokale Intraokularlinse"
@@ -131,7 +130,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Status**: Geplant
 * **Technik**: David-Operation (Valve-sparing root replacement)
 
-### Medikation
+##### Medikation
 
 1. **Losartan**:
 * **ATC-Code**: C09CA01
@@ -141,9 +140,9 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Startdatum**: 15.12.2024
 * **SNOMED CT**: 387069000 "Losartan"
 
-### Diagnostische Untersuchungen
+##### Diagnostische Untersuchungen
 
-#### Echokardiographie (15.12.2024)
+###### Echokardiographie (15.12.2024)
 
 1. **Aortenwurzeldurchmesser**:
 * **LOINC**: 79992-2 "Aortic root diameter by US"
@@ -160,7 +159,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Wert**: Grad I
 * **Interpretation**: Mild
 
-### Behandlungsplan
+##### Behandlungsplan
 
 * **Kardiologische Überwachung**: Alle 6 Monate Echokardiographie
 * **Medikamentöse Therapie**: Fortführung Losartan
@@ -168,9 +167,9 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Genetische Beratung**: Empfohlen für Familienplanung
 * **Ophthalmologische Nachsorge**: Post-operative Kontrollen
 
-## FHIR-Mapping
+#### FHIR-Mapping
 
-### Verwendete Profile
+##### Verwendete Profile
 
 Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklarieren. Ressourcen ohne Eintrag verwenden bewusst die blanke FHIR-Basisressource: Dieses Modul profiliert, was für seltene Erkrankungen spezifisch ist, und verweist für den Rest auf die Nachbarmodule — Laborwerte gehören ins **Laborbefund**-Modul, Variantenbefunde in den **Molekulargenetischen Befund**. Keines von beiden ist eine Abhängigkeit dieses Moduls, und nichts hier erbt davon.
 
@@ -180,9 +179,9 @@ Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklar
 * **Therapieempfehlung, nicht-medikamentös**: `mii-pr-seltene-therapieempfehlung-nicht-medikamentoes`
 * **Unprofilierte Basisressourcen**: Patient und das Transaktions-Bundle
 
-### Ressourcen-Übersicht
+##### Ressourcen-Übersicht
 
-#### Patient und Phänotyp
+###### Patient und Phänotyp
 
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
@@ -190,7 +189,7 @@ Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklar
 | `mii-exa-seltene-observation-height-001` | Observation | Körpergröße | 15.12.2024 | 2,13 m (HPO:0000098) |
 | `mii-exa-seltene-observation-leg-asymmetry` | Observation | Beinlängendifferenz | 15.12.2024 | Rechts verkürzt (HPO:0100559) |
 
-#### Symptome und Befunde
+###### Symptome und Befunde
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -200,27 +199,27 @@ Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklar
 | `mii-exa-seltene-symptom-mitral-regurg` | Observation | Mitralklappeninsuffizienz | 15.12.2024 | HP:0001653 | Grad I |
 | `mii-exa-seltene-symptom-cataract` | Observation | Katarakt bilateral | 15.10.2024 | HP:0000518 | Bilateral |
 
-#### Diagnosen
+###### Diagnosen
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-condition-marfan-genetic` | Condition | Marfan-Syndrom | 15.12.2024 | Q87.4 | 558 |
 | `mii-exa-seltene-condition-cataract` | Condition | Katarakt bilateral | 15.10.2024 | H26.9 | - |
 
-#### Prozeduren
+###### Prozeduren
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-procedure-cataract-surgery` | Procedure | Phakoemulsifikation mit IOL | 12.11.2024 | 5-144.5a | Abgeschlossen |
 | `mii-exa-seltene-procedure-aortic-planned` | Procedure | Aortenwurzelersatz (David-OP) | 15.03.2025 | 5-354.0a | Geplant |
 
-#### Medikation
+###### Medikation
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-medication-losartan` | MedicationStatement | Losartan | 50mg 1x täglich | 15.12.2024 | Aortenprotektion |
 
-#### Diagnostik
+###### Diagnostik
 
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
@@ -228,7 +227,7 @@ Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklar
 | `mii-exa-seltene-observation-echo-av` | Observation | AK-Insuffizienz Echo | 15.12.2024 | Grad II |
 | `mii-exa-seltene-observation-echo-mv` | Observation | MK-Insuffizienz Echo | 15.12.2024 | Grad I |
 
-#### Behandlungskontakte
+###### Behandlungskontakte
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -237,29 +236,29 @@ Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklar
 | `mii-exa-seltene-encounter-cardiology` | Encounter | Kardiologische Erstvorstellung | 15.12.2024 | Ambulant | Kardiologie |
 | `mii-exa-seltene-encounter-surgery-planned` | Encounter | Geplante Herzchirurgie | 15.03.2025 | Stationär | Herzchirurgie |
 
-#### Klinische Beurteilungen
+###### Klinische Beurteilungen
 
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-clinical-impression-seltene-assessment` | ClinicalImpression | Kardiologische Beurteilung | 15.12.2024 | Marfan bestätigt, OP-Indikation |
 
-### Bundle
+##### Bundle
 
 | | | | |
 | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-bundle-marfan-complete` | Bundle | Transaction Bundle mit allen Ressourcen | 20 Ressourcen |
 
-## Implementierung
+#### Implementierung
 
 Die vollständigen FHIR-Ressourcen sind in den FSH-Quellen dieses Moduls definiert (`input/fsh/Beispiel_Marfan/`), inklusive Transaction Bundle.
 
-### Ressourcen-Diagramme
+##### Ressourcen-Diagramme
 
-#### Gesamtübersicht aller Ressourcen und Beziehungen
+###### Gesamtübersicht aller Ressourcen und Beziehungen
 
 ![](Marfan_Case_Resources_Diagram.svg)
 
-#### Zeitlicher Verlauf
+###### Zeitlicher Verlauf
 
 ![](Marfan_Case_Timeline_Diagram.svg)
 

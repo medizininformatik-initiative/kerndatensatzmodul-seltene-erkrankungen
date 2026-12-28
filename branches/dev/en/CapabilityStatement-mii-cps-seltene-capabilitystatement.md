@@ -1,18 +1,6 @@
 # MII CPS Seltene Erkrankungen CapabilityStatement - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CPS Seltene Erkrankungen CapabilityStatement**
-
 ## CapabilityStatement: MII CPS Seltene Erkrankungen CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
-| Active as of 2025-01-21 | *Computable Name*:MII_CPS_Seltene_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Seltene Erkrankungen der Medizininformatik Initiative zu implementieren. 
 
  [Raw OpenAPI-Swagger Definition file](../mii-cps-seltene-capabilitystatement.openapi.json) | [Download](../mii-cps-seltene-capabilitystatement.openapi.json) 
 
@@ -45,6 +33,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]

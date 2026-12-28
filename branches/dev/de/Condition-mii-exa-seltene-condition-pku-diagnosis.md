@@ -1,9 +1,5 @@
 # Phenylketonurie - Genetische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Phenylketonurie - Genetische Diagnose**
-
 ## Beispiel Condition: Phenylketonurie - Genetische Diagnose
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
 
 **clinicalStatus**: Active
 

@@ -1,8 +1,5 @@
 # Code Systems - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Code Systems**
-
 ## Code Systems
 
 > **Note on the BfArM terminology server:** The code systems ICD-10-GM and ORPHAcodes described below can be retrieved via the [BfArM terminology server](https://www.bfarm.de/DE/Kodiersysteme/Terminologieserver/_node.html) and used in FHIR-based systems. The server provides these terminologies as FHIR-conformant CodeSystem and ValueSet resources.

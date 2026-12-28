@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 The Rare Diseases module is a KDS module for the base modules of the Medical Informatics Initiative in Germany and is therefore directly related to the base modules Person, Diagnosis, Laboratory, Procedure and Medication as well as to the other KDS modules such as Symptom/Clinical Phenotype or the Molecular Genetics Report — see the figure MII-KDS_2025-06-12_de at [MII KDS](https://www.medizininformatik-initiative.de/de/der-kerndatensatz-der-medizininformatik-initiative).

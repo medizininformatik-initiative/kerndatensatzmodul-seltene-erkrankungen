@@ -1,9 +1,5 @@
 # SMA Genetische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **SMA Genetische Diagnose**
-
 ## Beispiel Condition: SMA Genetische Diagnose
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
 
 **Condition Asserted Date**: 2024-07-26
 
@@ -31,8 +27,8 @@ Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-geneti
 **recordedDate**: 2024-07-26
 
 > **evidence****code**: Genetic finding**detail**: 
-* [Observation Genetic analysis master panel](Observation-mii-exa-seltene-variant-smn1-001.md)
-* [Observation Genetic analysis master panel](Observation-mii-exa-seltene-variant-smn2-001.md)
+* [Observation Genetic variant assessment](Observation-mii-exa-seltene-variant-smn1-001.md)
+* [Observation Genetic variant assessment](Observation-mii-exa-seltene-variant-smn2-001.md)
 
 > **evidence****code**: Genetic test**detail**: [Diagnostic Report for 'Genetic analysis report' for '->Max Mustermann (official) Male, DoB: 1990-01-01 ( http://test-krankenhaus.de/fhir/sid/patienten#12345)'](DiagnosticReport-mii-exa-seltene-molgen-diagnostic-implication-sma.md)
 

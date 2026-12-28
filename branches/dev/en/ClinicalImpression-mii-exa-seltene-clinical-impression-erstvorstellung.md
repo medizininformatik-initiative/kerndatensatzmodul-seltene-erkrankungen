@@ -1,9 +1,5 @@
 # Klinische Beurteilung - Erstvorstellung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Klinische Beurteilung - Erstvorstellung**
-
 ## Example ClinicalImpression: Klinische Beurteilung - Erstvorstellung
 
 -------
@@ -24,7 +20,7 @@ Profile: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene
 
 **date**: 2024-07-22
 
-**problem**: [Condition Werdnig-Hoffmann disease](Condition-mii-exa-seltene-condition-sma-suspected.md)
+**problem**: [Condition Verdacht auf Spinale Muskelatrophie](Condition-mii-exa-seltene-condition-sma-suspected.md)
 
 > **investigation****code**: Familienanamnese**item**: [FamilyMemberHistory: extension = Unknown; status = completed; date = 2024-07-22; relationship = Great grandmother](FamilyMemberHistory-mii-exa-seltene-family-history-001.md)
 

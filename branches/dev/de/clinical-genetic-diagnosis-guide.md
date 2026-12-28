@@ -1,14 +1,12 @@
 # Klinische vs. genetische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Klinische vs. genetische Diagnose**
-
 ## Klinische vs. genetische Diagnose
 
-# Leitfaden: Klinische vs. Genetische Diagnose bei Seltenen Erkrankungen
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-## Übersicht
+### Leitfaden: Klinische vs. Genetische Diagnose bei Seltenen Erkrankungen
+
+#### Übersicht
 
 In der Modellierung seltener Erkrankungen unterscheiden wir zwischen zwei Arten der Diagnosestellung:
 
@@ -17,9 +15,9 @@ In der Modellierung seltener Erkrankungen unterscheiden wir zwischen zwei Arten 
 
 Diese Unterscheidung ist wichtig, da viele seltene Erkrankungen zunächst klinisch vermutet und später genetisch bestätigt werden.
 
-## Klinische Diagnose
+#### Klinische Diagnose
 
-### Verwendung
+##### Verwendung
 
 Die klinische Diagnose wird verwendet, wenn:
 
@@ -27,22 +25,22 @@ Die klinische Diagnose wird verwendet, wenn:
 * Eine genetische Testung noch aussteht oder nicht verfügbar ist
 * Die Diagnose phänotypisch gestellt wird (z.B. bei charakteristischen Syndromen)
 
-### Besonderheiten
+##### Besonderheiten
 
 * **HPO-Codes**: Zusätzlicher Slice `code.coding[hpo]` (0..*), required gebunden an das ValueSet der HPO-Phänotypcodes
 * **Phänotypische Evidenz**: Evidence.detail verweist auf HPO-kodierte Symptom-Observations
 * **Verifikationsstatus**: Vom Profil **nicht** eingeschränkt (0..1, geerbte required- Bindung an `condition-ver-status`); empfohlen "provisional" oder "differential", solange die genetische Bestätigung aussteht
 * **Kategorie**: `category` ist Pflicht (1..**), der Wert bleibt frei — üblich sind `problem-list-item` oder `encounter-diagnosis`. Warum die genetische Diagnose das anders handhabt, steht weiter unten unter *Warum die Kategorie sich unterscheidet**.
 
-### Strukturvergleich
+##### Strukturvergleich
 
 ![](diagnose-klinisch-vs-genetisch-de.svg)
 
 Die ausformulierten Instanzen stehen als Beispiele bei den Profilen selbst; hier geht es um den Unterschied, nicht um die Syntax.
 
-## Genetische Diagnose
+#### Genetische Diagnose
 
-### Verwendung
+##### Verwendung
 
 Die genetische Diagnose wird verwendet, wenn:
 
@@ -50,7 +48,7 @@ Die genetische Diagnose wird verwendet, wenn:
 * Pathogene Varianten identifiziert wurden
 * Eine eindeutige genetische Ursache nachgewiesen ist
 
-### Besonderheiten
+##### Besonderheiten
 
 * **OMIM-Codes**: Zusätzlicher Slice für Online Mendelian Inheritance in Man Codes
 * **Genetische Evidenz**: `evidence` ist Pflicht (1..**), `evidence.detail` (1..**) verweist auf Observation oder DiagnosticReport. Das Profil schreibt die Zielprofile nicht vor; empfohlen sind die MolGen-Ressourcen: 
@@ -62,7 +60,7 @@ Die genetische Diagnose wird verwendet, wenn:
 * **Genetische Zusatzinformation**: Extension `penetrance`
 * **Kategorie**: PFLICHT: `782964007 | Genetic disease |` zur eindeutigen Kennzeichnung
 
-### Warum die Kategorie sich unterscheidet
+##### Warum die Kategorie sich unterscheidet
 
 Die beiden Profile behandeln `category` ungleich, und das ist erklärungsbedürftig:
 
@@ -83,7 +81,7 @@ Abzugrenzen vom zurückgezogenen ValueSet `mii-vs-seltene-clinical-diagnosis-cat
 
 > **Offener Punkt für die Ballotierung.** `patternCodeableConcept` auf einem wiederholbaren Element verlangt, dass **jede** Wiederholung dem Muster entspricht. Eine zweite Kategorie — etwa `encounter-diagnosis` für die Rolle im Datensatz — ist damit derzeit unzulässig, und alle Beispiele führen folgerichtig nur diesen einen Wert. Sauberer wäre ein offener Slice, der `782964007` verlangt und weitere Kategorien zulässt. Das ändert die publizierte Constraint-Form und steht deshalb zur Kommentierung.
 
-## Paralleles Diagnosemodell
+#### Paralleles Diagnosemodell
 
 Bei seltenen Erkrankungen existieren klinische und genetische Diagnosen **parallel** zueinander:
 
@@ -93,13 +91,13 @@ Das Diagramm zeigt die drei Stufen: Verdachtsdiagnose aus Screening oder Erstkon
 
 **Wichtig:** Die genetische Diagnose ersetzt NICHT die klinische Diagnose. Beide existieren parallel und ergänzen sich gegenseitig.
 
-## Entscheidungsbaum
+#### Entscheidungsbaum
 
 ![](diagnose-entscheidungsbaum-de.svg)
 
-## Praktische Hinweise
+#### Praktische Hinweise
 
-### Wann welches Profil verwenden?
+##### Wann welches Profil verwenden?
 
 | | | |
 | :--- | :--- | :--- |
@@ -110,7 +108,7 @@ Das Diagramm zeigt die drei Stufen: Verdachtsdiagnose aus Screening oder Erstkon
 | **Ausgeschlossene Diagnose** | Entsprechendes Profil | **refuted** |
 | Differentialdiagnose | ClinicalDiagnosis | differential |
 
-### Verlinkung zwischen Diagnosen mittels ClinicalImpression
+##### Verlinkung zwischen Diagnosen mittels ClinicalImpression
 
 Die **ClinicalImpression** verbindet die verschiedenen Diagnosestadien:
 
@@ -120,7 +118,7 @@ Die **ClinicalImpression** verbindet die verschiedenen Diagnosestadien:
 
 Beide Diagnosen bleiben als eigenständige Ressourcen erhalten und dokumentieren verschiedene Aspekte derselben Erkrankung.
 
-### Evidence-Verlinkung
+##### Evidence-Verlinkung
 
 **Klinische Diagnose:**
 
@@ -134,16 +132,16 @@ Beide Diagnosen bleiben als eigenständige Ressourcen erhalten und dokumentieren
 * Evidence → MolGen DiagnostischeImplikation (DiagnosticReport)
 * Evidence → MolGen Untersuchte Region (Observation)
 
-## Validierung
+#### Validierung
 
-### Checkliste Klinische Diagnose
+##### Checkliste Klinische Diagnose
 
 * `category` gesetzt — **Pflicht** (1..*)
 * HPO-Code in `code.coding[hpo]`, sofern der Phänotyp bekannt ist (das Profil erzwingt ihn nicht, für seltene Erkrankungen ist er aber der eigentliche Gehalt)
 * `evidence.detail` mit Verweis auf phänotypische Observations
 * Angemessener `verificationStatus`
 
-### Checkliste Genetische Diagnose
+##### Checkliste Genetische Diagnose
 
 * `category` = `782964007 | Genetic disease |` — **Pflicht**, fester Wert
 * Mindestens eine `evidence` mit `evidence.detail` — **Pflicht** (1..*)
@@ -151,9 +149,9 @@ Beide Diagnosen bleiben als eigenständige Ressourcen erhalten und dokumentieren
 * `evidence.code.coding[geneticEvidence]` = `106221001 | Genetic finding |`
 * `verificationStatus = confirmed` bei bestätigter Diagnose
 
-## Ausgeschlossene Diagnosen
+#### Ausgeschlossene Diagnosen
 
-### Wichtiger Hinweis
+##### Wichtiger Hinweis
 
 **Ausgeschlossene Diagnosen (refuted) MÜSSEN ebenfalls dokumentiert werden!**
 
@@ -164,7 +162,7 @@ Bei seltenen Erkrankungen ist die Dokumentation ausgeschlossener Diagnosen essen
 * Unterstützung bei Differentialdiagnosen
 * Forschung und Registerdaten
 
-### Modellierung ausgeschlossener Diagnosen
+##### Modellierung ausgeschlossener Diagnosen
 
 Ausgeschlossene Diagnosen nutzen dasselbe Profil wie bestätigte; unterschieden wird allein über den Status:
 
@@ -176,7 +174,7 @@ Ausgeschlossene Diagnosen nutzen dasselbe Profil wie bestätigte; unterschieden 
 | Begründung | `note.text` | `note.text` |
 | Evidenz | negativer phänotypischer Befund | negativer molekulargenetischer Befund |
 
-### Best Practices für ausgeschlossene Diagnosen
+##### Best Practices für ausgeschlossene Diagnosen
 
 1. **Immer dokumentieren wenn:**
 * Eine Verdachtsdiagnose widerlegt wurde
@@ -193,7 +191,7 @@ Ausgeschlossene Diagnosen nutzen dasselbe Profil wie bestätigte; unterschieden 
 * `recordedDate`: Wann wurde ausgeschlossen
 * `abatementDateTime`: Zeitpunkt des Ausschlusses
 
-## Beispiele
+#### Beispiele
 
 Vollständige Beispiele finden sich in:
 

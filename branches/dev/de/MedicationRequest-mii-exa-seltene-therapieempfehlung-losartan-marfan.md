@@ -1,9 +1,5 @@
 # Beispiel Losartan bei Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Losartan bei Marfan-Syndrom**
-
 ## Beispiel MedicationRequest: Beispiel Losartan bei Marfan-Syndrom
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-seltene-therapieempfehlung.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-seltene-therapieempfehlung.md) version: 2027.0.0-ballot
 
 **status**: Active
 
@@ -66,6 +62,7 @@ Profile: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "C09CA01",
       "display" : "Losartan"
     }]

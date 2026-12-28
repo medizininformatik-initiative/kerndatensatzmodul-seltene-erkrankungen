@@ -1,9 +1,5 @@
 # Kopfumfang Beispiel - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kopfumfang Beispiel**
-
 ## Beispiel Observation: Kopfumfang Beispiel
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Kopfumfang](StructureDefinition-mii-pr-seltene-kopfumfang.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Kopfumfang](StructureDefinition-mii-pr-seltene-kopfumfang.md) version: 2027.0.0-ballot
 
 **status**: Final
 

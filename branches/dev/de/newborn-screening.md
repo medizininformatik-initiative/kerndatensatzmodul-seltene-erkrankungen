@@ -1,10 +1,8 @@
 # Newborn Screening - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Newborn Screening**
-
 ## Newborn Screening
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Im Neugeborenenscreening wird eine Seltene Erkrankung am häufigsten zuerst gefunden. Es ist in Deutschland das einzige bevölkerungsweite Programm, das seltene Erkrankungen systematisch vor dem Auftreten von Symptomen erkennt — und damit ein natürlicher Ausgangspunkt für die Patientenverläufe, die dieses Modul beschreibt.
 

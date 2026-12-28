@@ -1,9 +1,5 @@
 # Geplante Aortenwurzelersatz-Operation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Geplante Aortenwurzelersatz-Operation**
-
 ## Beispiel Procedure: Geplante Aortenwurzelersatz-Operation
 
 -------
@@ -22,7 +18,7 @@
 
 **performed**: 2025-03-15 --> (ongoing)
 
-**reasonReference**: [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-clinical.md)
+**reasonReference**: [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-clinical.md)
 
 **note**: 
 

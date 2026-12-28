@@ -1,18 +1,6 @@
 # MII VS SE Empfehlung Status Begründung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS SE Empfehlung Status Begründung**
-
 ## ValueSet: MII VS SE Empfehlung Status Begründung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-empfehlung-status-begruendung | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-26 | *Computable Name*:MII_VS_Seltene_Empfehlung_StatusBegruendung |
-
- 
-ValueSet für Begründung bei fehlender Empfehlung 
 
  **References** 
 
@@ -57,14 +45,11 @@ ValueSet für Begründung bei fehlender Empfehlung
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -129,6 +114,10 @@ ValueSet für Begründung bei fehlender Empfehlung
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-02"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-empfehlung-status-begruendung",
   "version" : "2027.0.0-ballot",
@@ -136,7 +125,7 @@ ValueSet für Begründung bei fehlender Empfehlung
   "title" : "MII VS SE Empfehlung Status Begründung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T18:07:27+00:00",
+  "date" : "2026-09-14",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

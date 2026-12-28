@@ -1,9 +1,5 @@
 # Echokardiographie - Mitralklappeninsuffizienz - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Echokardiographie - Mitralklappeninsuffizienz**
-
 ## Beispiel Observation: Echokardiographie - Mitralklappeninsuffizienz
 
 -------

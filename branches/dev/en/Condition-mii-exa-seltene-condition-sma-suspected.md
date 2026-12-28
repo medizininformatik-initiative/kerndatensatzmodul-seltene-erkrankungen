@@ -1,9 +1,5 @@
 # SMA Verdacht - Neugeborenenscreening - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **SMA Verdacht - Neugeborenenscreening**
-
 ## Example Condition: SMA Verdacht - Neugeborenenscreening
 
 -------
@@ -26,7 +22,7 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 
 **subject**: [Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)](Patient-mii-exa-seltene-patient-sma-001.md)
 
-**encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Neonatal screening (procedure); period = 2024-07-18 --> 2024-07-18; reasonCode = ](Encounter-mii-exa-seltene-encounter-screening-001.md)
+**encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Neonatal screening (procedure); period = 2024-07-18 --> 2024-07-18; reasonCode = Neugeborenenscreening](Encounter-mii-exa-seltene-encounter-screening-001.md)
 
 **recordedDate**: 2024-07-18
 

@@ -1,9 +1,5 @@
 # Antevertierte Nares - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Antevertierte Nares - HPO-kodiert**
-
 ## Example Observation: Antevertierte Nares - HPO-kodiert
 
 -------
