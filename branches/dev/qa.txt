@@ -1,9 +1,9 @@
 MII_IG_Seltene_Erkrankungen : Validation Results
 =========================================
 
-err = 16, warn = 559, info = 5002, broken links = 0
-IG Publisher Version: 3.0.11 Out of date - current version is null
-Generated Mon Dec 28 14:31:03 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene)
+err = 12, warn = 559, info = 5002, broken links = 0
+IG Publisher Version: 3.0.11 Out of date - current version is 3.0.12
+Generated Mon Dec 28 18:29:09 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene)
  Build Errors : 8 / 55 / 0
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Bundle-mii-exa-seltene-bundle-marfan-complete : 0 / 75 / 135
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Bundle-mii-exa-seltene-bundle-sma-complete : 0 / 61 / 96
@@ -177,10 +177,10 @@ Generated Mon Dec 28 14:31:03 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-clinical-diagnosis-category : 0 / 2 / 16
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-consanguinity : 0 / 2 / 16
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-empfehlung-status-begruendung : 0 / 2 / 18
- /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-genetic-basis : 3 / 3 / 21
+ /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-genetic-basis : 0 / 3 / 21
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-hpo-age-of-onset : 0 / 2 / 28
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-hpo-change-status : 0 / 2 / 18
- /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-hpo-inheritance-pattern : 1 / 2 / 29
+ /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-hpo-inheritance-pattern : 0 / 2 / 29
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-hpo-phenotypic-observation-codes : 0 / 2 / 19
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-hpo-presence-status : 0 / 2 / 16
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/ValueSet-mii-vs-seltene-hpo-severity : 0 / 2 / 21
@@ -5912,12 +5912,9 @@ WARNING: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.jurisdiction[0].coding[
 INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[1]: Wrong Display Name 'Single gene disorder' for http://snomed.info/sct#264530000. Valid display is 'Hereditary disease' (en) (for the language(s) 'en'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
 WARNING: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[1]: The concept '264530000' has a status of inactive and its use should be reviewed
 INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[2]: Wrong Display Name 'Mitochondrial disorder' for http://snomed.info/sct#16402000. Valid display is 'Sickle cell trait' (en) (for the language(s) 'en'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
-ERROR: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[3]: The code '268298002' is not valid in the system http://snomed.info/sct (Unknown code '268298002' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20261201')
-INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[4]: Wrong Display Name 'Disorder due to copy number variation' for http://snomed.info/sct#429962007. Valid display is 'Family history of hereditary disease' (en) (for the language(s) 'en'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
-ERROR: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[5]: The code '718211000119104' is not valid in the system http://snomed.info/sct (Unknown code '718211000119104' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20261201')
-INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[6]: Wrong Display Name 'Disorder due to uniparental disomy' for http://snomed.info/sct#416010008. Valid display is 'Hypospadias' (en) (for the language(s) 'en'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
-ERROR: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[7]: The code '429252008' is not valid in the system http://snomed.info/sct (Unknown code '429252008' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20261201')
-INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[8]: Wrong Display Name 'Multifactorial disorder' for http://snomed.info/sct#363235000. Valid display is 'Hereditary disorder of nervous system' (en) (for the language(s) 'en'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[3]: Wrong Display Name 'Disorder due to copy number variation' for http://snomed.info/sct#429962007. Valid display is 'Family history of hereditary disease' (en) (for the language(s) 'en'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[4]: Wrong Display Name 'Disorder due to uniparental disomy' for http://snomed.info/sct#416010008. Valid display is 'Hypospadias' (en) (for the language(s) 'en'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.compose.include[0].concept[5]: Wrong Display Name 'Multifactorial disorder' for http://snomed.info/sct#363235000. Valid display is 'Hereditary disorder of nervous system' (en) (for the language(s) 'en'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
 INFORMATION: ValueSet/mii-vs-seltene-genetic-basis: ValueSet.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Resource: The resource ValueSet/mii-vs-seltene-genetic-basis should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
@@ -5988,7 +5985,6 @@ INFORMATION: ValueSet/mii-vs-seltene-hpo-inheritance-pattern: ValueSet.compose.i
 INFORMATION: ValueSet/mii-vs-seltene-hpo-inheritance-pattern: ValueSet.compose.include[1].concept[3]: Reference to draft CodeSystem http://human-phenotype-ontology.org|20260623
 INFORMATION: ValueSet/mii-vs-seltene-hpo-inheritance-pattern: ValueSet.compose.include[1].concept[4]: Reference to draft CodeSystem http://human-phenotype-ontology.org|20260623
 INFORMATION: ValueSet/mii-vs-seltene-hpo-inheritance-pattern: ValueSet.compose.include[1].concept[5]: Reference to draft CodeSystem http://human-phenotype-ontology.org|20260623
-ERROR: ValueSet/mii-vs-seltene-hpo-inheritance-pattern: ValueSet.compose.include[1].concept[6]: The code 'HP:0001428' is not valid in the system http://human-phenotype-ontology.org (Unknown code 'HP:0001428' in the CodeSystem 'http://human-phenotype-ontology.org' version '20260623')
 INFORMATION: ValueSet/mii-vs-seltene-hpo-inheritance-pattern: ValueSet.compose.include[1].concept[6]: Reference to draft CodeSystem http://human-phenotype-ontology.org|20260623
 INFORMATION: ValueSet/mii-vs-seltene-hpo-inheritance-pattern: ValueSet.compose.include[1].concept[7]: Reference to draft CodeSystem http://human-phenotype-ontology.org|20260623
 INFORMATION: ValueSet/mii-vs-seltene-hpo-inheritance-pattern: ValueSet.compose.include[1].concept[8]: Reference to draft CodeSystem http://human-phenotype-ontology.org|20260623

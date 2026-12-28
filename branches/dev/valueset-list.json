@@ -50,7 +50,7 @@
     "status" : "retired",
     "name" : "MII_VS_Seltene_GeneticBasis",
     "title" : "MII VS SE Genetic Basis (retired)",
-    "description" : "RETIRED. Nicht verwenden. Acht der neun enthaltenen SNOMED-Codes bezeichnen etwas anderes als ihr Display behauptet oder existieren nicht; das ValueSet muss neu erstellt werden.",
+    "description" : "RETIRED. Nicht verwenden. Von ursprünglich neun SNOMED-Codes war einer richtig: fünf bezeichnen etwas anderes als ihr Display behauptet, drei existierten nicht und sind seit 2026-12-28 entfernt. Erbgang und klinische Bewertung führt das Profil Diagnostische Implikation des Moduls Molekulargenetik.",
     "systems" : ["http://snomed.info/sct"]
   },
   {
@@ -90,10 +90,10 @@
     "systems" : ["http://human-phenotype-ontology.org"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-seltene-symptom-condition.html" : "MII Profile SE Symptom Condition",
     "StructureDefinition-mii-pr-seltene-clinical-impression.html" : "MII Profile SE Clinical Impression",
-    "StructureDefinition-mii-pr-seltene-clinical-diagnosis.html" : "MII PR SE Clinical Diagnosis",
-    "StructureDefinition-mii-pr-seltene-hpo-assessment.html" : "MII Profile SE HPO Assessment"
+    "StructureDefinition-mii-pr-seltene-symptom-condition.html" : "MII Profile SE Symptom Condition",
+    "StructureDefinition-mii-pr-seltene-hpo-assessment.html" : "MII Profile SE HPO Assessment",
+    "StructureDefinition-mii-pr-seltene-clinical-diagnosis.html" : "MII PR SE Clinical Diagnosis"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-presence-status",

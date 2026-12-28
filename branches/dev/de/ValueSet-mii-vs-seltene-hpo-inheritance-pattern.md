@@ -191,7 +191,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
         "display" : "Mitochondrial inheritance"
       },
       {
-        "code" : "HP:0001428",
+        "code" : "HP:0001442",
         "display" : "Typified by somatic mosaicism"
       },
       {

@@ -2462,7 +2462,7 @@
         "reference" : "ValueSet/mii-vs-seltene-genetic-basis"
       },
       "name" : "MII VS SE Genetic Basis (retired)",
-      "description" : "RETIRED. Nicht verwenden. Acht der neun enthaltenen SNOMED-Codes bezeichnen etwas anderes als ihr Display behauptet oder existieren nicht; das ValueSet muss neu erstellt werden.",
+      "description" : "RETIRED. Nicht verwenden. Von ursprünglich neun SNOMED-Codes war einer richtig: fünf bezeichnen etwas anderes als ihr Display behauptet, drei existierten nicht und sind seit 2026-12-28 entfernt. Erbgang und klinische Bewertung führt das Profil Diagnostische Implikation des Moduls Molekulargenetik.",
       "exampleBoolean" : false
     },
     {

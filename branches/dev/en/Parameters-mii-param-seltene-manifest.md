@@ -22,6 +22,14 @@
     "valueCanonical" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
   },
   {
+    "name" : "system-version",
+    "valueCanonical" : "http://loinc.org|2.83"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "http://human-phenotype-ontology.org|20260623"
+  },
+  {
     "name" : "default-canonical-version",
     "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|3.0.0-ballot"
   },

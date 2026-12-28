@@ -149,7 +149,7 @@ Expansions are not generated for retired value sets
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "RETIRED. Nicht verwenden. Acht der neun enthaltenen SNOMED-Codes bezeichnen etwas anderes als ihr Display behauptet oder existieren nicht; das ValueSet muss neu erstellt werden.",
+  "description" : "RETIRED. Nicht verwenden. Von ursprünglich neun SNOMED-Codes war einer richtig: fünf bezeichnen etwas anderes als ihr Display behauptet, drei existierten nicht und sind seit 2026-12-28 entfernt. Erbgang und klinische Bewertung führt das Profil Diagnostische Implikation des Moduls Molekulargenetik.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -173,24 +173,12 @@ Expansions are not generated for retired value sets
         "display" : "Mitochondrial disorder"
       },
       {
-        "code" : "268298002",
-        "display" : "Polygenic disorder"
-      },
-      {
         "code" : "429962007",
         "display" : "Disorder due to copy number variation"
       },
       {
-        "code" : "718211000119104",
-        "display" : "Disorder due to trinucleotide repeat expansion"
-      },
-      {
         "code" : "416010008",
         "display" : "Disorder due to uniparental disomy"
-      },
-      {
-        "code" : "429252008",
-        "display" : "Disorder due to genomic imprinting"
       },
       {
         "code" : "363235000",
