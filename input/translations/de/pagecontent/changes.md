@@ -27,6 +27,7 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 
 ### Fehlerbehebungen
 
+- `fix` **ICF-Beispiele führen den deutschen Text in `code.text` statt in `coding.display`** (b730, s120, d550, e1201). Der Validator prüft ein Display gegen das CodeSystem, ohne das BfArM-Supplement `icf-translation` anzuwenden, und meldete die deutschen Displays als Fehler; die Unterdrückung dieser Meldung in `advisor.json` entfällt
 - `fix` **QA-Fehler des Publishers behoben:** die Überschriftenebenen auf *Startseite*, *Profile* und *Versionierung* überspringen keine Ebene mehr; die Beispiele `mii-exa-seltene-condition-marfan-clinical`, `mii-exa-seltene-condition-cataract` und `mii-exa-seltene-symptom-cataract` tragen unterscheidbare Titel; die sechs HL7-Standardskripte (`_genonce`, `_gencontinuous`, `_updatePublisher`) liegen nicht mehr im Wurzelverzeichnis, `scripts/build-local.sh` baut mit der festgelegten Werkzeugkette
 - `fix` **`HP:0001428` durch `HP:0001442` ersetzt** (*Typified by somatic mosaicism*) in `mii-vs-seltene-hpo-inheritance-pattern`. HPO hat `HP:0001428` obsolet gesetzt und nennt `HP:0001442` als Ersatz; HPO 20260623 auf dem MII-Terminologieserver kennt den alten Code nicht mehr
 - `fix` **Drei nicht existierende SNOMED-CT-Codes aus dem stillgelegten ValueSet `mii-vs-seltene-genetic-basis` entfernt** (`268298002`, `718211000119104`, `429252008`). Sie erzeugten in jedem Build einen Fehler und standen im Bericht von `mii-terminology-watch`. Das ValueSet bleibt retired und unbenutzt
