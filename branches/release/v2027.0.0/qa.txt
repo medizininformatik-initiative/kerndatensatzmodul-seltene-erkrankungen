@@ -1,9 +1,9 @@
 MII_IG_Seltene_Erkrankungen : Validation Results
 =========================================
 
-err = 4, warn = 559, info = 5002, broken links = 0
-IG Publisher Version: 3.0.11 Out of date - current version is 3.0.12
-Generated Mon Dec 28 21:45:25 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene)
+err = 0, warn = 555, info = 4998, broken links = 0
+IG Publisher Version: 3.0.11 Out of date - current version is null
+Generated Mon Dec 28 23:26:44 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene)
  Build Errors : 0 / 55 / 0
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Bundle-mii-exa-seltene-bundle-marfan-complete : 0 / 75 / 135
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Bundle-mii-exa-seltene-bundle-sma-complete : 0 / 61 / 96
@@ -85,10 +85,10 @@ Generated Mon Dec 28 21:45:25 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-hpo-assessment-severity : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-hueftumfang : 0 / 1 / 3
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-hypertelorism : 0 / 1 / 3
- /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-icf-aktivitaet : 1 / 2 / 3
- /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-icf-koerperfunktion : 1 / 2 / 3
- /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-icf-koerperstruktur : 1 / 2 / 3
- /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-icf-umweltfaktor : 1 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-icf-aktivitaet : 0 / 1 / 2
+ /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-icf-koerperfunktion : 0 / 1 / 2
+ /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-icf-koerperstruktur : 0 / 1 / 2
+ /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-icf-umweltfaktor : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-kopfumfang : 0 / 1 / 6
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-lactate-normal : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-seltene-erkrankungen/kerndatensatzmodul-seltene-erkrankungen/fsh-generated/resources/Observation-mii-exa-seltene-lens-dislocation : 0 / 1 / 5
@@ -1434,30 +1434,18 @@ WARNING: Observation/mii-exa-seltene-hypertelorism: Observation: Best Practice R
 
 
 == fsh-generated/resources/Observation-mii-exa-seltene-icf-aktivitaet.json ==
-ERROR: Observation/mii-exa-seltene-icf-aktivitaet: Observation.code.coding[0].display: Wrong Display Name 'Essen' for http://hl7.org/fhir/sid/icf#d550. There are no valid display names found for language(s) 'en'. Default display is 'null'
-INFORMATION: Observation/mii-exa-seltene-icf-aktivitaet: Observation.code.coding[0].display: There are no valid display names found for the code http://hl7.org/fhir/sid/icf#d550 for language(s) 'en'. The display is 'Essen' which is a valid display for the default language
-WARNING: Observation/mii-exa-seltene-icf-aktivitaet: Observation.code.coding[0]: There are no valid display names found for the code http://hl7.org/fhir/sid/icf#d550 for language(s) 'en'. The display is 'Essen' which is a valid display for the default language
 WARNING: Observation/mii-exa-seltene-icf-aktivitaet: Observation: Best Practice Recommendation: In general, all observations should have a performer
 
 
 == fsh-generated/resources/Observation-mii-exa-seltene-icf-koerperfunktion.json ==
-ERROR: Observation/mii-exa-seltene-icf-koerperfunktion: Observation.code.coding[0].display: Wrong Display Name 'Funktionen der Muskelkraft' for http://hl7.org/fhir/sid/icf#b730. There are no valid display names found for language(s) 'en'. Default display is 'null'
-INFORMATION: Observation/mii-exa-seltene-icf-koerperfunktion: Observation.code.coding[0].display: There are no valid display names found for the code http://hl7.org/fhir/sid/icf#b730 for language(s) 'en'. The display is 'Funktionen der Muskelkraft' which is a valid display for the default language
-WARNING: Observation/mii-exa-seltene-icf-koerperfunktion: Observation.code.coding[0]: There are no valid display names found for the code http://hl7.org/fhir/sid/icf#b730 for language(s) 'en'. The display is 'Funktionen der Muskelkraft' which is a valid display for the default language
 WARNING: Observation/mii-exa-seltene-icf-koerperfunktion: Observation: Best Practice Recommendation: In general, all observations should have a performer
 
 
 == fsh-generated/resources/Observation-mii-exa-seltene-icf-koerperstruktur.json ==
-ERROR: Observation/mii-exa-seltene-icf-koerperstruktur: Observation.code.coding[0].display: Wrong Display Name 'Struktur des Rückenmarks und mit ihm in Zusammenhang stehende Strukturen' for http://hl7.org/fhir/sid/icf#s120. There are no valid display names found for language(s) 'en'. Default display is 'null'
-INFORMATION: Observation/mii-exa-seltene-icf-koerperstruktur: Observation.code.coding[0].display: There are no valid display names found for the code http://hl7.org/fhir/sid/icf#s120 for language(s) 'en'. The display is 'Struktur des Rückenmarks und mit ihm in Zusammenhang stehende Strukturen' which is a valid display for the default language
-WARNING: Observation/mii-exa-seltene-icf-koerperstruktur: Observation.code.coding[0]: There are no valid display names found for the code http://hl7.org/fhir/sid/icf#s120 for language(s) 'en'. The display is 'Struktur des Rückenmarks und mit ihm in Zusammenhang stehende Strukturen' which is a valid display for the default language
 WARNING: Observation/mii-exa-seltene-icf-koerperstruktur: Observation: Best Practice Recommendation: In general, all observations should have a performer
 
 
 == fsh-generated/resources/Observation-mii-exa-seltene-icf-umweltfaktor.json ==
-ERROR: Observation/mii-exa-seltene-icf-umweltfaktor: Observation.code.coding[0].display: Wrong Display Name 'Hilfsprodukte und unterstützende Technologien zur persönlichen Mobilität drinnen und draußen und zum Transport' for http://hl7.org/fhir/sid/icf#e1201. There are no valid display names found for language(s) 'en'. Default display is 'null'
-INFORMATION: Observation/mii-exa-seltene-icf-umweltfaktor: Observation.code.coding[0].display: There are no valid display names found for the code http://hl7.org/fhir/sid/icf#e1201 for language(s) 'en'. The display is 'Hilfsprodukte und unterstützende Technologien zur persönlichen Mobilität drinnen und draußen und zum Transport' which is a valid display for the default language
-WARNING: Observation/mii-exa-seltene-icf-umweltfaktor: Observation.code.coding[0]: There are no valid display names found for the code http://hl7.org/fhir/sid/icf#e1201 for language(s) 'en'. The display is 'Hilfsprodukte und unterstützende Technologien zur persönlichen Mobilität drinnen und draußen und zum Transport' which is a valid display for the default language
 WARNING: Observation/mii-exa-seltene-icf-umweltfaktor: Observation: Best Practice Recommendation: In general, all observations should have a performer
 
 

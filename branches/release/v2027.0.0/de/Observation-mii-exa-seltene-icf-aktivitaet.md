@@ -52,9 +52,9 @@ Leistungsfähigkeit ohne Hilfsmittel beurteilt, Leistung mit liegender PEG. Die 
   "code" : {
     "coding" : [{
       "system" : "http://hl7.org/fhir/sid/icf",
-      "code" : "d550",
-      "display" : "Essen"
-    }]
+      "code" : "d550"
+    }],
+    "text" : "Essen"
   },
   "subject" : {
     "reference" : "Patient/mii-exa-seltene-patient-sma-001"
