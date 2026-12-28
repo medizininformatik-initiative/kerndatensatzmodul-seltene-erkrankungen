@@ -20,3 +20,9 @@ RuleSet: PR_CS_VS_Date
 
 RuleSet: MetaProfile(canonical)
 * meta.profile[+] = "{canonical}|2027.0.0-ballot"
+
+// Profil-Claim fuer Beispiele, die ein Profil des Moduls Molekulargenetik
+// beanspruchen (z. B. variante). Die Version MUSS der molgen-Abhaengigkeit in
+// sushi-config.yaml entsprechen; scripts/dependency-claims.test.mjs prueft das.
+RuleSet: MetaProfileMolGen(name)
+* meta.profile[+] = "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/{name}|2027.0.2"

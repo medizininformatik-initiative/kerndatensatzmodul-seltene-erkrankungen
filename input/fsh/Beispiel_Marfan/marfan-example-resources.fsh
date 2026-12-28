@@ -93,26 +93,24 @@ Description: "Genetisch bestätigtes Marfan-Syndrom mit FBN1-Mutation"
 
 // FBN1 Gene Mutation
 Instance: mii-exa-seltene-variant-fbn1-001
-InstanceOf: Observation
+InstanceOf: MII_PR_MolGen_Variante
 Usage: #example
 Title: "FBN1 Gen - Pathogene Mutation"
 Description: "Pathogene FBN1-Mutation bei Marfan-Syndrom"
+* insert MetaProfileMolGen(variante)
 * status = #final
-* category = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
-* code = $LNC#55233-1 "Genetic analysis master panel"
+* category[labCategory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
+* category[geCategory] = http://terminology.hl7.org/CodeSystem/v2-0074#GE
+* code = $LNC#69548-6 "Genetic variant assessment"
 * subject = Reference(mii-exa-seltene-patient-marfan-001)
 * effectiveDateTime = "2024-12-20"
-* valueCodeableConcept = $SCT#10828004 "Positive"
-* component[+].code = $LNC#48018-6 "Gene studied [ID]"
-* component[=].valueCodeableConcept.coding[+] = http://www.genenames.org/geneId#HGNC:3603 "FBN1"
-* component[+].code = $LNC#48004-6 "DNA change (c.HGVS)"
-* component[=].valueCodeableConcept.text = "c.3217G>A"
-* component[+].code = $LNC#48005-3 "Amino acid change (pHGVS)"
-* component[=].valueCodeableConcept.text = "p.Gly1073Arg"
-* component[+].code = $LNC#53037-8 "Genetic variation clinical significance [Imp]"
-* component[=].valueCodeableConcept = $LNC#LA6668-3 "Pathogenic"
+* valueCodeableConcept = $LNC#LA9633-4 "Present"
+* component[gene-studied].valueCodeableConcept = http://www.genenames.org/geneId#HGNC:3603 "FBN1"
+* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#"NM_000138.5:c.3217G>A"
+* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#"NP_000129.3:p.Gly1073Arg"
+* note[+].text = "Klinische Bewertung der Variante: pathogen."
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"
-* note.text = "Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom"
+* note[+].text = "Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom"
 
 // Cataract Diagnosis
 Instance: mii-exa-seltene-condition-cataract
