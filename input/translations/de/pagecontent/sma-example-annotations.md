@@ -124,17 +124,19 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile`
 deklarieren. Ressourcen ohne Eintrag verwenden bewusst die blanke
 FHIR-Basisressource: Dieses Modul profiliert, was für seltene Erkrankungen
-spezifisch ist, und verweist für den Rest auf die Nachbarmodule — Laborwerte
-gehören ins **Laborbefund**-Modul, Variantenbefunde in den
-**Molekulargenetischen Befund**. Keines von beiden ist eine Abhängigkeit dieses
-Moduls, und nichts hier erbt davon.
+spezifisch ist, und verweist für den Rest auf die Nachbarmodule. Laborwerte
+gehören ins **Laborbefund**-Modul, das keine Abhängigkeit dieses Moduls ist; die
+Labor-Observations hier sind deshalb unprofiliert. Variantenbefunde gehören in den
+**Molekulargenetischen Befund**, der eine Abhängigkeit ist: Die Varianten-Beispiele
+sind Instanzen seines Varianten-Profils.
 
 - **Klinische Diagnose** (Verdacht, klinisch): `mii-pr-seltene-clinical-diagnosis`
 - **Genetische Diagnose** (bestätigt, ausgeschlossen): `mii-pr-seltene-genetic-diagnosis`
 - **Therapieempfehlung, medikamentös** (Gentherapie): `mii-pr-seltene-therapieempfehlung`
 - **Therapieempfehlung, nicht-medikamentös** (Physiotherapie): `mii-pr-seltene-therapieempfehlung-nicht-medikamentoes`
 - **Durchgeführte Therapie** (NARSE): `mii-pr-seltene-therapie-durchgefuehrt`
-- **Unprofilierte Basisressourcen**: Patient, die Labor- und Varianten-Observations,
+- **Variante** (SMN1, SMN2): `MII_PR_MolGen_Variante` des Moduls Molekulargenetischer Befund
+- **Unprofilierte Basisressourcen**: Patient, die Labor-Observations,
   die MolGen-DiagnosticReports und das Transaktions-Bundle
 
 ### Ressourcen-Übersicht

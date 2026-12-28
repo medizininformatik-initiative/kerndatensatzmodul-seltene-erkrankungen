@@ -123,16 +123,19 @@ This document contains the semantic annotations for a case example of spinal mus
 The list below states what the example instances actually declare in
 `meta.profile`. Resources without an entry deliberately use the plain FHIR base
 resource: this module profiles what is specific to rare diseases and points at
-the neighbouring MII modules for the rest — laboratory values belong to
-**Laborbefund**, variant findings to **Molekulargenetischer Befund**. Neither is
-a dependency of this module, and nothing here inherits from them.
+the neighbouring MII modules for the rest. Laboratory values belong to
+**Laborbefund**, which is not a dependency of this module; the laboratory
+Observations here are therefore unprofiled. Variant findings belong to
+**Molekulargenetischer Befund**, which is a dependency: the variant examples are
+instances of its variant profile.
 
 - **Clinical diagnosis** (suspected, clinical): `mii-pr-seltene-clinical-diagnosis`
 - **Genetic diagnosis** (confirmed, excluded): `mii-pr-seltene-genetic-diagnosis`
 - **Therapy recommendation, medicinal** (gene therapy): `mii-pr-seltene-therapieempfehlung`
 - **Therapy recommendation, non-medicinal** (physiotherapy): `mii-pr-seltene-therapieempfehlung-nicht-medikamentoes`
 - **Therapy performed** (NARSE): `mii-pr-seltene-therapie-durchgefuehrt`
-- **Unprofiled base resources**: Patient, the laboratory and variant Observations,
+- **Variant** (SMN1, SMN2): `MII_PR_MolGen_Variante` of the module Molekulargenetischer Befund
+- **Unprofiled base resources**: Patient, the laboratory Observations,
   the MolGen DiagnosticReports, and the transaction Bundle
 
 #### Resource overview
