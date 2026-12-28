@@ -276,13 +276,14 @@ RuleSet: CRMICodeSystemMetadata
 
 // ── Profile mit MII-Elternprofil ─────────────────────────────────────────────
 //
-// Vier Profile leiten nicht von einer nackten FHIR-Ressource ab, sondern von
+// Fuenf Profile leiten nicht von einer nackten FHIR-Ressource ab, sondern von
 // einem Profil eines Nachbarmoduls:
 //
 //   MII_PR_Seltene_ClinicalDiagnosis   → base   .../modul-diagnose/…/Diagnose
 //   MII_PR_Seltene_GeneticDiagnosis    → base   .../modul-diagnose/…/Diagnose
 //   MII_PR_Seltene_Therapieempfehlung  → medikation .../MedicationRequest
 //   MII_PR_Seltene_Familienanamnese    → molgen .../familienanamnese
+//   MII_PR_Seltene_Symptom_Condition   → symptom (seit symptom 2027.0.0, 2026-12-28)
 //
 // Die Familienanamnese kam am 2026-09-13 dazu, nicht durch eine Aenderung hier:
 // molgen hat mit 2027.0.0-ballot.rc3 selbst CRMI auf seine Artefakte gelegt und
@@ -296,7 +297,7 @@ RuleSet: CRMICodeSystemMetadata
 // "multiple choice value assignments for choice element
 // StructureDefinition.extension.value[x]" (gemessen 2026-09-11: 7 Fehler).
 //
-// Deshalb beanspruchen diese drei nur die CRMI-Profile und verzichten auf die
+// Deshalb beanspruchen diese Profile nur die CRMI-Profile und verzichten auf die
 // Metadaten-Extensions — die kommen ohnehin vom Elternprofil.
 //
 // ACHTUNG, offener Punkt fuer den Ballot: dadurch tragen sie die Metadaten des

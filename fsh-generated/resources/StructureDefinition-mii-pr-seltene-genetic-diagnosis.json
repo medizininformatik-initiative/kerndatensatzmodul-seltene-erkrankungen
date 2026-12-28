@@ -347,23 +347,23 @@
         ]
       },
       {
-        "id": "Condition.onset[x]:onsetAge",
+        "id": "Condition.onset[x]:onsetRange",
         "path": "Condition.onset[x]",
-        "sliceName": "onsetAge",
+        "sliceName": "onsetRange",
         "type": [
           {
-            "code": "Age"
+            "code": "Range"
           }
         ]
       },
       {
-        "id": "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn",
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn",
         "path": "Condition.onset[x].extension",
         "sliceName": "Lebensphase-Beginn",
         "mustSupport": true
       },
       {
-        "id": "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x]",
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x]",
         "path": "Condition.onset[x].extension.value[x]",
         "mapping": [
           {

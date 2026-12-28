@@ -11,7 +11,8 @@ Description: "Profile for symptom-based conditions in the context of rare diseas
 
 * insert PR_CS_VS_Version
 * insert Publisher
-* insert CRMIProfileMetadata
+// Das Elternprofil traegt seit Symptom 2027.0.0 eigene CRMI-Metadaten, siehe crmi.fsh
+* insert CRMIProfileMetadataInherited
 * ^experimental = false
 * ^status = #active
 
@@ -114,12 +115,12 @@ Description: "Profile for symptom-based conditions in the context of rare diseas
 // Temporal constraints - key feature for symptom conditions
 // string entfaellt (2026-11-12): Die Lebensphase war bis dahin auf onsetString
 // gemappt, also Freitext ohne Kodierung. Sie liegt jetzt kodiert in der
-// fhir.de-Extension auf onsetPeriod.start (lebensphase-von) und .end (lebensphase-bis).
+// fhir.de-Extension auf onsetRange (Slice Lebensphase-Beginn, geerbt aus dem Modul
+// Symptom 2027.0.0; in 2027.0.0-ballot lag sie auf onsetPeriod.start und .end).
 * onset[x] only dateTime or Age or Period or Range
 * onset[x] ^short = "Beginn der Symptom-Erkrankung"
-* onset[x] ^definition = "Geschätztes oder tatsächliches Datum, Alter oder Zeitraum, wann die Symptom-Erkrankung begann. Die Lebensphase steht kodiert in der Extension lebensphase auf onsetPeriod.start bzw. onsetPeriod.end."
-* onsetPeriod.start.extension[lebensphase-von] ^short = "Lebensphase bei Symptombeginn"
-* onsetPeriod.end.extension[lebensphase-bis] ^short = "Lebensphase bei Symptomende"
+* onset[x] ^definition = "Geschätztes oder tatsächliches Datum, Alter oder Zeitraum, wann die Symptom-Erkrankung begann. Die Lebensphase steht kodiert in der Extension lebensphase auf onsetRange."
+* onsetRange.extension[Lebensphase-Beginn] ^short = "Lebensphase bei Symptombeginn"
 
 * abatement[x] only dateTime or Age or Period or Range
 * abatement[x] ^short = "Auflösung der Symptom-Erkrankung"
@@ -160,8 +161,7 @@ Target: "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/Stru
 * onsetPeriod.start -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.zeitraumSymptom" "Beginn Symptomzeitraum"
 * onsetPeriod.end -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.zeitraumSymptom" "Ende Symptomzeitraum"
 * onsetAge -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.alterSymptom" "Alter bei Symptombeginn"
-* onsetPeriod.start.extension[lebensphase-von].valueCodeableConcept -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.lebensphase" "Lebensphase bei Symptombeginn"
-* onsetPeriod.end.extension[lebensphase-bis].valueCodeableConcept -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.lebensphase" "Lebensphase bei Symptomende"
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.lebensphase" "Lebensphase bei Symptombeginn"
 * abatementDateTime -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom" "Enddatum des Symptoms"
 * evidence.code -> "anamneseUndDiagnostik.phaenotypisierung.hpoTerm" "Unterstützende HPO-Symptome"
 * evidence.detail -> "anamneseUndDiagnostik.phaenotypisierung" "Verweis auf Beobachtungen"
