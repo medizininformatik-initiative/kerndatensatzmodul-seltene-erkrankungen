@@ -89,7 +89,7 @@ Description: "Genetisch bestätigtes Marfan-Syndrom mit FBN1-Mutation"
 * recordedDate = "2024-12-20"
 * evidence[+].code = $SCT#106221001 "Genetic finding"
 * evidence[=].detail = Reference(Observation/mii-exa-seltene-variant-fbn1-001)
-* note.text = "FBN1-Mutation c.3217G>A (p.Gly1073Arg) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose."
+* note.text = "FBN1-Mutation c.3217G>A (p.Glu1073Lys) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose."
 
 // FBN1 Gene Mutation
 Instance: mii-exa-seltene-variant-fbn1-001
@@ -107,7 +107,7 @@ Description: "Pathogene FBN1-Mutation bei Marfan-Syndrom"
 * valueCodeableConcept = $LNC#LA9633-4 "Present"
 * component[gene-studied].valueCodeableConcept = http://www.genenames.org/geneId#HGNC:3603 "FBN1"
 * component[representative-coding-hgvs].valueCodeableConcept = $HGVS#"NM_000138.5:c.3217G>A"
-* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#"NP_000129.3:p.Gly1073Arg"
+* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#"NP_000129.3:p.Glu1073Lys"
 * note[+].text = "Klinische Bewertung der Variante: pathogen."
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"
 * note[+].text = "Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom"

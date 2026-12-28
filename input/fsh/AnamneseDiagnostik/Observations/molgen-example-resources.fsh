@@ -60,7 +60,10 @@ Description: "In-frame Deletion im DMD-Gen (Exons 45-47) — vereinbar mit Becke
 * valueCodeableConcept = $LNC#LA9633-4 "Present"
 * component[gene-studied].valueCodeableConcept = http://www.genenames.org/geneId#HGNC:2928 "DMD"
 * component[genomic-source-class].valueCodeableConcept = $LNC#LA6683-2 "Germline"
-* component[genomic-hgvs].valueCodeableConcept = $HGVS#"NC_000023.11:g.31774346_31953400del"
+// Bruchpunkte unbekannt (MLPA-typisch): angegeben ist der Bereich der Exons 45 bis 47
+// auf GRCh38 (NM_004006.3 c.6439 bis c.6912), geprueft 2026-12-28 gegen RefSeq und
+// VariantValidator. Bis dahin stand hier ein Bereich, der nicht zu diesen Exons passt.
+* component[genomic-hgvs].valueCodeableConcept = $HGVS#"NC_000023.11:g.(?_31929599)_(31968517_?)del"
 * component[representative-coding-hgvs].valueCodeableConcept = $HGVS#"NM_004006.3:c.6439-?_6912+?del"
 * component[dna-region].valueString = "Exons 45-47"
 * note[+].text = "Klinische Bewertung der Variante: pathogen."
@@ -102,7 +105,7 @@ Description: "Pathogene BRCA1-Variante"
 * component[representative-protein-hgvs].valueCodeableConcept = $HGVS#"NP_009225.1:p.Glu23Valfs*17"
 * component[allelic-state].valueCodeableConcept = $LNC#LA6706-1 "Heterozygous"
 * note[+].text = "Klinische Bewertung der Variante: pathogen."
-* note[+].text = "ClinVar ID: 17668"
+* note[+].text = "ClinVar: VCV000017662"
 
 Instance: mii-exa-seltene-molgen-brca-panel
 InstanceOf: DiagnosticReport
