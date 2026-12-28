@@ -48,9 +48,9 @@ Profil: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assess
   "code" : {
     "coding" : [{
       "system" : "http://hl7.org/fhir/sid/icf",
-      "code" : "b730",
-      "display" : "Funktionen der Muskelkraft"
-    }]
+      "code" : "b730"
+    }],
+    "text" : "Funktionen der Muskelkraft"
   },
   "subject" : {
     "reference" : "Patient/mii-exa-seltene-patient-sma-001"

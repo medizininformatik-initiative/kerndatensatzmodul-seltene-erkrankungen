@@ -47,9 +47,9 @@ Profil: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assess
   "code" : {
     "coding" : [{
       "system" : "http://hl7.org/fhir/sid/icf",
-      "code" : "s120",
-      "display" : "Struktur des Rückenmarks und mit ihm in Zusammenhang stehende Strukturen"
-    }]
+      "code" : "s120"
+    }],
+    "text" : "Struktur des Rückenmarks und mit ihm in Zusammenhang stehende Strukturen"
   },
   "subject" : {
     "reference" : "Patient/mii-exa-seltene-patient-sma-001"
