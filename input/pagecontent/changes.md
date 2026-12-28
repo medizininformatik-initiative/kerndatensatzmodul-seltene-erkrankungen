@@ -25,6 +25,10 @@ This page tracks the differences between versions, beginning with the difference
 
 #### Bug fixes
 
+- `fix` **`HP:0001428` replaced by `HP:0001442`** (*Typified by somatic mosaicism*) in `mii-vs-seltene-hpo-inheritance-pattern`. HPO made `HP:0001428` obsolete and names `HP:0001442` as its replacement; HPO 20260623 on the MII terminology server no longer knows the old code
+- `fix` **Three non-existent SNOMED CT codes removed from the retired value set `mii-vs-seltene-genetic-basis`** (`268298002`, `718211000119104`, `429252008`). They raised an error in every build and were listed in the report of `mii-terminology-watch`. The value set stays retired and unused
+- `build` **LOINC 2.83 and HPO 20260623 pinned in the expansion manifest**, next to SNOMED CT. The newborn-screening value sets (LOINC filter) and the HPO value sets (`is-a`) change with the code system; the pin makes such a change a visible decision
+- `build` the blanket QA annotation for `VALUESET_INCLUDE_INVALID_CONCEPT_CODE` is removed from `input/ignoreWarnings.txt`. It covered 354 protocol errors between IG Publisher 2.3.2 and the terminology server, which no longer occur with IG Publisher 3.0.11
 - `fix` **All profiles, extensions, logical models, value sets and code systems carry a `date`**, as the CRMI publishable profiles they claim require; it is set in one place (`PR_CS_VS_Date` in `input/fsh/rulesets/version.fsh`) and equals the date of the Implementation Guide
 - `fix` **The version policy code is pinned to its code system version** (`artifact-version-policy-codes|3.0.0#package`), as in the other MII modules. Without the pin a validator resolves the code system in an older version that does not know `package`
 - `fix` **HPO slice in `mii-pr-seltene-symptom-condition` uses the preferred HPO URI** `http://human-phenotype-ontology.org`, as the alias, every HPO value set and every example of this module do. The slice `hpoCoding` was patterned on the OBO URI `http://purl.obolibrary.org/obo/hp.owl`, which HL7's naming system lists as non-preferred and which no instance in the module used, so the Must-Support slice never matched a coding

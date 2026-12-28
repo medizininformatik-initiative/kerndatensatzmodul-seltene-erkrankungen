@@ -42,7 +42,19 @@ Set / the Interoperability Working Group before releasing.
 
 The second pin, `artifact-version-policy-codes|3.0.0`, is the code system behind
 the CRMI version-policy extension that `input/fsh/rulesets/crmi.fsh` puts on every
-artifact (basis pins it the same way). Add a `system-version` entry for every
+artifact (basis pins it the same way).
+
+Two further pins, since 2026-12-28: `http://loinc.org|2.83` and
+`http://human-phenotype-ontology.org|20260623`, the versions the MII terminology
+server carried at that date. The newborn-screening value sets are defined by a
+LOINC filter and the HPO value sets by `is-a`, so their content moves with the
+code system; when the server replaced HPO 20250303 by 20260623, an enumerated
+code (`HP:0001428`) became invalid without any change in this module. A pin
+turns such a change into a visible decision. A pinned version the server no
+longer carries makes the expansion fail, which is the intended signal to move
+the pin and re-check the value sets (`scripts/verify-valueset-codes.py`).
+
+Add a `system-version` entry for every
 further code system your module's value sets expand against — e.g. basis also
 pins `http://hl7.org/fhir/encounter-status|4.0.1` because its Encounter profile
 binds to it.

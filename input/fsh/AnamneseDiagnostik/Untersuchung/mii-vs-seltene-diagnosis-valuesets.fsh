@@ -95,8 +95,10 @@ Description: "Value set containing HPO terms for modes of inheritance"
 * http://human-phenotype-ontology.org#HP:0001419 "X-linked recessive inheritance"
 * http://human-phenotype-ontology.org#HP:0001423 "X-linked dominant inheritance"
 * http://human-phenotype-ontology.org#HP:0001427 "Mitochondrial inheritance"
-// HP:0001428 heisst "Typified by somatic mosaicism", nicht "Somatic mutation".
-* http://human-phenotype-ontology.org#HP:0001428 "Typified by somatic mosaicism"
+// HP:0001442 "Typified by somatic mosaicism". Bis 2026-12-28 stand hier HP:0001428;
+// HPO hat den Term obsolet gesetzt und durch HP:0001442 ersetzt, HPO 20260623 auf
+// dem Terminologieserver kennt ihn nicht mehr.
+* http://human-phenotype-ontology.org#HP:0001442 "Typified by somatic mosaicism"
 * http://human-phenotype-ontology.org#HP:0003745 "Sporadic"
 * http://human-phenotype-ontology.org#HP:0010983 "Oligogenic inheritance"
 * http://human-phenotype-ontology.org#HP:0010982 "Polygenic inheritance"
@@ -121,10 +123,14 @@ Description: "Value set containing HPO terms for modes of inheritance"
 // Gegenstueck. Die Extension, die es band (mii-ex-seltene-genetic-basis), wurde
 // am selben Tag entfernt, weil sie nie an ein Profil angeschlossen war.
 // Nicht geloescht, sondern retired: die URL ist seit 2026.0.1 publiziert.
+// 2026-12-28: Die drei nicht existierenden Codes (268298002, 718211000119104,
+// 429252008) sind aus der Aufzaehlung entfernt. Sie erzeugten in jedem Build einen
+// Fehler und standen im Bericht von mii-terminology-watch; die Kommentarliste oben
+// haelt fest, was sie behaupteten. Das ValueSet bleibt retired und unbenutzt.
 ValueSet: MII_VS_Seltene_GeneticBasis
 Id: mii-vs-seltene-genetic-basis
 Title: "MII VS SE Genetic Basis (retired)"
-Description: "RETIRED. Nicht verwenden. Acht der neun enthaltenen SNOMED-Codes bezeichnen etwas anderes als ihr Display behauptet oder existieren nicht; das ValueSet muss neu erstellt werden."
+Description: "RETIRED. Nicht verwenden. Von ursprünglich neun SNOMED-Codes war einer richtig: fünf bezeichnen etwas anderes als ihr Display behauptet, drei existierten nicht und sind seit 2026-12-28 entfernt. Erbgang und klinische Bewertung führt das Profil Diagnostische Implikation des Moduls Molekulargenetik."
 * insert CRMIValueSetMetadata
 * ^experimental = false
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-genetic-basis"
@@ -134,11 +140,8 @@ Description: "RETIRED. Nicht verwenden. Acht der neun enthaltenen SNOMED-Codes b
 * $SCT#409709004 "Chromosomal disorder"
 * $SCT#264530000 "Single gene disorder"
 * $SCT#16402000 "Mitochondrial disorder"
-* $SCT#268298002 "Polygenic disorder"
 * $SCT#429962007 "Disorder due to copy number variation"
-* $SCT#718211000119104 "Disorder due to trinucleotide repeat expansion"
 * $SCT#416010008 "Disorder due to uniparental disomy"
-* $SCT#429252008 "Disorder due to genomic imprinting"
 * $SCT#363235000 "Multifactorial disorder"
 
 // Penetrance Value Set
