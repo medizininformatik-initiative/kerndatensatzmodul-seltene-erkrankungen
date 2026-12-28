@@ -14,6 +14,13 @@
 // diesem Modul listet die Seite mapping-mvgenomseq.html; eine ConceptMap in
 // dieser Richtung kann Lücken auf der Zielseite nicht ausdrücken.
 //
+// Der Validator prueft element.code und target.code als Element-Ids der in
+// group.source bzw. group.target genannten StructureDefinition. Deshalb tragen
+// die Ziel-Codes die Wurzel des Logical Model (SelteneMVGenomSeq.…; das RuleSet
+// setzt sie davor), und Quellpfade muessen im Snapshot des Profils stehen
+// (Observation.note, nicht Observation.note.text). ConceptMap.source/.target
+// bleiben leer: R4 laesst dort nur ValueSets zu.
+//
 // Codes der beiden MVGenomSeq-Kategorien an den Therapieempfehlungen werden
 // nicht 1:1 übernommen (kebab-case im Modul, camelCase im KDK, gene-therapy vs.
 // genetic) — dafür mii-cm-seltene-therapieempfehlung-to-mvgenomseq.
@@ -23,7 +30,7 @@
 RuleSet: CmMvgsElement(code, display, target, targetDisplay, equivalence, comment)
 * group[=].element[+].code = #{code}
 * group[=].element[=].display = "{display}"
-* group[=].element[=].target[+].code = #{target}
+* group[=].element[=].target[+].code = #SelteneMVGenomSeq.{target}
 * group[=].element[=].target[=].display = "{targetDisplay}"
 * group[=].element[=].target[=].equivalence = #{equivalence}
 * group[=].element[=].target[=].comment = "{comment}"
@@ -31,7 +38,7 @@ RuleSet: CmMvgsElement(code, display, target, targetDisplay, equivalence, commen
 RuleSet: CmMvgsElementPlain(code, display, target, targetDisplay, equivalence)
 * group[=].element[+].code = #{code}
 * group[=].element[=].display = "{display}"
-* group[=].element[=].target[+].code = #{target}
+* group[=].element[=].target[+].code = #SelteneMVGenomSeq.{target}
 * group[=].element[=].target[=].display = "{targetDisplay}"
 * group[=].element[=].target[=].equivalence = #{equivalence}
 
@@ -56,8 +63,6 @@ Description: "Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Felde
 * date = "2026-11-26"
 * jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 * purpose = "Erleichtert Datenintegrationszentren den Aufbau harmonisierbarer ETL-Strecken vom MII-Kerndatensatz zur KDK-Einreichung im Modellvorhaben Genomsequenzierung."
-* sourceUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene"
-* targetUri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"
 
 // --- HPO-Phänotypisierung (Observation) ------------------------------------
 * insert CmMvgsGroup(mii-pr-seltene-hpo-assessment)
@@ -65,12 +70,12 @@ Description: "Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Felde
 * insert CmMvgsElement(Observation.code.coding.version, HPO-Version, case.diagnosisRd.phenotypes.version, Phänotyp-Version, equivalent, Im KDK Pflicht. Ohne Version im Quelldatum muss das DIZ die verwendete HPO-Version ergänzen.)
 * insert CmMvgsElementPlain(Observation.code.coding.system, HPO-System, case.diagnosisRd.phenotypes.system, Phänotyp-System, equivalent)
 * insert CmMvgsElementPlain(Observation.code.coding.display, HPO-Anzeigetext, case.diagnosisRd.phenotypes.display, Phänotyp-Anzeigetext, equivalent)
-* insert CmMvgsElement(Observation.note.text, Anmerkung, case.diagnosisRd.phenotypes.text, Klinische Beschreibung, inexact, Freitext; nur übernehmen\, wenn die Anmerkung den Phänotyp beschreibt.)
+* insert CmMvgsElement(Observation.note, Anmerkung, case.diagnosisRd.phenotypes.text, Klinische Beschreibung, inexact, Freitext; nur übernehmen\, wenn die Anmerkung den Phänotyp beschreibt.)
 * insert CmMvgsElement(Observation.code.coding.code, HPO-Term, followUp.followUpRds.phenotypes.code, Phänotyp [Verlauf], equivalent, Verlaufsmeldung: Phänotypen zum Zeitpunkt followUpDate.)
 * insert CmMvgsElementPlain(Observation.code.coding.version, HPO-Version, followUp.followUpRds.phenotypes.version, Phänotyp-Version, equivalent)
 * insert CmMvgsElementPlain(Observation.code.coding.system, HPO-System, followUp.followUpRds.phenotypes.system, Phänotyp-System, equivalent)
 * insert CmMvgsElementPlain(Observation.code.coding.display, HPO-Anzeigetext, followUp.followUpRds.phenotypes.display, Phänotyp-Anzeigetext, equivalent)
-* insert CmMvgsElement(Observation.note.text, Anmerkung, followUp.followUpRds.phenotypes.text, Klinische Beschreibung, inexact, Freitext; nur übernehmen\, wenn die Anmerkung den Phänotyp beschreibt.)
+* insert CmMvgsElement(Observation.note, Anmerkung, followUp.followUpRds.phenotypes.text, Klinische Beschreibung, inexact, Freitext; nur übernehmen\, wenn die Anmerkung den Phänotyp beschreibt.)
 * insert CmMvgsElement(Observation.effective[x], Erhebungszeitpunkt, followUp.followUpRds.followUpDate, Datum der Verlaufsmeldung, relatedto, Datum der Verlaufserhebung; bei mehreren Beobachtungen eines Termins deren gemeinsames Datum.)
 * insert CmMvgsElement(Observation.component:status.value[x], Status Present/Absent, followUp.followUpRds.phenotypes.change, Veränderung, relatedto, Abgeleitet aus dem Vergleich zweier Erhebungen: neu beobachtet = newlyAdded\, Present zu Absent = noLongerObserved\, unverändert = unchanged. improved/degraded nur über component:severity ableitbar.)
 
