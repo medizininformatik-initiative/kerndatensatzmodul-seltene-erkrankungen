@@ -203,7 +203,10 @@ jobs:
       # The org variable JAVA_VALIDATION_OPTIONS carries the MII-wide option
       # set (-forPublication, -resolution-context, ...); it includes the
       # advisor file. Without the variable, only the advisor file is wired.
-      JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS || '-advisor-file advisor.json' }}
+      # Module addition: hand the validator the module's expansion manifest, so
+      # its terminology calls carry the same parameters as the IG Publisher's
+      # (system-version pins, useSupplement for the BfArM ICF translation).
+      JAVA_VALIDATION_OPTIONS: ${{ format('{0} -expansion-parameters input/resources/Parameters-expansion-manifest.json', vars.JAVA_VALIDATION_OPTIONS || '-advisor-file advisor.json') }}
       # FHIR packages that exist only on the BfArM ZTS (#55); empty = no-op.
       ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
       ZTS_PACKAGES: ${{ vars.ZTS_PACKAGES }}
