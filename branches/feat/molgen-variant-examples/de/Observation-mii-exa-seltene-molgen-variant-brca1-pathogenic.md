@@ -31,7 +31,7 @@ Klinische Bewertung der Variante: pathogen.
 
 > 
 
-ClinVar ID: 17668
+ClinVar: VCV000017662
 
 
 > **component****code**: Gene studied [ID]**value**: BRCA1
@@ -90,7 +90,7 @@ ClinVar ID: 17668
     "text" : "Klinische Bewertung der Variante: pathogen."
   },
   {
-    "text" : "ClinVar ID: 17668"
+    "text" : "ClinVar: VCV000017662"
   }],
   "component" : [{
     "code" : {

@@ -40,7 +40,7 @@ Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom
 
 > **component****code**: DNA change (c.HGVS)**value**: NM_000138.5:c.3217G>A
 
-> **component****code**: Amino acid change (pHGVS)**value**: NP_000129.3:p.Gly1073Arg
+> **component****code**: Amino acid change (pHGVS)**value**: NP_000129.3:p.Glu1073Lys
 
 
 
@@ -136,7 +136,7 @@ Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://varnomen.hgvs.org",
-        "code" : "NP_000129.3:p.Gly1073Arg"
+        "code" : "NP_000129.3:p.Glu1073Lys"
       }]
     }
   }]

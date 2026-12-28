@@ -35,7 +35,7 @@ Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-geneti
 
 > 
 
-FBN1-Mutation c.3217G>A (p.Gly1073Arg) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose.
+FBN1-Mutation c.3217G>A (p.Glu1073Lys) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose.
 
 
 
@@ -108,7 +108,7 @@ FBN1-Mutation c.3217G>A (p.Gly1073Arg) nachgewiesen, krankheitsursächlich. Gene
     }]
   }],
   "note" : [{
-    "text" : "FBN1-Mutation c.3217G>A (p.Gly1073Arg) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose."
+    "text" : "FBN1-Mutation c.3217G>A (p.Glu1073Lys) nachgewiesen, krankheitsursächlich. Genetische Diagnose existiert parallel zur klinischen Diagnose."
   }]
 }
 

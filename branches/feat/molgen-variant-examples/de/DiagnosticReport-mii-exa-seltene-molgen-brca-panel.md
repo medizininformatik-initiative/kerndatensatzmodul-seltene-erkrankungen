@@ -20,7 +20,7 @@
 * **Code**: [Genetic variant assessment](Observation-mii-exa-seltene-molgen-variant-brca1-pathogenic.md)
   * **Wert**: Present
   * **Flags**: Final
-  * **Note**: > Klinische Bewertung der Variante: pathogen.,> ClinVar ID: 17668
+  * **Note**: > Klinische Bewertung der Variante: pathogen.,> ClinVar: VCV000017662
 
 Pathogene Variante c.68_69del (p.Glu23Valfs*17) in BRCA1 nachgewiesen. Diese Frameshift-Mutation führt zu einem vorzeitigen Stopcodon. Erhöhtes Risiko für Mamma- und Ovarialkarzinom. Lebenszeitrisiko Mammakarzinom: 60-72%, Ovarialkarzinom: 40-44%.
 

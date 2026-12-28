@@ -53,7 +53,7 @@
       "code" : "asset-collection"
     }]
   },
-  "date" : "2026-12-28T13:33:47+00:00",
+  "date" : "2026-12-28T13:55:42+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

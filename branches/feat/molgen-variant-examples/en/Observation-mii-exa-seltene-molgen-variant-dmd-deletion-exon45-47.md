@@ -33,7 +33,7 @@ Klinische Bewertung der Variante: pathogen.
 
 > **component****code**: Genomic source class [Type]**value**: Germline
 
-> **component****code**: Genomic DNA change (gHGVS)**value**: NC_000023.11:g.31774346_31953400del
+> **component****code**: Genomic DNA change (gHGVS)**value**: NC_000023.11:g.(?_31929599)_(31968517_?)del
 
 > **component****code**: DNA change (c.HGVS)**value**: NM_004006.3:c.6439-?_6912+?del
 
@@ -124,7 +124,7 @@ Klinische Bewertung der Variante: pathogen.
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://varnomen.hgvs.org",
-        "code" : "NC_000023.11:g.31774346_31953400del"
+        "code" : "NC_000023.11:g.(?_31929599)_(31968517_?)del"
       }]
     }
   },
