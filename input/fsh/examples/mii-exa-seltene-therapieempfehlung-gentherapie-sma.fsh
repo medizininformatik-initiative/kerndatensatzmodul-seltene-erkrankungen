@@ -30,6 +30,8 @@ Description: "Beispiel einer medikamentösen Therapieempfehlung für Losartan zu
 * category[MVGenomSeqTherapieStrategie].coding = MII_CS_Seltene_TherapieempfehlungStrategie#prevention-medication "Präventive Medikation"
 * category[MVGenomSeqTherapieTyp].coding = MII_CS_Seltene_TherapieempfehlungTyp#symptomatic "Symptomatisch"
 * medicationCodeableConcept.coding[+].system = $ATC_DE
+// version ist im Slice atcClassDe seit Medikation 2027.0.0 Pflicht (1..1)
+* medicationCodeableConcept.coding[=].version = "2026"
 * medicationCodeableConcept.coding[=].code = #C09CA01
 * medicationCodeableConcept.coding[=].display = "Losartan"
 * subject = Reference(mii-exa-seltene-patient-marfan-001)
