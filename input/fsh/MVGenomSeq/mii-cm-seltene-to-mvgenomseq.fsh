@@ -44,9 +44,9 @@ RuleSet: CmMvgsElementPlain(code, display, target, targetDisplay, equivalence)
 
 RuleSet: CmMvgsGroup(profile)
 * group[+].source = "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/{profile}"
-* group[=].sourceVersion = "2027.0.0-ballot"
+* group[=].sourceVersion = "2027.0.0"
 * group[=].target = "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"
-* group[=].targetVersion = "2027.0.0-ballot"
+* group[=].targetVersion = "2027.0.0"
 
 Instance: mii-cm-seltene-to-mvgenomseq
 InstanceOf: ConceptMap

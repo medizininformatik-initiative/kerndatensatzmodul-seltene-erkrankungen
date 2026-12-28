@@ -3,7 +3,7 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten, be
 
 ---
 
-## Ballot-Auflösung (nach 2027.0.0-ballot.rc1, unveröffentlicht)
+## Version 2027.0.0 (finale Version nach Ballot-Auflösung)
 
 ### Breaking Changes
 

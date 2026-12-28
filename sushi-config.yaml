@@ -21,11 +21,11 @@ description: "FHIR profiles for representing rare disease data (phenotyping, fam
 status: active # draft | active | retired | unknown
 # MII CalVer YYYY.n.n; Ziel-Version 2027.0.0-ballot = User-Entscheid 2026-08-28
 # (Quelle: 2026.0.1). Analog Modul Bildgebung.
-version: "2027.0.0-ballot"
+version: "2027.0.0"
 packageId: de.medizininformatikinitiative.kerndatensatz.seltene
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: "2022+"
-releaseLabel: ballot # Ballotfassung. Bis 2027.0.0-ballot.rc1 stand hier ci-build,
+releaseLabel: release # Finale Fassung 2027.0.0; die Ballotfassung trug ballot. Bis 2027.0.0-ballot.rc1 stand hier ci-build,
                      # was fuer eine formale Publikation falsch ist. kerndatensatz-base
                      # fuehrt fuer seine Ballotfassung ebenfalls status=ballot und
                      # Release-Label=ballot (geprueft 2026-09-13 im dortigen QA-Report).
@@ -50,7 +50,7 @@ license: CC-BY-4.0
 # Nicht zu verwechseln mit approvalDate weiter unten: das steht auf 2026-09-02
 # und bezeichnet den Tag, an dem der Inhalt freigegeben wurde, nicht den Tag der
 # Veroeffentlichung. Beide duerfen auseinanderliegen und tun es hier.
-date: "2026-09-14" # Publikationstag der Ballotfassung
+date: "2026-12-18" # Publikationstag der Version 2027.0.0
 jurisdiction: urn:iso:std:iso:3166#DE "Germany" # package.json nutzt m49#276 (ebenfalls DE) — Template-Idiom übernommen
 publisher:
   name: Medizininformatik Initiative
@@ -74,7 +74,9 @@ extension:
     # LESART: Freigabe des BALLOT-ENTWURFS durch den Modulverantwortlichen, NICHT
     # eine Release-Freigabe durch die TF-KDS. Letztere waere fuer ein formales
     # Release nachzutragen.
-    valueDate: "2026-09-02"
+    # Version 2027.0.0: Freigabe- und Publikationsdatum sind derselbe Tag,
+    # 2026-12-18 (Entscheid des Modulverantwortlichen vom 2026-12-28).
+    valueDate: "2026-12-18"
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
     valueCode: shareable
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
@@ -92,7 +94,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.seltene
       - url: version
-        valueString: "2027.0.0-ballot"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene
   - url: http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod

@@ -235,7 +235,7 @@ RuleSet: CRMIProfileMetadata
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageProfile
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -245,7 +245,7 @@ RuleSet: CRMIExtensionMetadata
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageExtension
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -255,7 +255,7 @@ RuleSet: CRMILogicalModelMetadata
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageLogicalModel
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -264,7 +264,7 @@ RuleSet: CRMIValueSetMetadata
 * insert CRMIPublishableValueSet
 * insert CRMIKnowledgeCapabilitiesValueSet
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -273,7 +273,7 @@ RuleSet: CRMICodeSystemMetadata
 * insert CRMIPublishableCodeSystem
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -322,6 +322,6 @@ RuleSet: CRMICapabilityStatementMetadata
 * insert CRMIKnowledgeCapabilitiesCapabilityStatement
 * insert CRMIArtifactUsageCapabilityStatement
 * insert CRMIVersionPolicyStrictInstance
-* insert CRMIApprovalDateInstance(2026-09-02)
+* insert CRMIApprovalDateInstance(2026-12-18)
 * insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributorsInstance
