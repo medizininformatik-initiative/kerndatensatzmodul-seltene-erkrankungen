@@ -104,7 +104,7 @@ def zuordnungen():
         prof = g["source"].rsplit("/", 1)[1]
         for el in g["element"]:
             for t in el["target"]:
-                z.setdefault(t["code"], []).append((prof, el["code"], t["equivalence"], t.get("comment", "")))
+                z.setdefault(t["code"].removeprefix("SelteneMVGenomSeq."), []).append((prof, el["code"], t["equivalence"], t.get("comment", "")))
     return z
 
 

@@ -10,6 +10,13 @@ RuleSet: Version
 
 RuleSet: PR_CS_VS_Version
 * ^version = "2027.0.0-ballot"
+* insert PR_CS_VS_Date
+
+// Datum aller Konformitaetsressourcen. Die CRMI-Publishable-Profile verlangen
+// date (1..1). MUSS mit sushi-config.yaml:date uebereinstimmen und wird beim
+// Release zusammen mit der Version oben umgestellt.
+RuleSet: PR_CS_VS_Date
+* ^date = "2026-09-14"
 
 RuleSet: MetaProfile(canonical)
 * meta.profile[+] = "{canonical}|2027.0.0-ballot"
