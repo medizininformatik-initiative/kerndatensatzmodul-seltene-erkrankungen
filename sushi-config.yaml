@@ -204,6 +204,10 @@ dependencies:
   de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # Quelle: 2026.0.x
   de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
+  # Genomics Reporting, wie molgen 2027.0.2 es pinnt. Direkt gefuehrt, seit die
+  # Varianten-Beispiele MII_PR_MolGen_Variante beanspruchen: SUSHI laedt
+  # transitive Abhaengigkeiten nicht und findet sonst dessen Datentyp-Profile nicht.
+  hl7.fhir.uv.genomics-reporting: 3.0.0
   # war 2026.0.2
   de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0
   # war 2026.0.1

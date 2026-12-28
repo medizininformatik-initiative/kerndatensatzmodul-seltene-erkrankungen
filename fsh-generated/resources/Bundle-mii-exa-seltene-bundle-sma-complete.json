@@ -499,47 +499,45 @@
       "resource": {
         "resourceType": "Observation",
         "id": "mii-exa-seltene-variant-smn1-001",
-        "status": "final",
+        "meta": {
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "69548-6",
+              "display": "Genetic variant assessment"
+            }
+          ]
+        },
         "category": [
           {
             "coding": [
               {
-                "code": "laboratory",
-                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+                "code": "GE"
               }
             ]
           }
         ],
-        "code": {
-          "coding": [
-            {
-              "code": "55233-1",
-              "system": "http://loinc.org",
-              "display": "Genetic analysis master panel"
-            }
-          ]
-        },
-        "subject": {
-          "reference": "Patient/mii-exa-seltene-patient-sma-001"
-        },
-        "effectiveDateTime": "2024-07-26",
-        "valueCodeableConcept": {
-          "coding": [
-            {
-              "code": "10828004",
-              "system": "http://snomed.info/sct",
-              "display": "Positive"
-            }
-          ]
-        },
         "component": [
           {
             "code": {
               "coding": [
                 {
-                  "code": "48018-6",
                   "system": "http://loinc.org",
-                  "display": "Gene studied [ID]"
+                  "code": "48018-6"
                 }
               ]
             },
@@ -557,23 +555,27 @@
             "code": {
               "coding": [
                 {
-                  "code": "62374-4",
                   "system": "http://loinc.org",
-                  "display": "Human reference sequence assembly version"
+                  "code": "62374-4"
                 }
               ]
             },
             "valueCodeableConcept": {
-              "text": "GRCh38"
+              "coding": [
+                {
+                  "code": "LA26806-2",
+                  "system": "http://loinc.org",
+                  "display": "GRCh38"
+                }
+              ]
             }
           },
           {
             "code": {
               "coding": [
                 {
-                  "code": "53034-5",
                   "system": "http://loinc.org",
-                  "display": "Allelic state"
+                  "code": "53034-5"
                 }
               ]
             },
@@ -589,14 +591,34 @@
           },
           {
             "code": {
-              "text": "Copy Number"
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "82155-3"
+                }
+              ]
             },
             "valueQuantity": {
               "value": 0,
-              "unit": "copies"
+              "code": "1",
+              "system": "http://unitsofmeasure.org"
             }
           }
         ],
+        "status": "final",
+        "subject": {
+          "reference": "Patient/mii-exa-seltene-patient-sma-001"
+        },
+        "effectiveDateTime": "2024-07-26",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "code": "LA9633-4",
+              "system": "http://loinc.org",
+              "display": "Present"
+            }
+          ]
+        },
         "interpretation": [
           {
             "coding": [
@@ -624,38 +646,45 @@
       "resource": {
         "resourceType": "Observation",
         "id": "mii-exa-seltene-variant-smn2-001",
-        "status": "final",
+        "meta": {
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "69548-6",
+              "display": "Genetic variant assessment"
+            }
+          ]
+        },
         "category": [
           {
             "coding": [
               {
-                "code": "laboratory",
-                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+                "code": "GE"
               }
             ]
           }
         ],
-        "code": {
-          "coding": [
-            {
-              "code": "55233-1",
-              "system": "http://loinc.org",
-              "display": "Genetic analysis master panel"
-            }
-          ]
-        },
-        "subject": {
-          "reference": "Patient/mii-exa-seltene-patient-sma-001"
-        },
-        "effectiveDateTime": "2024-07-26",
         "component": [
           {
             "code": {
               "coding": [
                 {
-                  "code": "48018-6",
                   "system": "http://loinc.org",
-                  "display": "Gene studied [ID]"
+                  "code": "48018-6"
                 }
               ]
             },
@@ -671,14 +700,25 @@
           },
           {
             "code": {
-              "text": "Copy Number"
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "82155-3"
+                }
+              ]
             },
             "valueQuantity": {
               "value": 2,
-              "unit": "copies"
+              "code": "1",
+              "system": "http://unitsofmeasure.org"
             }
           }
         ],
+        "status": "final",
+        "subject": {
+          "reference": "Patient/mii-exa-seltene-patient-sma-001"
+        },
+        "effectiveDateTime": "2024-07-26",
         "note": [
           {
             "text": "2 Kopien des SMN2-Gens, Modifikator des Phänotyps"

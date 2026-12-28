@@ -188,20 +188,20 @@ Description: "Normale Aortenwurzel, schließt Marfan aus"
 * referenceRange.high.unit = "mm"
 
 Instance: mii-exa-seltene-molgen-smn1-normal-copies
-InstanceOf: Observation
+InstanceOf: MII_PR_MolGen_Variante
 Usage: #example
 Title: "SMN1 - Normale Kopienanzahl"
 Description: "2 Kopien SMN1 - schließt SMA aus"
+* insert MetaProfileMolGen(variante)
 * status = #final
-* category = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
+* category[labCategory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
+* category[geCategory] = http://terminology.hl7.org/CodeSystem/v2-0074#GE
 * code = $LNC#69548-6 "Genetic variant assessment"
 * subject = Reference(mii-exa-seltene-patient)
 * effectiveDateTime = "2024-07-26"
-* valueCodeableConcept = $SCT#280413001 "Normal result"
-* component[+].code = $LNC#48018-6 "Gene studied [ID]"
-* component[=].valueCodeableConcept.coding = http://www.genenames.org/geneId#HGNC:11117 "SMN1"
-* component[+].code.text = "Copy Number"
-* component[=].valueInteger = 2
+* valueCodeableConcept = $LNC#LA9634-2 "Absent"
+* component[gene-studied].valueCodeableConcept = http://www.genenames.org/geneId#HGNC:11117 "SMN1"
+* component[copy-number].valueQuantity = 2 '1'
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#N "Normal"
 * note.text = "Normale Kopienanzahl des SMN1-Gens. SMA ausgeschlossen."
 
@@ -298,24 +298,21 @@ Description: "Muskelbiopsie ohne Hinweis auf mitochondriale Pathologie"
 * conclusionCode = $SCT#17621005 "Normal"
 
 Instance: mii-exa-seltene-molgen-cftr-heterozygous-carrier
-InstanceOf: Observation
+InstanceOf: MII_PR_MolGen_Variante
 Usage: #example
 Title: "CFTR F508del - heterozygoter Anlageträger"
 Description: "Nur eine CFTR-Mutation nachweisbar; schliesst Mukoviszidose aus"
+* insert MetaProfileMolGen(variante)
 * status = #final
-* category = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
+* category[labCategory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
+* category[geCategory] = http://terminology.hl7.org/CodeSystem/v2-0074#GE
 * code = $LNC#69548-6 "Genetic variant assessment"
 * subject = Reference(mii-exa-seltene-patient)
 * effectiveDateTime = "2024-08-25"
-* valueCodeableConcept = $SCT#10828004 "Positive"
-* component[+].code = $LNC#48018-6 "Gene studied [ID]"
-* component[=].valueCodeableConcept.coding = http://www.genenames.org/geneId#HGNC:1884 "CFTR"
-* component[+].code = $LNC#48002-0 "Genomic source class"
-* component[=].valueCodeableConcept = $LNC#LA6683-2 "Germline"
-* component[+].code = $LNC#48004-6 "DNA change (c.HGVS)"
-* component[=].valueCodeableConcept.text = "c.1521_1523del"
-* component[+].code = $LNC#48005-3 "Amino acid change (pHGVS)"
-* component[=].valueCodeableConcept.text = "p.Phe508del"
-* component[+].code = $LNC#53034-5 "Allelic state"
-* component[=].valueCodeableConcept = $LNC#LA6706-1 "Heterozygous"
+* valueCodeableConcept = $LNC#LA9633-4 "Present"
+* component[gene-studied].valueCodeableConcept = http://www.genenames.org/geneId#HGNC:1884 "CFTR"
+* component[genomic-source-class].valueCodeableConcept = $LNC#LA6683-2 "Germline"
+* component[representative-coding-hgvs].valueCodeableConcept = $HGVS#"NM_000492.4:c.1521_1523del"
+* component[representative-protein-hgvs].valueCodeableConcept = $HGVS#"NP_000483.3:p.Phe508del"
+* component[allelic-state].valueCodeableConcept = $LNC#LA6706-1 "Heterozygous"
 * note.text = "Heterozygoter Anlagetraeger fuer F508del. Eine zweite CFTR-Mutation wurde bei vollstaendiger Genanalyse nicht gefunden. Mukoviszidose damit ausgeschlossen; die IRT-Erhoehung im Screening war transient."
