@@ -44,10 +44,9 @@ Description: "Beispiel einer klinischen Diagnose des Marfan-Syndroms basierend a
 * onsetAge.unit = "years"
 * onsetAge.system = $UCUM
 * onsetAge.code = #a
-// Lebensphase (http://fhir.de/StructureDefinition/lebensphase) fehlt hier bewusst: Die Basis
-// haengt sie an onsetAge, die Extension selbst erlaubt aber nur dateTime, Period und Range
-// als Kontext (de.basisprofil.r4 1.6.0), der Validator lehnt sie auf Age ab. Sobald die
-// Basis nach HDB-1075 auf onsetRange umzieht, kommt die Lebensphase ins Beispiel.
+// Lebensphase (http://fhir.de/StructureDefinition/lebensphase) fehlt hier bewusst: Seit
+// Basis 2027.0.0 (HDB-1075) liegt sie auf onsetRange, und onset[x] traegt nur einen Typ.
+// Dieses Beispiel zeigt das Alter (onsetAge).
 * note.text = "Klinische Diagnose basierend auf Ghent-Kriterien. Patient erfüllt Major-Kriterien in kardiovaskulärem und ophthalmologischem System. Genetische Testung wird veranlasst."
 
 // Example 2: Noonan Syndrome - Clinical Diagnosis
@@ -207,10 +206,9 @@ Description: "Initiale klinische Verdachtsdiagnose Mukoviszidose"
 * onsetAge.unit = "months"
 * onsetAge.system = $UCUM
 * onsetAge.code = #mo
-// Lebensphase (http://fhir.de/StructureDefinition/lebensphase) fehlt hier bewusst: Die Basis
-// haengt sie an onsetAge, die Extension selbst erlaubt aber nur dateTime, Period und Range
-// als Kontext (de.basisprofil.r4 1.6.0), der Validator lehnt sie auf Age ab. Sobald die
-// Basis nach HDB-1075 auf onsetRange umzieht, kommt die Lebensphase ins Beispiel.
+// Lebensphase (http://fhir.de/StructureDefinition/lebensphase) fehlt hier bewusst: Seit
+// Basis 2027.0.0 (HDB-1075) liegt sie auf onsetRange, und onset[x] traegt nur einen Typ.
+// Dieses Beispiel zeigt das Alter (onsetAge).
 * note.text = "Schweißtest positiv (Chlorid 85 mmol/l). Klinisches Bild vereinbar mit CF. Genetische Testung veranlasst."
 
 Instance: mii-exa-seltene-example-cf-genetic

@@ -200,33 +200,37 @@ dependencies:
   # Umstellung nennt keine erzeugte Ressource mehr modul-icu. Spart 124
   # Ressourcen im Restore. Die Begruendung im Kopf jenes Profils.
   # war 2026.0.0
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # Quelle: 2026.0.x
-  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.0-ballot.1
+  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
   # war 2026.0.2
-  de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0
   # war 2026.0.1
-  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
   # Quelle: 2026.0.x
-  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
   # Symptom / Klinischer Phaenotyp, aufgenommen 2026-11-12 (Nutzerentscheid). Bis
   # dahin erbte mii-pr-seltene-symptom-condition direkt von Condition, weil vom
   # Symptom-Modul nur ein Release Candidate vorlag (Issue #32, 2026-07-01). Mit
   # 2027.0.0-ballot hat es denselben Stand wie base, studie und medikation, und
   # sein Condition-Profil traegt die Lebensphase (fhir.de) auf onsetPeriod.start
   # und .end — das Element, das dem SE-Symptomprofil fehlte.
-  de.medizininformatikinitiative.kerndatensatz.symptom: 2027.0.0-ballot
+  # 2026-12-28: meta, studie, base, medikation und symptom auf die finale
+  # 2027.0.0. Base und Symptom fuehren die Lebensphase dort auf onsetRange
+  # (Slice Lebensphase-Beginn); die SE-Profile sind nachgezogen. molgen steht
+  # auf 2027.0.2, dem ersten veroeffentlichten 2027er-Stand (eine 2027.0.0 gibt es nicht).
+  de.medizininformatikinitiative.kerndatensatz.symptom: 2027.0.0
   # ── Template-Maschinerie (Gate A dokumentiert, Skill Schritt 3) ────────────
   # CRMI — verlangt von den meta.profile-Claims oben.
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   # THO direkt gepinnt — Injection-Guard; 7.3.0 kennt den Code 'package' des
   # artifact-version-policy-CS (behebt die bekannten Baseline-THO-Fehler).
   # THO und Extensions Pack laufen im Gleichschritt mit meta — meta ist dafuer
   # die Quelle der Wahrheit der Modulfamilie (scripts/meta-pin-drift.mjs prueft
   # das). Standen bis 2026-09-13 auf 7.3.0 bzw. 5.3.0 und lagen damit VOR meta;
   # mit meta 2027.0.0-ballot sind es 7.1.0 und 5.2.0. SUSHI 0/0 nach dem Angleich.
-  hl7.terminology.r4: 7.1.0
-  hl7.fhir.uv.extensions.r4: 5.2.0
+  hl7.terminology.r4: 7.5.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 pages:
   index.md:
     title: Home
