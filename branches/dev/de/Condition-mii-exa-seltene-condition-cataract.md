@@ -1,6 +1,6 @@
-# Katarakt bilateral - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Katarakt bilateral - Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-## Beispiel Condition: Katarakt bilateral
+## Beispiel Condition: Katarakt bilateral - Diagnose
 
 -------
 

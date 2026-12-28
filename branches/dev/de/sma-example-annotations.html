@@ -412,20 +412,24 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ol>
 
 <h5 id="genetische-befunde">Genetische Befunde</h5>
+<p>Beide Befunde sind Instanzen von <code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code> (LOINC 69548-6 „Genetic variant assessment").</p>
+
 <ol>
   <li><strong>SMN1-Gen Deletion</strong>:
     <ul>
-      <li><strong>Gen</strong>: SMN1 (OMIM: 600354, HGNC: HGNC:11117)</li>
-      <li><strong>Variante</strong>: Homozygote Deletion</li>
-      <li><strong>Kopienanzahl</strong>: 0</li>
-      <li><strong>Interpretation</strong>: Pathologisch, krankheitsursächlich</li>
+      <li><strong>Gen</strong>: SMN1 (OMIM: 600354) — LOINC 48018-6 = HGNC:11117</li>
+      <li><strong>Ergebnis</strong>: Variante vorhanden — LOINC LA9633-4 „Present"</li>
+      <li><strong>Variante</strong>: Homozygote Deletion — Zygotie, LOINC 53034-5 = LA6705-3 „Homozygous"</li>
+      <li><strong>Kopienanzahl</strong>: 0 — LOINC 82155-3</li>
+      <li><strong>Referenz-Assembly</strong>: GRCh38 — LOINC 62374-4 = LA26806-2</li>
+      <li><strong>Interpretation</strong>: Pathologisch, krankheitsursächlich — <code class="language-plaintext highlighter-rouge">interpretation</code> POS und eine Anmerkung</li>
     </ul>
   </li>
   <li><strong>SMN2-Gen Kopienanzahl</strong>:
     <ul>
-      <li><strong>Gen</strong>: SMN2 (OMIM: 601627, HGNC: HGNC:11118)</li>
-      <li><strong>Kopienanzahl</strong>: 2</li>
-      <li><strong>Interpretation</strong>: Modifikator des Phänotyps</li>
+      <li><strong>Gen</strong>: SMN2 (OMIM: 601627) — LOINC 48018-6 = HGNC:11118</li>
+      <li><strong>Kopienanzahl</strong>: 2 — LOINC 82155-3</li>
+      <li><strong>Interpretation</strong>: Modifikator des Phänotyps — als Anmerkung</li>
     </ul>
   </li>
 </ol>
@@ -494,10 +498,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Die Liste nennt, was die Beispielinstanzen tatsächlich in <code class="language-plaintext highlighter-rouge">meta.profile</code>
 deklarieren. Ressourcen ohne Eintrag verwenden bewusst die blanke
 FHIR-Basisressource: Dieses Modul profiliert, was für seltene Erkrankungen
-spezifisch ist, und verweist für den Rest auf die Nachbarmodule — Laborwerte
-gehören ins <strong>Laborbefund</strong>-Modul, Variantenbefunde in den
-<strong>Molekulargenetischen Befund</strong>. Keines von beiden ist eine Abhängigkeit dieses
-Moduls, und nichts hier erbt davon.</p>
+spezifisch ist, und verweist für den Rest auf die Nachbarmodule. Laborwerte
+gehören ins <strong>Laborbefund</strong>-Modul, das keine Abhängigkeit dieses Moduls ist; die
+Labor-Observations hier sind deshalb unprofiliert. Variantenbefunde gehören in den
+<strong>Molekulargenetischen Befund</strong>, der eine Abhängigkeit ist: Die Varianten-Beispiele
+sind Instanzen seines Varianten-Profils.</p>
 
 <ul>
   <li><strong>Klinische Diagnose</strong> (Verdacht, klinisch): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-clinical-diagnosis</code></li>
@@ -505,7 +510,8 @@ Moduls, und nichts hier erbt davon.</p>
   <li><strong>Therapieempfehlung, medikamentös</strong> (Gentherapie): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-therapieempfehlung</code></li>
   <li><strong>Therapieempfehlung, nicht-medikamentös</strong> (Physiotherapie): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-therapieempfehlung-nicht-medikamentoes</code></li>
   <li><strong>Durchgeführte Therapie</strong> (NARSE): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-therapie-durchgefuehrt</code></li>
-  <li><strong>Unprofilierte Basisressourcen</strong>: Patient, die Labor- und Varianten-Observations,
+  <li><strong>Variante</strong> (SMN1, SMN2): <code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code> des Moduls Molekulargenetischer Befund</li>
+  <li><strong>Unprofilierte Basisressourcen</strong>: Patient, die Labor-Observations,
 die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
 </ul>
 
@@ -606,17 +612,17 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">mii-exa-seltene-variant-smn1-001</code></td>
-      <td>Observation</td>
+      <td>Observation (<code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code>)</td>
       <td>SMN1 (HGNC:11117) - Konfirmatorisch</td>
-      <td>0 Kopien (Deletion)</td>
+      <td>Vorhanden (LA9633-4), homozygot (LA6705-3), 0 Kopien (LOINC 82155-3)</td>
       <td>26.07.2024</td>
-      <td>Pathologisch, krankheitsursächlich</td>
+      <td>Pathologisch, krankheitsursächlich (POS)</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">mii-exa-seltene-variant-smn2-001</code></td>
-      <td>Observation</td>
+      <td>Observation (<code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code>)</td>
       <td>SMN2 (HGNC:11118) - Konfirmatorisch</td>
-      <td>2 Kopien</td>
+      <td>2 Kopien (LOINC 82155-3)</td>
       <td>26.07.2024</td>
       <td>Phänotyp-Modifikator</td>
     </tr>
@@ -866,7 +872,7 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 18:19:00 +0000">
+  <span title="2026-12-28 19:07:00 +0000">
     2026-12-28
   </span>
 

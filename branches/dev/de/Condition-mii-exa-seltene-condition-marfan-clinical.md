@@ -1,6 +1,6 @@
-# Marfan-Syndrom - Klinische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Marfan-Syndrom - Klinische Diagnose (Fallbeispiel) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-## Beispiel Condition: Marfan-Syndrom - Klinische Diagnose
+## Beispiel Condition: Marfan-Syndrom - Klinische Diagnose (Fallbeispiel)
 
 -------
 

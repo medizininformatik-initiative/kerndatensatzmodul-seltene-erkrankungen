@@ -492,6 +492,21 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </li>
 </ol>
 
+<h4 id="genetic-finding">Genetic finding</h4>
+<p>The finding is an instance of <code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code> (LOINC 69548-6 "Genetic variant assessment").</p>
+
+<ol>
+  <li><strong>FBN1 variant</strong> (2024-12-20):
+    <ul>
+      <li><strong>Gene</strong>: FBN1 — LOINC 48018-6 = HGNC:3603</li>
+      <li><strong>Result</strong>: variant present — LOINC LA9633-4 "Present"</li>
+      <li><strong>DNA change</strong>: c.3217G&gt;A — LOINC 48004-6 = <code class="language-plaintext highlighter-rouge">NM_000138.5:c.3217G&gt;A</code> (HGVS)</li>
+      <li><strong>Protein change</strong>: p.Glu1073Lys — LOINC 48005-3 = <code class="language-plaintext highlighter-rouge">NP_000129.3:p.Glu1073Lys</code> (HGVS)</li>
+      <li><strong>Interpretation</strong>: pathogenic, disease-causing — <code class="language-plaintext highlighter-rouge">interpretation</code> POS and a note</li>
+    </ul>
+  </li>
+</ol>
+
 <h4 id="procedures">Procedures</h4>
 <ol>
   <li><strong>Cataract surgery</strong>:
@@ -570,15 +585,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>The list below states what the example instances actually declare in
 <code class="language-plaintext highlighter-rouge">meta.profile</code>. Resources without an entry deliberately use the plain FHIR base
 resource: this module profiles what is specific to rare diseases and points at
-the neighbouring MII modules for the rest — laboratory values belong to
-<strong>Laborbefund</strong>, variant findings to <strong>Molekulargenetischer Befund</strong>. Neither is
-a dependency of this module, and nothing here inherits from them.</p>
+the neighbouring MII modules for the rest. Laboratory values belong to
+<strong>Laborbefund</strong>, which is not a dependency of this module; the laboratory
+Observations here are therefore unprofiled. Variant findings belong to
+<strong>Molekulargenetischer Befund</strong>, which is a dependency: the variant examples are
+instances of its variant profile.</p>
 
 <ul>
   <li><strong>Clinical diagnosis</strong>: <code class="language-plaintext highlighter-rouge">mii-pr-seltene-clinical-diagnosis</code></li>
   <li><strong>Genetic diagnosis</strong>: <code class="language-plaintext highlighter-rouge">mii-pr-seltene-genetic-diagnosis</code></li>
   <li><strong>Therapy recommendation, medicinal</strong> (losartan): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-therapieempfehlung</code></li>
   <li><strong>Therapy recommendation, non-medicinal</strong>: <code class="language-plaintext highlighter-rouge">mii-pr-seltene-therapieempfehlung-nicht-medikamentoes</code></li>
+  <li><strong>Variant</strong> (FBN1): <code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code> of the module Molekulargenetischer Befund</li>
   <li><strong>Unprofiled base resources</strong>: Patient and the transaction Bundle</li>
 </ul>
 
@@ -707,6 +725,31 @@ a dependency of this module, and nothing here inherits from them.</p>
       <td>2024-10-15</td>
       <td>H26.9</td>
       <td>-</td>
+    </tr>
+  </tbody>
+</table>
+
+<h5 id="genetic-finding-1">Genetic finding</h5>
+
+<table>
+  <thead>
+    <tr>
+      <th>Resource ID</th>
+      <th>Type</th>
+      <th>Gene</th>
+      <th>Finding</th>
+      <th>Date</th>
+      <th>Interpretation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">mii-exa-seltene-variant-fbn1-001</code></td>
+      <td>Observation (<code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code>)</td>
+      <td>FBN1 (HGNC:3603)</td>
+      <td>Present (LA9633-4), <code class="language-plaintext highlighter-rouge">NM_000138.5:c.3217G&gt;A</code>, <code class="language-plaintext highlighter-rouge">NP_000129.3:p.Glu1073Lys</code></td>
+      <td>2024-12-20</td>
+      <td>Pathogenic, disease-causing (POS)</td>
     </tr>
   </tbody>
 </table>
@@ -941,7 +984,7 @@ a dependency of this module, and nothing here inherits from them.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 18:19:00 +0000">
+  <span title="2026-12-28 19:07:00 +0000">
     2026-12-28
   </span>
 

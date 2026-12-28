@@ -2109,22 +2109,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Condition"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Condition-mii-exa-seltene-condition-cataract.html"
-      }],
-      "reference" : {
-        "reference" : "Condition/mii-exa-seltene-condition-cataract"
-      },
-      "name" : "Katarakt bilateral",
-      "description" : "Beidseitige Katarakt bei Marfan-Syndrom",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Observation"
       },
       {
@@ -2134,9 +2118,25 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Observation/mii-exa-seltene-symptom-cataract"
       },
-      "name" : "Katarakt bilateral",
+      "name" : "Katarakt bilateral - Befund",
       "description" : "Beidseitige Katarakt als ophthalmologische Manifestation",
       "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Condition-mii-exa-seltene-condition-cataract.html"
+      }],
+      "reference" : {
+        "reference" : "Condition/mii-exa-seltene-condition-cataract"
+      },
+      "name" : "Katarakt bilateral - Diagnose",
+      "description" : "Beidseitige Katarakt bei Marfan-Syndrom",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
     },
     {
       "extension" : [{
@@ -2406,7 +2406,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "Condition/mii-exa-seltene-condition-marfan-clinical"
       },
-      "name" : "Marfan-Syndrom - Klinische Diagnose",
+      "name" : "Marfan-Syndrom - Klinische Diagnose (Fallbeispiel)",
       "description" : "Klinisch bestätigtes Marfan-Syndrom",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
     },

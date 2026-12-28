@@ -111,6 +111,17 @@ This document contains the semantic annotations for a case example of Marfan syn
 * **ICD-10-GM**: H26.9 "Cataract, unspecified"
 * **Status**: surgically treated
 
+#### Genetic finding
+
+The finding is an instance of `MII_PR_MolGen_Variante` (LOINC 69548-6 "Genetic variant assessment").
+
+1. **FBN1 variant**(2024-12-20):
+* **Gene**: FBN1 — LOINC 48018-6 = HGNC:3603
+* **Result**: variant present — LOINC LA9633-4 "Present"
+* **DNA change**: c.3217G>A — LOINC 48004-6 = `NM_000138.5:c.3217G>A` (HGVS)
+* **Protein change**: p.Glu1073Lys — LOINC 48005-3 = `NP_000129.3:p.Glu1073Lys` (HGVS)
+* **Interpretation**: pathogenic, disease-causing — `interpretation` POS and a note
+
 #### Procedures
 
 1. **Cataract surgery**:
@@ -167,12 +178,13 @@ This document contains the semantic annotations for a case example of Marfan syn
 
 #### Profiles used
 
-The list below states what the example instances actually declare in `meta.profile`. Resources without an entry deliberately use the plain FHIR base resource: this module profiles what is specific to rare diseases and points at the neighbouring MII modules for the rest — laboratory values belong to **Laborbefund**, variant findings to **Molekulargenetischer Befund**. Neither is a dependency of this module, and nothing here inherits from them.
+The list below states what the example instances actually declare in `meta.profile`. Resources without an entry deliberately use the plain FHIR base resource: this module profiles what is specific to rare diseases and points at the neighbouring MII modules for the rest. Laboratory values belong to **Laborbefund**, which is not a dependency of this module; the laboratory Observations here are therefore unprofiled. Variant findings belong to **Molekulargenetischer Befund**, which is a dependency: the variant examples are instances of its variant profile.
 
 * **Clinical diagnosis**: `mii-pr-seltene-clinical-diagnosis`
 * **Genetic diagnosis**: `mii-pr-seltene-genetic-diagnosis`
 * **Therapy recommendation, medicinal** (losartan): `mii-pr-seltene-therapieempfehlung`
 * **Therapy recommendation, non-medicinal**: `mii-pr-seltene-therapieempfehlung-nicht-medikamentoes`
+* **Variant** (FBN1): `MII_PR_MolGen_Variante` of the module Molekulargenetischer Befund
 * **Unprofiled base resources**: Patient and the transaction Bundle
 
 #### Resource overview
@@ -201,6 +213,12 @@ The list below states what the example instances actually declare in `meta.profi
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-condition-marfan-genetic` | Condition | Marfan syndrome | 2024-12-15 | Q87.4 | 558 |
 | `mii-exa-seltene-condition-cataract` | Condition | Bilateral cataract | 2024-10-15 | H26.9 | - |
+
+##### Genetic finding
+
+| | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `mii-exa-seltene-variant-fbn1-001` | Observation (`MII_PR_MolGen_Variante`) | FBN1 (HGNC:3603) | Present (LA9633-4),`NM_000138.5:c.3217G>A`,`NP_000129.3:p.Glu1073Lys` | 2024-12-20 | Pathogenic, disease-causing (POS) |
 
 ##### Procedures
 

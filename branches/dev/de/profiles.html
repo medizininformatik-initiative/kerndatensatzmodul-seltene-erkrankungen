@@ -303,21 +303,26 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#implementierungshinweis-für-krankheitsspezifische-codes" id="markdown-toc-implementierungshinweis-für-krankheitsspezifische-codes">Implementierungshinweis für krankheitsspezifische Codes</a></li>
+  <li><a href="#laborparameter-erben-nicht-neu-definieren" id="markdown-toc-laborparameter-erben-nicht-neu-definieren">Laborparameter: erben, nicht neu definieren</a></li>
+  <li><a href="#profilgruppen" id="markdown-toc-profilgruppen">Profilgruppen</a></li>
+</ul>
+
 </div>
 <!-- DE-Uebersetzungsseite; Quelle(n): profiles-overview.md + 7 Familien-Index-Seiten (Baum) — Migration 2026-08-28, page-map.tsv -->
 <p>Die Arbeiten der Kerndatensatzspezifikationen basieren, falls möglich, auf internationalen Standards und Terminologien. Insbesondere sei hier die <a href="https://hl7.org/fhir/uv/ips/history.html" target="_blank">International Patient Summary</a> hervorgehoben. Eine Anpassung an die allgemeinen Gegebenheiten des deutschen Gesundheitswesens erfolgt durch die Verwendung der <a href="https://simplifier.net/basisprofil-de-r4" target="_blank">Deutschen FHIR Basisprofile</a> von HL7 Deutschland. Außerdem wird Kompatibilität zu den FHIR-Spezifikationen der <a href="https://simplifier.net/organization/kassenrztlichebundesvereinigungkbv" target="_blank">Kassenärztlichen Bundesvereinigung (KBV)</a> und der <a href="https://simplifier.net/organization/gematik" target="_blank">Gematik</a> angestrebt.</p>
 
 <p>Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen für die Use Cases der Medizininformatik-Initative, werden nachfolgend in Form von FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der FHIR-Profile wird in textueller Form unterhalb der jeweiligen Profile erläutert.</p>
 
-<h4 id="implementierungshinweis-für-krankheitsspezifische-codes">Implementierungshinweis für krankheitsspezifische Codes</h4>
+<h3 id="implementierungshinweis-für-krankheitsspezifische-codes">Implementierungshinweis für krankheitsspezifische Codes</h3>
 
 <blockquote>
   <p><strong>Hinweis:</strong> Die technische Implementierung von Profilen für krankheitsspezifische Codes (inkl. relevanter Diagnosen, Symptome, Prozeduren, Medikationen etc.) kann beispielsweise als projektspezifische Spezifikation erfolgen und langfristig ins Modul Seltene Erkrankungen migriert werden. Dies ermöglicht eine flexible Anpassung an spezielle Anforderungen einzelner Projekte, während gleichzeitig eine spätere Standardisierung und Integration in das Kernmodul angestrebt wird.</p>
 </blockquote>
 
-<h4 id="laborparameter-erben-nicht-neu-definieren">Laborparameter: erben, nicht neu definieren</h4>
+<h3 id="laborparameter-erben-nicht-neu-definieren">Laborparameter: erben, nicht neu definieren</h3>
 
 <blockquote class="ig-highlight ig-highlight-blue">
   <p><strong>Festlegung (2026-09-04).</strong> Dieses Modul definiert <strong>keine</strong> Laborprofile; die
@@ -793,7 +798,7 @@ Abhängigkeit, seine Profile werden referenziert statt kopiert.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 18:19:00 +0000">
+  <span title="2026-12-28 19:07:00 +0000">
     2026-12-28
   </span>
 

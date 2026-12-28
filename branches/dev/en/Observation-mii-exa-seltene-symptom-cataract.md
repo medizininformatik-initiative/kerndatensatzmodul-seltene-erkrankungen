@@ -1,6 +1,6 @@
-# Katarakt bilateral - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Katarakt bilateral - Befund - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
 
-## Example Observation: Katarakt bilateral
+## Example Observation: Katarakt bilateral - Befund
 
 -------
 

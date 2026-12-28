@@ -385,6 +385,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h4 id="bug-fixes">Bug fixes</h4>
 
 <ul>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>Publisher QA errors removed:</strong> heading levels on <em>Home</em>, <em>Profiles</em> and <em>Version history</em> no longer skip a level; the examples <code class="language-plaintext highlighter-rouge">mii-exa-seltene-condition-marfan-clinical</code>, <code class="language-plaintext highlighter-rouge">mii-exa-seltene-condition-cataract</code> and <code class="language-plaintext highlighter-rouge">mii-exa-seltene-symptom-cataract</code> carry distinct titles; the six HL7 stock scripts (<code class="language-plaintext highlighter-rouge">_genonce</code>, <code class="language-plaintext highlighter-rouge">_gencontinuous</code>, <code class="language-plaintext highlighter-rouge">_updatePublisher</code>) are gone from the repository root, <code class="language-plaintext highlighter-rouge">scripts/build-local.sh</code> builds with the pinned toolchain</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> <strong><code class="language-plaintext highlighter-rouge">HP:0001428</code> replaced by <code class="language-plaintext highlighter-rouge">HP:0001442</code></strong> (<em>Typified by somatic mosaicism</em>) in <code class="language-plaintext highlighter-rouge">mii-vs-seltene-hpo-inheritance-pattern</code>. HPO made <code class="language-plaintext highlighter-rouge">HP:0001428</code> obsolete and names <code class="language-plaintext highlighter-rouge">HP:0001442</code> as its replacement; HPO 20260623 on the MII terminology server no longer knows the old code</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>Three non-existent SNOMED CT codes removed from the retired value set <code class="language-plaintext highlighter-rouge">mii-vs-seltene-genetic-basis</code></strong> (<code class="language-plaintext highlighter-rouge">268298002</code>, <code class="language-plaintext highlighter-rouge">718211000119104</code>, <code class="language-plaintext highlighter-rouge">429252008</code>). They raised an error in every build and were listed in the report of <code class="language-plaintext highlighter-rouge">mii-terminology-watch</code>. The value set stays retired and unused</li>
   <li><code class="language-plaintext highlighter-rouge">build</code> <strong>LOINC 2.83 and HPO 20260623 pinned in the expansion manifest</strong>, next to SNOMED CT. The newborn-screening value sets (LOINC filter) and the HPO value sets (<code class="language-plaintext highlighter-rouge">is-a</code>) change with the code system; the pin makes such a change a visible decision</li>
@@ -596,7 +597,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 18:19:00 +0000">
+  <span title="2026-12-28 19:07:00 +0000">
     2026-12-28
   </span>
 

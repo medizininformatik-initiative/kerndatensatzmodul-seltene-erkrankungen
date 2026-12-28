@@ -1398,25 +1398,25 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Condition"/>
-      </extension>
-      <reference>
-        <reference value="Condition/mii-exa-seltene-condition-cataract"/>
-      </reference>
-      <name value="Katarakt bilateral"/>
-      <description value="Beidseitige Katarakt bei Marfan-Syndrom"/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Observation"/>
       </extension>
       <reference>
         <reference value="Observation/mii-exa-seltene-symptom-cataract"/>
       </reference>
-      <name value="Katarakt bilateral"/>
+      <name value="Katarakt bilateral - Befund"/>
       <description value="Beidseitige Katarakt als ophthalmologische Manifestation"/>
       <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/mii-exa-seltene-condition-cataract"/>
+      </reference>
+      <name value="Katarakt bilateral - Diagnose"/>
+      <description value="Beidseitige Katarakt bei Marfan-Syndrom"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1601,7 +1601,7 @@
       <reference>
         <reference value="Condition/mii-exa-seltene-condition-marfan-clinical"/>
       </reference>
-      <name value="Marfan-Syndrom - Klinische Diagnose"/>
+      <name value="Marfan-Syndrom - Klinische Diagnose (Fallbeispiel)"/>
       <description value="Klinisch bestätigtes Marfan-Syndrom"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"/>
     </resource>

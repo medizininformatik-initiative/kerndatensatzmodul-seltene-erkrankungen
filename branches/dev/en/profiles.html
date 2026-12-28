@@ -336,21 +336,26 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#implementation-note-for-disease-specific-codes" id="markdown-toc-implementation-note-for-disease-specific-codes">Implementation note for disease-specific codes</a></li>
+  <li><a href="#laboratory-parameters-inherit-do-not-redefine" id="markdown-toc-laboratory-parameters-inherit-do-not-redefine">Laboratory parameters: inherit, do not redefine</a></li>
+  <li><a href="#profile-groups" id="markdown-toc-profile-groups">Profile groups</a></li>
+</ul>
+
 </div>
 <!-- TODO:REVIEW machine translation of source pages profiles-overview.md + 7 family index pages (de) — Migration 2026-08-28, page-map.tsv -->
 <p>Where possible, the work on the core data set specifications is based on international standards and terminologies. The <a href="https://hl7.org/fhir/uv/ips/history.html" target="_blank">International Patient Summary</a> deserves particular mention here. Adaptation to the general conditions of the German healthcare system is achieved by using the <a href="https://simplifier.net/basisprofil-de-r4" target="_blank">German FHIR base profiles</a> of HL7 Germany. In addition, compatibility with the FHIR specifications of the <a href="https://simplifier.net/organization/kassenrztlichebundesvereinigungkbv" target="_blank">National Association of Statutory Health Insurance Physicians (KBV)</a> and <a href="https://simplifier.net/organization/gematik" target="_blank">gematik</a> is sought.</p>
 
 <p>All elements of the core data set, adapted to the details and requirements of the use cases of the Medical Informatics Initiative, are described below in the form of FHIR StructureDefinitions. The rationale for adapting the FHIR profiles is explained in textual form beneath the respective profiles.</p>
 
-<h4 id="implementation-note-for-disease-specific-codes">Implementation note for disease-specific codes</h4>
+<h3 id="implementation-note-for-disease-specific-codes">Implementation note for disease-specific codes</h3>
 
 <blockquote>
   <p><strong>Note:</strong> The technical implementation of profiles for disease-specific codes (including relevant diagnoses, symptoms, procedures, medications, etc.) can, for example, be realized as a project-specific specification and migrated into the Rare Diseases module in the long term. This allows flexible adaptation to the special requirements of individual projects while at the same time aiming at later standardization and integration into the core module.</p>
 </blockquote>
 
-<h4 id="laboratory-parameters-inherit-do-not-redefine">Laboratory parameters: inherit, do not redefine</h4>
+<h3 id="laboratory-parameters-inherit-do-not-redefine">Laboratory parameters: inherit, do not redefine</h3>
 
 <blockquote class="ig-highlight ig-highlight-blue">
   <p><strong>Rule (decided 2026-09-04).</strong> This module defines <strong>no</strong> laboratory profiles,
@@ -828,7 +833,7 @@ dependency and its profiles are referenced, not copied.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 18:19:00 +0000">
+  <span title="2026-12-28 19:07:00 +0000">
     2026-12-28
   </span>
 

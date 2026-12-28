@@ -9,11 +9,11 @@ This specification describes the FHIR representation of the Core Data Set (KDS) 
 | Status | Active |
 | Realm | DE |
 
-#### Imprint
+### Imprint
 
 This guide has been created within the framework of the Medical Informatics Initiative and is subject, per governance process, to the consultation procedure of the Interoperability Forum and the Technical Committees of HL7 Germany.
 
-#### Contacts
+### Contacts
 
 * Josef Schepers, Berlin Institute of Health (Charité) — module speaker
 * Michéle Zoch, Uniklinik Dresden — module speaker
@@ -37,7 +37,7 @@ Questions about this publication can be asked at any time at [chat.fhir.org](htt
 
 Comments and criticism are always welcome as issues in the [GitHub project](https://github.com/medizininformatik-initiative/kerndatensatzmodul-seltene-erkrankungen/issues).
 
-#### Authors (in alphabetical order)
+### Authors (in alphabetical order)
 
 * Thomas Debertshäuser, Berlin Institute of Health (Charité)
 * Miriam Hübner, Berlin Institute of Health (Charité)
@@ -45,7 +45,7 @@ Comments and criticism are always welcome as issues in the [GitHub project](http
 * Marco Scharschmidt, Berlin Institute of Health (Charité)
 * Josef Schepers, Berlin Institute of Health (Charité)
 
-#### Copyright and terms of use
+### Copyright and terms of use
 
 Copyright © 2019+: TMF e. V., Charlottenstraße 42, 10117 Berlin
 
@@ -55,7 +55,7 @@ For the usage rights of the underlying FHIR technology, see the FHIR base specif
 
 Some of the code systems used are published and maintained by other organizations. The copyright of the respective publishers listed there applies.
 
-#### Disclaimer
+### Disclaimer
 
 The content of this document is public. Note that parts of this document are based on FHIR version R4, for which the copyright of HL7 International applies.
 

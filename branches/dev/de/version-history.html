@@ -303,8 +303,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#versionsschema" id="markdown-toc-versionsschema">Versionsschema</a></li>
+  <li><a href="#versionen-vergleichen" id="markdown-toc-versionen-vergleichen">Versionen vergleichen</a></li>
+  <li><a href="#artefakt-versionen" id="markdown-toc-artefakt-versionen">Artefakt-Versionen</a></li>
+  <li><a href="#release-prozess" id="markdown-toc-release-prozess">Release-Prozess</a></li>
+  <li><a href="#versionshistorie-und-änderungen" id="markdown-toc-versionshistorie-und-änderungen">Versionshistorie und Änderungen</a></li>
+  <li><a href="#versionsvergleich" id="markdown-toc-versionsvergleich">Versionsvergleich</a></li>
+  <li><a href="#zurückziehen-von-artefakten" id="markdown-toc-zurückziehen-von-artefakten">Zurückziehen von Artefakten</a></li>
+</ul>
+
 </div>
 <!-- markdownlint-disable MD041 -->
 <!-- Deutsche Übersetzung der Standardsprachseite
@@ -314,7 +323,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      des MII-Meta-Wikis
      (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Module-Release-Workflow). -->
 
-<h4 id="versionsschema">Versionsschema</h4>
+<h3 id="versionsschema">Versionsschema</h3>
 
 <p>Das Modul <strong>Seltene Erkrankungen</strong> folgt dem KDS-Schema der Kalender-Versionierung
 (CalVer) in einer SemVer-kompatiblen numerischen Form:</p>
@@ -330,14 +339,14 @@ tritt an die Stelle der Major-Version;</li>
 <code class="language-plaintext highlighter-rouge">cibuild</code>.</li>
 </ul>
 
-<h4 id="versionen-vergleichen">Versionen vergleichen</h4>
+<h3 id="versionen-vergleichen">Versionen vergleichen</h3>
 
 <p>Stabile Releases lassen sich vergleichen, indem die numerischen Bestandteile als
 SemVer-artiges <code class="language-plaintext highlighter-rouge">&lt;major&gt;.&lt;minor&gt;.&lt;patch&gt;</code> gelesen werden, mit dem Kalenderjahr
 als Major-Komponente: <code class="language-plaintext highlighter-rouge">2026.1.0</code> ist neuer als <code class="language-plaintext highlighter-rouge">2026.0.3</code>. Labels kennzeichnen
 den Vorab- oder Build-Status; zwischen Labels wird keine Reihenfolge abgeleitet.</p>
 
-<h4 id="artefakt-versionen">Artefakt-Versionen</h4>
+<h3 id="artefakt-versionen">Artefakt-Versionen</h3>
 
 <p>Alle veröffentlichten FHIR-Artefakte im Paket tragen dieselbe Version wie der
 Leitfaden und sein Paket. Ein Artefakt kann daher beim Release eine neue Version
@@ -346,7 +355,7 @@ Metadaten, die Versionsalgorithmus, Versionierungs-Politik, Paketquelle und
 Manifest-Parameter deklarieren, beschreibt die Seite
 <a href="metadata.html">Metadaten-Übersicht</a>.</p>
 
-<h4 id="release-prozess">Release-Prozess</h4>
+<h3 id="release-prozess">Release-Prozess</h3>
 
 <p>Releases folgen dem
 <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Module-Release-Workflow">Module Release Workflow</a>:
@@ -354,14 +363,14 @@ Die Version wird im Release-Branch angehoben, der Changelog-Eintrag geschrieben,
 die Validierungs-Workflows laufen auf dem Release-Pull-Request, und nach dem
 Merge wird das Release getaggt.</p>
 
-<h4 id="versionshistorie-und-änderungen">Versionshistorie und Änderungen</h4>
+<h3 id="versionshistorie-und-änderungen">Versionshistorie und Änderungen</h3>
 
 <ul>
   <li><strong><a href="changes.html">Änderungshistorie</a></strong> — die Änderungen jeder veröffentlichten
 Version.</li>
 </ul>
 
-<h4 id="versionsvergleich">Versionsvergleich</h4>
+<h3 id="versionsvergleich">Versionsvergleich</h3>
 
 <p>Ab der zweiten <strong>formalen Publikation</strong> veröffentlicht dieser Leitfaden
 zusätzlich einen <strong>maschinell erzeugten Versionsvergleich</strong>. Er ergänzt die
@@ -469,7 +478,7 @@ dafür gilt das oben beschriebene KDS-Schema.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 18:19:00 +0000">
+  <span title="2026-12-28 19:07:00 +0000">
     2026-12-28
   </span>
 
