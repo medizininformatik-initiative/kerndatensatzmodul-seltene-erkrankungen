@@ -97,6 +97,16 @@ This document contains the semantic annotations for a case example of Marfan syn
    - **ICD-10-GM**: H26.9 "Cataract, unspecified"
    - **Status**: surgically treated
 
+#### Genetic finding
+The finding is an instance of `MII_PR_MolGen_Variante` (LOINC 69548-6 "Genetic variant assessment").
+
+1. **FBN1 variant** (2024-12-20):
+   - **Gene**: FBN1 — LOINC 48018-6 = HGNC:3603
+   - **Result**: variant present — LOINC LA9633-4 "Present"
+   - **DNA change**: c.3217G>A — LOINC 48004-6 = `NM_000138.5:c.3217G>A` (HGVS)
+   - **Protein change**: p.Glu1073Lys — LOINC 48005-3 = `NP_000129.3:p.Glu1073Lys` (HGVS)
+   - **Interpretation**: pathogenic, disease-causing — `interpretation` POS and a note
+
 #### Procedures
 1. **Cataract surgery**:
    - **OPS code**: 5-144.5a "Extracapsular extraction of the lens [ECCE]: phacoemulsification: with insertion of a capsule-fixated posterior chamber lens, monofocal intraocular lens"
@@ -191,6 +201,12 @@ instances of its variant profile.
 |--------------|-----|--------------|-------------------|---------|-------|
 | `mii-exa-seltene-condition-marfan-genetic` | Condition | Marfan syndrome | 2024-12-15 | Q87.4 | 558 |
 | `mii-exa-seltene-condition-cataract` | Condition | Bilateral cataract | 2024-10-15 | H26.9 | - |
+
+##### Genetic finding
+
+| Resource ID | Type | Gene | Finding | Date | Interpretation |
+|--------------|-----|------|---------|-------|----------------|
+| `mii-exa-seltene-variant-fbn1-001` | Observation (`MII_PR_MolGen_Variante`) | FBN1 (HGNC:3603) | Present (LA9633-4), `NM_000138.5:c.3217G>A`, `NP_000129.3:p.Glu1073Lys` | 2024-12-20 | Pathogenic, disease-causing (POS) |
 
 ##### Procedures
 

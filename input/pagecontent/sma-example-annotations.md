@@ -69,16 +69,20 @@ This document contains the semantic annotations for a case example of spinal mus
    - **Onset**: neonatal
 
 #### Genetic findings
+Both findings are instances of `MII_PR_MolGen_Variante` (LOINC 69548-6 "Genetic variant assessment").
+
 1. **SMN1 gene deletion**:
-   - **Gene**: SMN1 (OMIM: 600354, HGNC: HGNC:11117)
-   - **Variant**: homozygous deletion
-   - **Copy number**: 0
-   - **Interpretation**: pathological, disease-causing
+   - **Gene**: SMN1 (OMIM: 600354) — LOINC 48018-6 = HGNC:11117
+   - **Result**: variant present — LOINC LA9633-4 "Present"
+   - **Variant**: homozygous deletion — allelic state, LOINC 53034-5 = LA6705-3 "Homozygous"
+   - **Copy number**: 0 — LOINC 82155-3
+   - **Reference assembly**: GRCh38 — LOINC 62374-4 = LA26806-2
+   - **Interpretation**: pathological, disease-causing — `interpretation` POS and a note
 
 2. **SMN2 gene copy number**:
-   - **Gene**: SMN2 (OMIM: 601627, HGNC: HGNC:11118)
-   - **Copy number**: 2
-   - **Interpretation**: phenotype modifier
+   - **Gene**: SMN2 (OMIM: 601627) — LOINC 48018-6 = HGNC:11118
+   - **Copy number**: 2 — LOINC 82155-3
+   - **Interpretation**: phenotype modifier — as a note
 
 #### Procedures
 1. **Gene therapy**:
@@ -160,8 +164,8 @@ instances of its variant profile.
 | Resource ID | Type | Test/gene | Finding | Date | Interpretation |
 |--------------|-----|----------|---------|-------|----------------|
 | `mii-exa-seltene-observation-sma-screening` | Observation | SMA newborn screening (LOINC: 92005-8) | SMN1 exon 7 not detectable | 2024-07-18 | Positive for SMA |
-| `mii-exa-seltene-variant-smn1-001` | Observation | SMN1 (HGNC:11117) — confirmatory | 0 copies (deletion) | 2024-07-26 | Pathological, disease-causing |
-| `mii-exa-seltene-variant-smn2-001` | Observation | SMN2 (HGNC:11118) — confirmatory | 2 copies | 2024-07-26 | Phenotype modifier |
+| `mii-exa-seltene-variant-smn1-001` | Observation (`MII_PR_MolGen_Variante`) | SMN1 (HGNC:11117) — confirmatory | Present (LA9633-4), homozygous (LA6705-3), 0 copies (LOINC 82155-3) | 2024-07-26 | Pathological, disease-causing (POS) |
+| `mii-exa-seltene-variant-smn2-001` | Observation (`MII_PR_MolGen_Variante`) | SMN2 (HGNC:11118) — confirmatory | 2 copies (LOINC 82155-3) | 2024-07-26 | Phenotype modifier |
 
 ##### Treatment
 
