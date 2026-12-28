@@ -76,7 +76,7 @@ Description: "Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Felde
 
 // --- Symptom (Condition) ---------------------------------------------------
 * insert CmMvgsGroup(mii-pr-seltene-symptom-condition)
-* insert CmMvgsElement(Condition.code.coding:hpoCoding.code, HPO-Term, case.diagnosisRd.phenotypes.code, Phänotyp [Fall], equivalent, Symptome mit HPO-Kodierung zählen als Phänotypen.)
+* insert CmMvgsElement(Condition.code.coding:hpo.code, HPO-Term, case.diagnosisRd.phenotypes.code, Phänotyp [Fall], equivalent, Symptome mit HPO-Kodierung zählen als Phänotypen.)
 * insert CmMvgsElement(Condition.onset[x]:onsetDateTime, Beginn, case.diagnosisRd.symptomOnsetDate, Beginn der Symptome, wider, Frühester Beginn über alle Symptome des Falls\, auf JJJJ-MM gekürzt.)
 * insert CmMvgsElement(Condition.onset[x]:onsetPeriod.start, Beginn [Zeitraum], case.diagnosisRd.symptomOnsetDate, Beginn der Symptome, wider, Wie onsetDateTime; bei Zeitraum dessen Beginn.)
 
