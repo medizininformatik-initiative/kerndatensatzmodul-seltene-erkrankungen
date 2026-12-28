@@ -840,19 +840,19 @@
       },
       {
         "reference": {
-          "reference": "Condition/mii-exa-seltene-condition-cataract"
+          "reference": "Observation/mii-exa-seltene-symptom-cataract"
         },
-        "name": "Katarakt bilateral",
-        "description": "Beidseitige Katarakt bei Marfan-Syndrom",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
+        "name": "Katarakt bilateral - Befund",
+        "description": "Beidseitige Katarakt als ophthalmologische Manifestation",
+        "exampleBoolean": true
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-seltene-symptom-cataract"
+          "reference": "Condition/mii-exa-seltene-condition-cataract"
         },
-        "name": "Katarakt bilateral",
-        "description": "Beidseitige Katarakt als ophthalmologische Manifestation",
-        "exampleBoolean": true
+        "name": "Katarakt bilateral - Diagnose",
+        "description": "Beidseitige Katarakt bei Marfan-Syndrom",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
       },
       {
         "reference": {
@@ -986,7 +986,7 @@
         "reference": {
           "reference": "Condition/mii-exa-seltene-condition-marfan-clinical"
         },
-        "name": "Marfan-Syndrom - Klinische Diagnose",
+        "name": "Marfan-Syndrom - Klinische Diagnose (Fallbeispiel)",
         "description": "Klinisch bestätigtes Marfan-Syndrom",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
       },

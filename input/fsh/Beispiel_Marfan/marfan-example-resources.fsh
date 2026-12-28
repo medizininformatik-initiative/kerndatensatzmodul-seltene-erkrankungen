@@ -36,7 +36,7 @@ Description: "Verdacht auf Marfan-Syndrom"
 Instance: mii-exa-seltene-condition-marfan-clinical
 InstanceOf: MII_PR_Seltene_ClinicalDiagnosis
 Usage: #example
-Title: "Marfan-Syndrom - Klinische Diagnose"
+Title: "Marfan-Syndrom - Klinische Diagnose (Fallbeispiel)"
 Description: "Klinisch bestätigtes Marfan-Syndrom"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis)
 * clinicalStatus = $condition-clinical#active
@@ -116,7 +116,7 @@ Description: "Pathogene FBN1-Mutation bei Marfan-Syndrom"
 Instance: mii-exa-seltene-condition-cataract
 InstanceOf: MII_PR_Seltene_ClinicalDiagnosis
 Usage: #example
-Title: "Katarakt bilateral"
+Title: "Katarakt bilateral - Diagnose"
 Description: "Beidseitige Katarakt bei Marfan-Syndrom"
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis)
 * clinicalStatus = $condition-clinical#resolved
@@ -191,7 +191,7 @@ Description: "Akute Thoraxschmerzen als Präsentationssymptom"
 Instance: mii-exa-seltene-symptom-cataract
 InstanceOf: Observation
 Usage: #example
-Title: "Katarakt bilateral"
+Title: "Katarakt bilateral - Befund"
 Description: "Beidseitige Katarakt als ophthalmologische Manifestation"
 * status = #final
 * category = http://terminology.hl7.org/CodeSystem/observation-category#exam
