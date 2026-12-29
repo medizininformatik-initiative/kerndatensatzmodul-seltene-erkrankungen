@@ -22,13 +22,16 @@
 
 // ── Resource-independent version policy ──────────────────────────────────────
 
+// Die Version des CodeSystems ist gepinnt wie in meta, base, studie, medikation,
+// symptom und molgen 2027: Ohne Pin loest der Validator gegen die THO-Fassung
+// 5.2.0 auf, die den Code 'package' nicht kennt.
 RuleSet: CRMIVersionPolicyStrict
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy"
-* ^extension[=].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes#package "Package"
+* ^extension[=].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0#package "Package"
 
 RuleSet: CRMIVersionPolicyStrictInstance
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy"
-* extension[=].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes#package "Package"
+* extension[=].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0#package "Package"
 
 // ── Copyright label ──────────────────────────────────────────────────────────
 // basis notes that there is currently no resource type in the module where
@@ -232,7 +235,7 @@ RuleSet: CRMIProfileMetadata
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageProfile
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -242,7 +245,7 @@ RuleSet: CRMIExtensionMetadata
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageExtension
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -252,7 +255,7 @@ RuleSet: CRMILogicalModelMetadata
 * insert CRMIKnowledgeCapabilitiesStructureDefinition
 * insert CRMIArtifactUsageLogicalModel
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -261,7 +264,7 @@ RuleSet: CRMIValueSetMetadata
 * insert CRMIPublishableValueSet
 * insert CRMIKnowledgeCapabilitiesValueSet
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
@@ -270,19 +273,21 @@ RuleSet: CRMICodeSystemMetadata
 * insert CRMIPublishableCodeSystem
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
-* insert CRMIApprovalDate(2026-09-02)
+* insert CRMIApprovalDate(2026-12-18)
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributors
 
 // ── Profile mit MII-Elternprofil ─────────────────────────────────────────────
 //
-// Vier Profile leiten nicht von einer nackten FHIR-Ressource ab, sondern von
+// Sechs Profile leiten nicht von einer nackten FHIR-Ressource ab, sondern von
 // einem Profil eines Nachbarmoduls:
 //
 //   MII_PR_Seltene_ClinicalDiagnosis   → base   .../modul-diagnose/…/Diagnose
 //   MII_PR_Seltene_GeneticDiagnosis    → base   .../modul-diagnose/…/Diagnose
 //   MII_PR_Seltene_Therapieempfehlung  → medikation .../MedicationRequest
 //   MII_PR_Seltene_Familienanamnese    → molgen .../familienanamnese
+//   MII_PR_Seltene_Symptom_Condition   → symptom (seit symptom 2027.0.0, 2026-12-28)
+//   MII_PR_Seltene_Studieneinschluss_Anfrage → studie (seit 2026-12-29)
 //
 // Die Familienanamnese kam am 2026-09-13 dazu, nicht durch eine Aenderung hier:
 // molgen hat mit 2027.0.0-ballot.rc3 selbst CRMI auf seine Artefakte gelegt und
@@ -296,7 +301,7 @@ RuleSet: CRMICodeSystemMetadata
 // "multiple choice value assignments for choice element
 // StructureDefinition.extension.value[x]" (gemessen 2026-09-11: 7 Fehler).
 //
-// Deshalb beanspruchen diese drei nur die CRMI-Profile und verzichten auf die
+// Deshalb beanspruchen diese Profile nur die CRMI-Profile und verzichten auf die
 // Metadaten-Extensions — die kommen ohnehin vom Elternprofil.
 //
 // ACHTUNG, offener Punkt fuer den Ballot: dadurch tragen sie die Metadaten des
@@ -318,6 +323,6 @@ RuleSet: CRMICapabilityStatementMetadata
 * insert CRMIKnowledgeCapabilitiesCapabilityStatement
 * insert CRMIArtifactUsageCapabilityStatement
 * insert CRMIVersionPolicyStrictInstance
-* insert CRMIApprovalDateInstance(2026-09-02)
+* insert CRMIApprovalDateInstance(2026-12-18)
 * insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4873)
 * insert CRMIArtifactContributorsInstance

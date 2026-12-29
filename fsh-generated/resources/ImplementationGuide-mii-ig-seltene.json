@@ -11,7 +11,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-02"
+      "valueDate": "2026-12-18"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -27,6 +27,7 @@
         "coding": [
           {
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "code": "package",
             "display": "Package"
           }
@@ -42,7 +43,7 @@
         },
         {
           "url": "version",
-          "valueString": "2027.0.0-ballot"
+          "valueString": "2027.0.0"
         },
         {
           "url": "uri",
@@ -156,12 +157,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ImplementationGuide/mii-ig-seltene",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_IG_Seltene_Erkrankungen",
   "title": "MII IG Kerndatensatz-Modul Seltene Erkrankungen",
   "status": "active",
   "experimental": false,
-  "date": "2026-09-14",
+  "date": "2026-12-18",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -200,49 +201,61 @@
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.meta",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
       "id": "de_medizininformatikinitiative_kerndatensatz_meta"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.molgen",
-      "version": "2027.0.0-ballot.1",
+      "version": "2027.0.2",
       "uri": "https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/ImplementationGuide/mii-ig-molgen",
       "id": "de_medizininformatikinitiative_kerndatensatz_molgen"
     },
     {
+      "packageId": "hl7.fhir.uv.genomics-reporting",
+      "version": "3.0.0",
+      "uri": "http://hl7.org/fhir/uv/genomics-reporting/ImplementationGuide/hl7.fhir.uv.genomics-reporting",
+      "id": "hl7_fhir_uv_genomics_reporting"
+    },
+    {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.studie",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-studie/ImplementationGuide/mii-ig-studie",
       "id": "de_medizininformatikinitiative_kerndatensatz_studie"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.base",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
       "id": "de_medizininformatikinitiative_kerndatensatz_base"
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.medikation",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation",
       "id": "de_medizininformatikinitiative_kerndatensatz_medikation"
     },
     {
+      "packageId": "de.medizininformatikinitiative.kerndatensatz.symptom",
+      "version": "2027.0.0",
+      "uri": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom",
+      "id": "de_medizininformatikinitiative_kerndatensatz_symptom"
+    },
+    {
       "packageId": "hl7.fhir.uv.crmi",
-      "version": "2.0.0",
+      "version": "3.0.0-ballot",
       "uri": "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
       "id": "hl7_fhir_uv_crmi"
     },
     {
       "packageId": "hl7.terminology.r4",
-      "version": "7.1.0",
+      "version": "7.5.0",
       "uri": "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
       "id": "hl7_terminology_r4"
     },
     {
       "packageId": "hl7.fhir.uv.extensions.r4",
-      "version": "5.2.0",
+      "version": "5.4.1",
       "uri": "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "id": "hl7_fhir_uv_extensions_r4"
     }
@@ -827,19 +840,19 @@
       },
       {
         "reference": {
-          "reference": "Condition/mii-exa-seltene-condition-cataract"
+          "reference": "Observation/mii-exa-seltene-symptom-cataract"
         },
-        "name": "Katarakt bilateral",
-        "description": "Beidseitige Katarakt bei Marfan-Syndrom",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
+        "name": "Katarakt bilateral - Befund",
+        "description": "Beidseitige Katarakt als ophthalmologische Manifestation",
+        "exampleBoolean": true
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-seltene-symptom-cataract"
+          "reference": "Condition/mii-exa-seltene-condition-cataract"
         },
-        "name": "Katarakt bilateral",
-        "description": "Beidseitige Katarakt als ophthalmologische Manifestation",
-        "exampleBoolean": true
+        "name": "Katarakt bilateral - Diagnose",
+        "description": "Beidseitige Katarakt bei Marfan-Syndrom",
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
       },
       {
         "reference": {
@@ -973,7 +986,7 @@
         "reference": {
           "reference": "Condition/mii-exa-seltene-condition-marfan-clinical"
         },
-        "name": "Marfan-Syndrom - Klinische Diagnose",
+        "name": "Marfan-Syndrom - Klinische Diagnose (Fallbeispiel)",
         "description": "Klinisch bestätigtes Marfan-Syndrom",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
       },
@@ -1000,6 +1013,22 @@
         "name": "Metabolische Myopathie - Ausgeschlossen",
         "description": "Metabolische Myopathie als Differentialdiagnose ausgeschlossen",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis"
+      },
+      {
+        "reference": {
+          "reference": "ConceptMap/mii-cm-seltene-to-mvgenomseq"
+        },
+        "name": "MII CM Seltene Erkrankungen zu Modellvorhaben Genomsequenzierung (KDK)",
+        "description": "Zuordnung der Profile des Moduls Seltene Erkrankungen zu den Feldern des Klinischen Datenkranzes (KDK) Seltene Erkrankungen des Modellvorhabens Genomsequenzierung nach § 64e SGB V, BfArM-Schema v2.3 (Teile case, plan, followUp). Richtung MII-Profil zu KDK-Feld. metaData gehört zu den Modulen Person und Consent, molecular zum Modul Molekulargenetischer Befundbericht; beide sind hier nicht enthalten.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ConceptMap/mii-cm-seltene-therapieempfehlung-to-mvgenomseq"
+        },
+        "name": "MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes",
+        "description": "Übersetzt die Codes der MVGenomSeq-Kategorien an den Therapieempfehlungen (Therapietyp, Therapiestrategie) in die Wertelisten des KDK Seltene Erkrankungen, Schema v2.3 (RareDiseasesPlan.recommendedTherapies.type und .strategy). Das Modul führt die Codes in kebab-case, der KDK in camelCase; gene-therapy heißt im KDK genetic.",
+        "exampleBoolean": false
       },
       {
         "reference": {
@@ -1112,6 +1141,14 @@
         "name": "MII Example SE Symptom Condition",
         "description": "Example of a symptom condition in the context of rare diseases using HPO codes",
         "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-symptom-condition"
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-lm-seltene-mvgenomseq"
+        },
+        "name": "MII LM Modellvorhaben Genomsequenzierung Seltene Erkrankungen",
+        "description": "Klinischer Datenkranz (KDK) Seltene Erkrankungen des Modellvorhabens Genomsequenzierung nach § 64e SGB V (BfArM, Schema v2.3), Teile case, plan und followUp. Zielstruktur der ConceptMap mii-cm-seltene-to-mvgenomseq; Feldnamen quelltreu aus dem JSON-Schema.",
+        "exampleBoolean": false
       },
       {
         "reference": {
@@ -1326,7 +1363,7 @@
           "reference": "ValueSet/mii-vs-seltene-genetic-basis"
         },
         "name": "MII VS SE Genetic Basis (retired)",
-        "description": "RETIRED. Nicht verwenden. Acht der neun enthaltenen SNOMED-Codes bezeichnen etwas anderes als ihr Display behauptet oder existieren nicht; das ValueSet muss neu erstellt werden.",
+        "description": "RETIRED. Nicht verwenden. Von ursprünglich neun SNOMED-Codes war einer richtig: fünf bezeichnen etwas anderes als ihr Display behauptet, drei existierten nicht und sind seit 2026-12-28 entfernt. Erbgang und klinische Bewertung führt das Profil Diagnostische Implikation des Moduls Molekulargenetik.",
         "exampleBoolean": false
       },
       {
@@ -1866,7 +1903,14 @@
         {
           "nameUrl": "logical-models.html",
           "title": "Datasets and Descriptions",
-          "generation": "markdown"
+          "generation": "markdown",
+          "page": [
+            {
+              "nameUrl": "mapping-mvgenomseq.html",
+              "title": "Mapping Genome Sequencing Model Project (KDK)",
+              "generation": "markdown"
+            }
+          ]
         },
         {
           "nameUrl": "value-sets.html",
@@ -1927,11 +1971,15 @@
       },
       {
         "code": "releaselabel",
-        "value": "ballot"
+        "value": "release"
       },
       {
         "code": "special-url",
         "value": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/Seltene"
+      },
+      {
+        "code": "special-url",
+        "value": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq"
       },
       {
         "code": "special-url",

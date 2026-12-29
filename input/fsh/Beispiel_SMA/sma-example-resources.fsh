@@ -125,45 +125,40 @@ Description: "Positives SMA-Screening beim Neugeborenenscreening"
 
 // SMN1 Gene Deletion (Variant)
 Instance: mii-exa-seltene-variant-smn1-001
-InstanceOf: Observation
+InstanceOf: MII_PR_MolGen_Variante
 Usage: #example
 Title: "SMN1 Gen - Homozygote Deletion"
 Description: "0 Kopien des SMN1-Gens nachgewiesen"
+* insert MetaProfileMolGen(variante)
 * status = #final
-* category = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
-* code = $LNC#55233-1 "Genetic analysis master panel"
+* category[labCategory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
+* category[geCategory] = http://terminology.hl7.org/CodeSystem/v2-0074#GE
+* code = $LNC#69548-6 "Genetic variant assessment"
 * subject = Reference(mii-exa-seltene-patient-sma-001)
 * effectiveDateTime = "2024-07-26"
-* valueCodeableConcept = $SCT#10828004 "Positive"
-* component[+].code = $LNC#48018-6 "Gene studied [ID]"
-* component[=].valueCodeableConcept.coding[+] = http://www.genenames.org/geneId#HGNC:11117 "SMN1"
-* component[+].code = $LNC#62374-4 "Human reference sequence assembly version"
-* component[=].valueCodeableConcept.text = "GRCh38"
-* component[+].code = $LNC#53034-5
- "Allelic state"
-* component[=].valueCodeableConcept = $LNC#LA6705-3 "Homozygous"
-* component[+].code.text = "Copy Number"
-* component[=].valueQuantity.value = 0
-* component[=].valueQuantity.unit = "copies"
+* valueCodeableConcept = $LNC#LA9633-4 "Present"
+* component[gene-studied].valueCodeableConcept = http://www.genenames.org/geneId#HGNC:11117 "SMN1"
+* component[reference-sequence-assembly].valueCodeableConcept = $LNC#LA26806-2 "GRCh38"
+* component[allelic-state].valueCodeableConcept = $LNC#LA6705-3 "Homozygous"
+* component[copy-number].valueQuantity = 0 '1'
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"
 * note.text = "Homozygote Deletion des SMN1-Gens, krankheitsursächlich für SMA"
 
 // SMN2 Gene Copy Number
 Instance: mii-exa-seltene-variant-smn2-001
-InstanceOf: Observation
+InstanceOf: MII_PR_MolGen_Variante
 Usage: #example
 Title: "SMN2 Gen - Kopienanzahl"
 Description: "2 Kopien des SMN2-Gens nachgewiesen"
+* insert MetaProfileMolGen(variante)
 * status = #final
-* category = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
-* code = $LNC#55233-1 "Genetic analysis master panel"
+* category[labCategory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
+* category[geCategory] = http://terminology.hl7.org/CodeSystem/v2-0074#GE
+* code = $LNC#69548-6 "Genetic variant assessment"
 * subject = Reference(mii-exa-seltene-patient-sma-001)
 * effectiveDateTime = "2024-07-26"
-* component[+].code = $LNC#48018-6 "Gene studied [ID]"
-* component[=].valueCodeableConcept.coding[+] = http://www.genenames.org/geneId#HGNC:11118 "SMN2"
-* component[+].code.text = "Copy Number"
-* component[=].valueQuantity.value = 2
-* component[=].valueQuantity.unit = "copies"
+* component[gene-studied].valueCodeableConcept = http://www.genenames.org/geneId#HGNC:11118 "SMN2"
+* component[copy-number].valueQuantity = 2 '1'
 * note.text = "2 Kopien des SMN2-Gens, Modifikator des Phänotyps"
 
 // Gene Therapy Procedure

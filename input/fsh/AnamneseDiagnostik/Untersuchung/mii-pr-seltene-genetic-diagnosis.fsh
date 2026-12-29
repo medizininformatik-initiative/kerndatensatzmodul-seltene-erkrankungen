@@ -20,6 +20,13 @@ Description: "Profile for genetically confirmed diagnosis of rare diseases with 
 * subject MS
 * encounter MS
 * onset[x] MS
+// Lebensphase (http://fhir.de/StructureDefinition/lebensphase) auf onsetRange: Die Basis
+// erlaubt den Slice Lebensphase-Beginn (0..1), setzt aber kein Must Support darauf.
+// Das logische Modell fuehrt zeitpunktGenDia als eigenes Element, deshalb ist die
+// Extension hier Must Support. Bis Basis 2027.0.0-ballot hing der Slice an onsetAge,
+// einem Kontext, den die Extension nicht zulaesst; seit Basis 2027.0.0 (HDB-1075)
+// liegt er auf onsetRange.
+* onsetRange.extension[Lebensphase-Beginn] MS
 * abatement[x] MS
 * recordedDate MS
 * recorder MS
@@ -132,6 +139,7 @@ Target: "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/Stru
 * extension[assertedDate].valueDateTime -> "anamneseUndDiagnostik.genetischeDiagnose.feststellungsdatumGenDia" "Feststellungsdatum genetische SE-Diagnose"
 * onset[x] -> "anamneseUndDiagnostik.genetischeDiagnose.alterGenDia" "Alter/Zeitpunkt bei genetischer SE-Diagnose"
 * onsetDateTime -> "anamneseUndDiagnostik.genetischeDiagnose.feststellungsdatumGenDia" "Feststellungsdatum genetische SE-Diagnose"
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept -> "anamneseUndDiagnostik.genetischeDiagnose.zeitpunktGenDia" "Lebensphase bei genetischer SE-Diagnose"
 * evidence.code -> "anamneseUndDiagnostik.methodeDiagnosestellung" "Methode der Diagnosestellung"
 * code.coding[omim] -> "anamneseUndDiagnostik.genetischeDiagnose.omimCode" "OMIM-Code der Erkrankung"
 * evidence.detail -> "Verweis auf MolGen Variante/DiagnostischeImplikation" "Genetische Befunde"

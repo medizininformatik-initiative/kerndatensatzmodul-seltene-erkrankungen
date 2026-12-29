@@ -119,11 +119,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_Seltene_ClinicalDiagnosis",
   "title": "MII PR SE Clinical Diagnosis",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-18",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -302,6 +303,33 @@
             "identity": "SE-LogicalModel",
             "map": "anamneseUndDiagnostik.klinischeDiagnose.feststellungsdatumKlinischeDia",
             "comment": "Feststellungsdatum klinische SE-Diagnose"
+          }
+        ]
+      },
+      {
+        "id": "Condition.onset[x]:onsetRange",
+        "path": "Condition.onset[x]",
+        "sliceName": "onsetRange",
+        "type": [
+          {
+            "code": "Range"
+          }
+        ]
+      },
+      {
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn",
+        "path": "Condition.onset[x].extension",
+        "sliceName": "Lebensphase-Beginn",
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x]",
+        "path": "Condition.onset[x].extension.value[x]",
+        "mapping": [
+          {
+            "identity": "SE-LogicalModel",
+            "map": "anamneseUndDiagnostik.klinischeDiagnose.zeitpunktKlinischeDia",
+            "comment": "Lebensphase bei klinischer SE-Diagnose"
           }
         ]
       },

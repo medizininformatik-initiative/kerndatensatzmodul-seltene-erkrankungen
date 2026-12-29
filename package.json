@@ -1,8 +1,8 @@
 {
   "name": "de.medizininformatikinitiative.kerndatensatz.seltene",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "title": "MII IG Seltene Erkrankungen",
-  "description": "Medizininformatik Initiative - Modul Seltene Erkrankungen. Version 2027.0.0-ballot: Ballotierungsfassung 2027 auf Basis des MII-KDS-Modultemplates.",
+  "description": "Medizininformatik Initiative - Modul Seltene Erkrankungen. Version 2027.0.0: finale Fassung 2027 nach Ballotierung, auf Basis des MII-KDS-Modultemplates.",
   "author": "thomasdebertshaeuser",
   "fhirVersions": [
     "4.0.1"
@@ -29,13 +29,15 @@
   "jurisdiction": "http://unstats.un.org/unsd/methods/m49/m49.htm#276",
   "dependencies": {
     "de.basisprofil.r4": "1.6.0",
-    "de.medizininformatikinitiative.kerndatensatz.meta": "2027.0.0-ballot",
-    "de.medizininformatikinitiative.kerndatensatz.molgen": "2027.0.0-ballot.1",
-    "de.medizininformatikinitiative.kerndatensatz.studie": "2027.0.0-ballot",
-    "de.medizininformatikinitiative.kerndatensatz.base": "2027.0.0-ballot",
-    "de.medizininformatikinitiative.kerndatensatz.medikation": "2027.0.0-ballot",
-    "hl7.fhir.uv.crmi": "2.0.0",
-    "hl7.terminology.r4": "7.1.0",
-    "hl7.fhir.uv.extensions.r4": "5.2.0"
+    "de.medizininformatikinitiative.kerndatensatz.meta": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.molgen": "2027.0.2",
+    "hl7.fhir.uv.genomics-reporting": "3.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.studie": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.base": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.medikation": "2027.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.symptom": "2027.0.0",
+    "hl7.fhir.uv.crmi": "3.0.0-ballot",
+    "hl7.terminology.r4": "7.5.0",
+    "hl7.fhir.uv.extensions.r4": "5.4.1"
   }
 }

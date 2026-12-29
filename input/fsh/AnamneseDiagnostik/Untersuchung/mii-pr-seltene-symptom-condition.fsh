@@ -1,12 +1,18 @@
 Profile:     MII_PR_Seltene_Symptom_Condition
 Id:          mii-pr-seltene-symptom-condition
-Parent:      Condition
+Parent:      MII_PR_Symptom_Condition
+// Parent seit 2026-11-12 das Condition-Profil des Moduls Symptom / Klinischer
+// Phaenotyp (2027.0.0-ballot). Bis dahin bewusst direkt Condition, weil das
+// Symptom-Modul nur als Release Candidate vorlag (Issue #32). Von dort kommen jetzt
+// der MS-Slice onsetPeriod mit der Lebensphase (http://fhir.de/StructureDefinition/
+// lebensphase) auf Period.start und Period.end sowie die assertedDate-Extension.
 Title:       "MII Profile SE Symptom Condition"
 Description: "Profile for symptom-based conditions in the context of rare diseases. This profile captures symptomatic conditions with temporal characteristics, complementing the HPO Assessment Observation profile."
 
 * insert PR_CS_VS_Version
 * insert Publisher
-* insert CRMIProfileMetadata
+// Das Elternprofil traegt seit Symptom 2027.0.0 eigene CRMI-Metadaten, siehe crmi.fsh
+* insert CRMIProfileMetadataInherited
 * ^experimental = false
 * ^status = #active
 
@@ -55,40 +61,38 @@ Description: "Profile for symptom-based conditions in the context of rare diseas
 * code ^short = "HPO-basierter Symptom-Erkrankungs-Code"
 * code ^definition = "Code zur Identifikation der Symptom-Erkrankung, vorzugsweise unter Verwendung von Human Phenotype Ontology (HPO) Codes"
 * code.coding MS 
-* code.coding ^slicing.discriminator.type = #pattern
-* code.coding ^slicing.discriminator.path = "$this"
-* code.coding ^slicing.rules = #open
-* code.coding ^slicing.description = "Slicing für verschiedene Codesysteme zur Symptom-Codierung"
-* code.coding ^slicing.ordered = false
-* code.coding contains
-    hpoCoding 0..1 MS and
-    snomedCoding 0..1 MS and
-    icd10GMCoding 0..1 MS and
-    mondoCoding 0..1 MS
+// Slicing (pattern auf $this, offen) und die Slices hpo, sct und icd10-gm kommen
+// seit Symptom 2027.0.0 vom Elternprofil. Bis dahin fuehrte dieses Profil eigene
+// Slices hpoCoding, snomedCoding und icd10GMCoding auf dieselben Systeme; neben
+// den geerbten traf ein Coding dann zwei Slices. Eigen bleibt nur mondoCoding.
+* code.coding[hpo] 0..1 MS
+* code.coding[sct] 0..1 MS
+* code.coding[icd10-gm] 0..1 MS
+* code.coding contains mondoCoding 0..1 MS
 
 // HPO Coding slice with pattern
-* code.coding[hpoCoding] ^short = "HPO Code für das Symptom"
-* code.coding[hpoCoding] ^definition = "Human Phenotype Ontology Code zur Beschreibung des phänotypischen Symptoms"
-* code.coding[hpoCoding] ^patternCoding.system = "http://purl.obolibrary.org/obo/hp.owl"
-* code.coding[hpoCoding].system 1..1
-* code.coding[hpoCoding].code 1..1
-* code.coding[hpoCoding].display MS
+* code.coding[hpo] ^short = "HPO Code für das Symptom"
+* code.coding[hpo] ^definition = "Human Phenotype Ontology Code zur Beschreibung des phänotypischen Symptoms"
+// Bevorzugte HPO-URI laut HL7-NamingSystem (THO), wie Alias $HPO, alle HPO-ValueSets
+// und Beispiele dieses Moduls. Bis 2026-11-12 stand hier die nicht bevorzugte
+// OBO-URI http://purl.obolibrary.org/obo/hp.owl, in die kein Coding des Moduls fiel.
+* code.coding[hpo].system 1..1
+* code.coding[hpo].code 1..1
+* code.coding[hpo].display MS
 
 // SNOMED CT Coding slice with pattern
-* code.coding[snomedCoding] ^short = "SNOMED CT Code für das Symptom"
-* code.coding[snomedCoding] ^definition = "SNOMED CT Code zur klinischen Beschreibung des Symptoms"
-* code.coding[snomedCoding] ^patternCoding.system = "http://snomed.info/sct"
-* code.coding[snomedCoding].system 1..1
-* code.coding[snomedCoding].code 1..1
-* code.coding[snomedCoding].display MS
+* code.coding[sct] ^short = "SNOMED CT Code für das Symptom"
+* code.coding[sct] ^definition = "SNOMED CT Code zur klinischen Beschreibung des Symptoms"
+* code.coding[sct].system 1..1
+* code.coding[sct].code 1..1
+* code.coding[sct].display MS
 
 // ICD-10-GM Coding slice with pattern
-* code.coding[icd10GMCoding] ^short = "ICD-10-GM Code für das Symptom"
-* code.coding[icd10GMCoding] ^definition = "ICD-10 German Modification Code für die Symptom-Klassifikation"
-* code.coding[icd10GMCoding] ^patternCoding.system = "http://fhir.de/CodeSystem/bfarm/icd-10-gm"
-* code.coding[icd10GMCoding].system 1..1
-* code.coding[icd10GMCoding].code 1..1
-* code.coding[icd10GMCoding].display MS
+* code.coding[icd10-gm] ^short = "ICD-10-GM Code für das Symptom"
+* code.coding[icd10-gm] ^definition = "ICD-10 German Modification Code für die Symptom-Klassifikation"
+* code.coding[icd10-gm].system 1..1
+* code.coding[icd10-gm].code 1..1
+* code.coding[icd10-gm].display MS
 
 // MONDO Coding slice with pattern - for international interoperability
 * code.coding[mondoCoding] ^short = "MONDO Code für das Symptom"
@@ -104,13 +108,18 @@ Description: "Profile for symptom-based conditions in the context of rare diseas
 * severity ^definition = "Schweregradbewertung der Symptom-Erkrankung unter Verwendung von HPO-Schweregrad-Werten"
 
 // Temporal constraints - key feature for symptom conditions
-* onset[x] only dateTime or Age or Period or Range or string
+// string entfaellt (2026-11-12): Die Lebensphase war bis dahin auf onsetString
+// gemappt, also Freitext ohne Kodierung. Sie liegt jetzt kodiert in der
+// fhir.de-Extension auf onsetRange (Slice Lebensphase-Beginn, geerbt aus dem Modul
+// Symptom 2027.0.0; in 2027.0.0-ballot lag sie auf onsetPeriod.start und .end).
+* onset[x] only dateTime or Age or Period or Range
 * onset[x] ^short = "Beginn der Symptom-Erkrankung"
-* onset[x] ^definition = "Geschätztes oder tatsächliches Datum, Alter, Zeitraum oder zeitliche Beschreibung, wann die Symptom-Erkrankung begann"
+* onset[x] ^definition = "Geschätztes oder tatsächliches Datum, Alter oder Zeitraum, wann die Symptom-Erkrankung begann. Die Lebensphase steht kodiert in der Extension lebensphase auf onsetRange."
+* onsetRange.extension[Lebensphase-Beginn] ^short = "Lebensphase bei Symptombeginn"
 
-* abatement[x] only dateTime or Age or Period or Range or string 
+* abatement[x] only dateTime or Age or Period or Range
 * abatement[x] ^short = "Auflösung der Symptom-Erkrankung"
-* abatement[x] ^definition = "Datum, Alter, Zeitraum oder zeitliche Beschreibung, wann die Symptom-Erkrankung abgeklungen ist oder in Remission ging"
+* abatement[x] ^definition = "Datum, Alter oder Zeitraum, wann die Symptom-Erkrankung abgeklungen ist oder in Remission ging"
 
 // Evidence constraints
 * evidence ^short = "Unterstützende Evidenz für die Symptom-Erkrankung"
@@ -138,16 +147,16 @@ Title: "Mapping FHIR zu Seltene Erkrankungen Logical Model"
 Source: MII_PR_Seltene_Symptom_Condition
 Target: "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/Seltene"
 * -> "anamneseUndDiagnostik.phaenotypisierung" "Phänotypisierung als Condition"
-* code.coding[hpoCoding] -> "anamneseUndDiagnostik.phaenotypisierung.hpoTerm" "HPO-Term des Symptoms"
-* code.coding[snomedCoding] -> "anamneseUndDiagnostik.phaenotypisierung" "SNOMED CT Symptom"
-* code.coding[icd10GMCoding] -> "anamneseUndDiagnostik.phaenotypisierung" "ICD-10-GM Symptom"
+* code.coding[hpo] -> "anamneseUndDiagnostik.phaenotypisierung.hpoTerm" "HPO-Term des Symptoms"
+* code.coding[sct] -> "anamneseUndDiagnostik.phaenotypisierung" "SNOMED CT Symptom"
+* code.coding[icd10-gm] -> "anamneseUndDiagnostik.phaenotypisierung" "ICD-10-GM Symptom"
 * code.coding[mondoCoding] -> "anamneseUndDiagnostik.phaenotypisierung" "MONDO Symptom (internationale Interoperabilität)"
 * severity -> "anamneseUndDiagnostik.phaenotypisierung.verlaufSymptom" "Schweregrad/Verlauf"
 * onsetDateTime -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.zeitraumSymptom" "Startdatum des Symptoms"
 * onsetPeriod.start -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.zeitraumSymptom" "Beginn Symptomzeitraum"
 * onsetPeriod.end -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.zeitraumSymptom" "Ende Symptomzeitraum"
 * onsetAge -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.alterSymptom" "Alter bei Symptombeginn"
-* onsetString -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.lebensphase" "Lebensphase Symptom"
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom.lebensphase" "Lebensphase bei Symptombeginn"
 * abatementDateTime -> "anamneseUndDiagnostik.phaenotypisierung.zeitraumSymptom" "Enddatum des Symptoms"
 * evidence.code -> "anamneseUndDiagnostik.phaenotypisierung.hpoTerm" "Unterstützende HPO-Symptome"
 * evidence.detail -> "anamneseUndDiagnostik.phaenotypisierung" "Verweis auf Beobachtungen"

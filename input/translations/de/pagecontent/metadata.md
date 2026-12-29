@@ -125,16 +125,21 @@ und wozu es dient.
 compose-Definition, die nicht jedes ValueSet dieses Moduls hat, und
 `kerndatensatz-basis` beansprucht es ebenfalls nur bei einem von vierzehn.
 
-> **Offener Punkt für den Ballot:** Drei Profile leiten von einem Profil eines
-> Nachbarmoduls ab — die beiden Diagnoseprofile vom `Diagnose`-Profil aus
-> `kerndatensatz-base`, die Therapieempfehlung vom `MedicationRequest`-Profil aus
-> `kerndatensatz-medikation`. Eine abgeleitete `StructureDefinition` erbt die
-> Metadaten-Extensions ihres Elternprofils, und die nennen den Autor des
-> **Elternmoduls**. Diese drei beanspruchen deshalb nur die CRMI-Profile und
-> wiederholen die Metadaten nicht: Ein andersartiger Wert lässt sich am selben
-> Extension-Index nicht ersetzen, ohne dass beide stehen bleiben. Ob ein
-> abgeleitetes Profil die Governance-Metadaten seines Elternmoduls überhaupt erben
-> sollte, ist eine Frage der MII-weiten Konventionen und nicht dieses Moduls.
+> **Offener Punkt:** Sechs Profile leiten von einem Profil eines Nachbarmoduls ab —
+> die beiden Diagnoseprofile vom `Diagnose`-Profil aus `kerndatensatz-base`, die
+> Therapieempfehlung vom `MedicationRequest`-Profil aus
+> `kerndatensatz-medikation`, das Symptomprofil vom Modul Symptom, die
+> Familienanamnese vom Modul Molekulargenetik und die Studieneinschluss-Anfrage
+> vom Modul Medizinische Forschungsvorhaben. Eine abgeleitete
+> `StructureDefinition` erbt die Metadaten-Extensions ihres Elternprofils, und die
+> nennen den Autor des **Elternmoduls**. Diese sechs beanspruchen deshalb nur die
+> CRMI-Profile und wiederholen die Metadaten nicht: Ein andersartiger Wert lässt
+> sich am selben Extension-Index nicht ersetzen, ohne dass beide stehen bleiben.
+> Ob ein abgeleitetes Profil die Governance-Metadaten seines Elternmoduls
+> überhaupt erben sollte, ist eine Frage der MII-weiten Konventionen und nicht
+> dieses Moduls. Eine Alternative, die für eine spätere Version geprüft wird:
+> diese Profile ohne Ableitung definieren und den Bezug zum Profil des
+> Nachbarmoduls stattdessen ausdrücklich angeben.
 {: .ig-highlight .ig-highlight-grey}
 
 ##### CodeSystem-Supplements
@@ -154,7 +159,7 @@ Das menschenlesbare Versionsschema beschreibt die Seite
 Politik als CRMI-Metadaten ausgedrückt wird.
 
 Das Modul verwendet die Kalender-Versionierung in der SemVer-kompatiblen
-numerischen Form `JJJJ.MINOR.PATCH[-label]`, derzeit `2027.0.0-ballot`. Das
+numerischen Form `JJJJ.MINOR.PATCH[-label]`, derzeit `2027.0.0`. Das
 Kalenderjahr dient als CRMI-`<major>`-Komponente; `MINOR` und `PATCH` behalten
 ihre übliche additive bzw. korrigierende Bedeutung. Stabile Versionen lassen
 sich damit über den deklarierten Versionsalgorithmus `semver` vergleichen. Labels

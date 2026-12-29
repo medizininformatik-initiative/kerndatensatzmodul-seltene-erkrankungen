@@ -7,6 +7,8 @@ Das zugehörige Logical Model ist in der Artefakt-Übersicht abrufbar (siehe [Ar
 > **Written during migration - review before release.** Das Logical Model des Moduls ist derzeit nicht Teil des Builds (Quelle: `disabled/mii-lm-seltene.fsh.disabled`); die Datensatzbeschreibung oben ist maßgeblich.
 {: .ig-highlight .ig-highlight-blue}
 
+Die Zuordnung des Klinischen Datenkranzes (KDK) des Modellvorhabens Genomsequenzierung zu den Profilen dieses Moduls hat eine eigene Seite: [Mapping Modellvorhaben Genomsequenzierung](mapping-mvgenomseq.html).
+
 <!-- BEGIN GENERATED: logical-model-table (scripts/generate-lm-table.py) -->
 
 Die folgende Tabelle wird aus dem publizierten Logical Model (`mii-lm-seltene`) erzeugt und listet jedes Datenelement mit Kardinalität, Typ und Beschreibung. Die Einrückung bildet die Verschachtelung ab.
@@ -39,10 +41,10 @@ Die folgende Tabelle wird aus dem publizierten Logical Model (`mii-lm-seltene`) 
 | &nbsp;&nbsp;&nbsp;&nbsp;`methodeDiagnosestellung` | 0..* | code | Gibt an, welche Methode zur Diagnosestellung verwendet wurde. |
 | `koerperlicheUntersuchung` | 0..* | BackboneElement | Körperliche Untersuchung |
 | &nbsp;&nbsp;&nbsp;&nbsp;`koerpergewicht` | 0..* | BackboneElement | Körpergewicht |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`koerpergewicht` | 0..1 | decimal | Körpergewicht des SE-Patienten in kg (aus MII ICU Modul). |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`koerpergewicht` | 0..1 | decimal | Körpergewicht des SE-Patienten in kg (nach ISiK Vitalparameter, ISiKKoerpergewicht). |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`datumKoerpergewicht` | 0..1 | dateTime | Datum der Körpergewichtsmessung. |
 | &nbsp;&nbsp;&nbsp;&nbsp;`koerpergroesse` | 0..* | BackboneElement | Körpergröße |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`koerpergroesse` | 0..1 | decimal | Körpergröße des SE-Patienten in cm (aus MII ICU Modul). |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`koerpergroesse` | 0..1 | decimal | Körpergröße des SE-Patienten in cm (nach ISiK Vitalparameter, ISiKKoerpergroesse). |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`datumKoerpergroesse` | 0..1 | dateTime | Datum der Körpergrößenmessung. |
 | &nbsp;&nbsp;&nbsp;&nbsp;`bmi` | 0..* | BackboneElement | BMI |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`bmi` | 0..1 | decimal | BMI des SE-Patienten. |

@@ -166,15 +166,9 @@ The bootstrap printed it; the essentials:
    server and does not fail.
 4. **Release announcements (optional):** add `ZULIP_API_KEY` to announce your
    module's CalVer releases to the MII Zulip.
-5. **Vendored IG template (while the template repos have not moved):** set the
-   repository variable `IG_TEMPLATE_REPO_URL` to the clone URL of
-   `ig-template-mii-kds`, so `sync-ig-template.yml` keeps your `ig-template/`
-   mirror current:
-
-   ```sh
-   gh variable set IG_TEMPLATE_REPO_URL --repo <your-org>/<your-module-repo> \
-     --body "https://github.com/<template-host-org>/ig-template-mii-kds.git"
-   ```
+5. **IG template:** nothing to set. `ig.ini` references
+   [`ig-template-mii-kds`](https://github.com/medizininformatik-initiative/ig-template-mii-kds) by URL; there is
+   no vendored `ig-template/` folder and no sync workflow.
 
    `<your-org>` is where **your module** lives; `<template-host-org>` is where
    `ig-template-mii-kds` lives (currently `forschungsgruppe-digital-health`) —

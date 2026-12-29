@@ -62,7 +62,7 @@ function targetEntry(overrides = {}) {
   };
 }
 
-function fixture(entry = targetEntry()) {
+function fixture(entry = targetEntry(), requestOverride = request) {
   const root = mkdtempSync(join(tmpdir(), "ig-registry-entry-"));
   const registry = join(root, "fhir-ig-list.json");
   const requestFile = join(root, "publication-request.json");
@@ -76,7 +76,7 @@ function fixture(entry = targetEntry()) {
   const entrySource = JSON.stringify(entry);
   const source = `{ "guides" : [${JSON.stringify(unrelated)},\n  ${entrySource}] }\n`;
   writeFileSync(registry, source);
-  writeFileSync(requestFile, JSON.stringify(request));
+  writeFileSync(requestFile, JSON.stringify(requestOverride));
   writeFileSync(packageFile, JSON.stringify(packageMetadata));
   return {
     registry,
@@ -139,6 +139,67 @@ test("validates an entry that is already corrected", () => {
   assert.equal(readFileSync(files.registry, "utf8"), files.source);
 });
 
+test("accepts the \"<sequence> <Status>\" edition name a non-release publication gets", () => {
+  // The Publisher appends the status to the sequence whenever it is not "release":
+  // a ballot candidate publishes as "2026 Draft". The public FHIR IG registry carries
+  // 82 such editions ("STU 1 Ballot", "Releases Draft"). Comparing against the bare
+  // sequence rejected every ballot, which is when a module most needs to publish.
+  const draftRequest = { ...request, status: "draft" };
+  const entry = targetEntry({ history, language: ["en", "de"] });
+  entry.editions[0].name = `${request.sequence} Draft`;
+
+  const files = fixture(entry, draftRequest);
+  const result = fixIgRegistryEntry(
+    files.registry,
+    files.requestFile,
+    files.packageFile,
+    canonical,
+    history,
+    ["en", "de"],
+  );
+
+  assert.equal(result.changed, false);
+});
+
+test("still demands the bare sequence when the publication status is release", () => {
+  const releaseRequest = { ...request, status: "release" };
+  const entry = targetEntry({ history, language: ["en", "de"] });
+  entry.editions[0].name = `${request.sequence} Draft`;
+
+  const files = fixture(entry, releaseRequest);
+  assert.throws(
+    () =>
+      fixIgRegistryEntry(
+        files.registry,
+        files.requestFile,
+        files.packageFile,
+        canonical,
+        history,
+        ["en", "de"],
+      ),
+    /edition\.name/,
+  );
+});
+
+for (const status of ["trial-use", "update"]) {
+  test(`demands the bare sequence for status ${status}, as for release`, () => {
+    // The Publisher appends the status only outside release, trial-use and
+    // update; a trial-use publication is named by the bare sequence.
+    const statusRequest = { ...request, status };
+    const entry = targetEntry({ history, language: ["en", "de"] });
+    const files = fixture(entry, statusRequest);
+    const result = fixIgRegistryEntry(
+      files.registry,
+      files.requestFile,
+      files.packageFile,
+      canonical,
+      history,
+      ["en", "de"],
+    );
+    assert.equal(result.changed, false);
+  });
+}
+
 test("rejects placeholder or mismatched generated metadata before writing", () => {
   const placeholder = fixture(targetEntry({ authority: "??" }));
   assert.throws(
@@ -179,34 +240,6 @@ test("rejects placeholder or mismatched generated metadata before writing", () =
         ["en", "de"],
       ),
     /edition\.name/,
-  );
-
-  // Eine Ballot-Publikation darf " Ballot" an die sequence anhaengen — so
-  // benennt der IG Publisher sie, und so stehen 68 Editionen in der echten
-  // FHIR-IG-Registry ("STU 3 Ballot", "STU1 Ballot", ...). Die Pruefung verlangte
-  // frueher Gleichheit mit der sequence und brach jede Ballot-Publikation ab.
-  const ballotEdition = fixture(
-    targetEntry({
-      editions: [
-        {
-          name: `${request.sequence} Ballot`,
-          "ig-version": request.version,
-          package: `${packageId}#${request.version}`,
-          "fhir-version": ["4.0.1"],
-          url: request.path,
-        },
-      ],
-    }),
-  );
-  assert.doesNotThrow(() =>
-    fixIgRegistryEntry(
-      ballotEdition.registry,
-      ballotEdition.requestFile,
-      ballotEdition.packageFile,
-      canonical,
-      history,
-      ["en", "de"],
-    ),
   );
 
   const wrongFhirVersion = fixture(

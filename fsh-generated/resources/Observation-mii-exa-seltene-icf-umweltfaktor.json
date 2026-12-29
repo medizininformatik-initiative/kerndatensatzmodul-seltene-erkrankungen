@@ -3,7 +3,7 @@
   "id": "mii-exa-seltene-icf-umweltfaktor",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0-ballot"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0"
     ]
   },
   "category": [
@@ -42,10 +42,10 @@
     "coding": [
       {
         "code": "e1201",
-        "system": "http://hl7.org/fhir/sid/icf",
-        "display": "Assistive products and technology for personal indoor and outdoor mobility and transportation"
+        "system": "http://hl7.org/fhir/sid/icf"
       }
-    ]
+    ],
+    "text": "Hilfsprodukte und unterstützende Technologien zur persönlichen Mobilität drinnen und draußen und zum Transport"
   },
   "subject": {
     "reference": "Patient/mii-exa-seltene-patient-sma-001"

@@ -2,6 +2,7 @@ Alias: $SCT = http://snomed.info/sct
 Alias: $ICD10GM = http://fhir.de/CodeSystem/bfarm/icd-10-gm
 Alias: $ICDO3 = http://terminology.hl7.org/CodeSystem/icd-o-3
 Alias: $LNC = http://loinc.org
+Alias: $HGVS = http://varnomen.hgvs.org
 Alias: $UICC = https://www.uicc.org/resources/tnm
 Alias: $UCUM =  http://unitsofmeasure.org
 Alias: $ATC_DE = http://fhir.de/CodeSystem/bfarm/atc
@@ -45,7 +46,7 @@ Alias: $observation-category = http://terminology.hl7.org/CodeSystem/observation
 // die Begruendung steht im Kopf jenes Profils.
 
 // ---- Template-Aliases (mii-kds-module-template v0.11.3, per-Definition-Merge; Modul-Definitionen gewinnen) ----
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 Alias: $loinc = http://loinc.org
 Alias: $icd-10 = http://hl7.org/fhir/sid/icd-10

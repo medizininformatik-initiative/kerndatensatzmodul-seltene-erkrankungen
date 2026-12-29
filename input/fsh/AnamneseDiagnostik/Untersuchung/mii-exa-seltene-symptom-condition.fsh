@@ -24,11 +24,9 @@ Description: "Example of a symptom condition in the context of rare diseases usi
 * subject = Reference(mii-exa-seltene-patient)
 * subject.display = "Example Patient"
 
-// Temporal information - onset at age 15
-* onsetAge.value = 15
-* onsetAge.unit = "years"
-* onsetAge.system = $UCUM
-* onsetAge.code = #a
+// Zeitlicher Bezug: Beginn in der Adoleszenz, Lebensphase kodiert in der
+// fhir.de-Extension auf onsetRange (Slice Lebensphase-Beginn, geerbt aus dem Modul Symptom)
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept = $SCT#263659003 "Adolescence (qualifier value)"
 
 // Recorded date
 * recordedDate = "2024-01-15"

@@ -122,16 +122,21 @@ outside the guide — still states who is responsible for it and what it is for.
 definition that not every value set of this module has, and `kerndatensatz-basis`
 likewise claims it on only one of fourteen.
 
-> **Open point for the ballot:** three profiles derive from a profile of a
-> neighbouring module — the two diagnosis profiles from the `Diagnose` profile of
-> `kerndatensatz-base`, the therapy recommendation from the `MedicationRequest`
-> profile of `kerndatensatz-medikation`. A derived `StructureDefinition` inherits
-> the metadata extensions of its parent, and those name the **parent module's**
-> author. These three therefore claim only the CRMI profiles and do not restate
-> the metadata: a value of a different type cannot be overwritten at the same
-> extension index without both remaining in place. Whether a derived profile
-> should inherit its parent module's governance metadata at all is a question for
-> the MII-wide conventions, not for this module.
+> **Open point:** six profiles derive from a profile of a neighbouring module —
+> the two diagnosis profiles from the `Diagnose` profile of `kerndatensatz-base`,
+> the therapy recommendation from the `MedicationRequest` profile of
+> `kerndatensatz-medikation`, the symptom profile from the Symptom module, the
+> family history from the Molecular Genetics module and the study enrollment
+> request from the Research Study module. A derived
+> `StructureDefinition` inherits the metadata extensions of its parent, and those
+> name the **parent module's** author. These six therefore claim only the CRMI
+> profiles and do not restate the metadata: a value of a different type cannot be
+> overwritten at the same extension index without both remaining in place.
+> Whether a derived profile should inherit its parent module's governance
+> metadata at all is a question for the MII-wide conventions, not for this
+> module. One alternative under consideration for a later version is to define
+> these profiles without derivation and to state the relation to the neighbouring
+> module's profile explicitly instead.
 {: .ig-highlight .ig-highlight-grey}
 
 ##### CodeSystem supplements
@@ -151,7 +156,7 @@ The human-readable version scheme is described on the
 is expressed as CRMI metadata.
 
 The module uses calendar versioning in the SemVer-compatible numeric form
-`YYYY.MINOR.PATCH[-label]`, currently `2027.0.0-ballot`. The calendar year
+`YYYY.MINOR.PATCH[-label]`, currently `2027.0.0`. The calendar year
 serves as the CRMI `<major>` component; `MINOR` and `PATCH` keep their usual
 additive and corrective semantics. Stable versions can therefore be compared
 using the declared `semver` version algorithm. Labels carry pre-release or build

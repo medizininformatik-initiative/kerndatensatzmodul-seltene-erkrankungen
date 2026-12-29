@@ -21,11 +21,11 @@ description: "FHIR profiles for representing rare disease data (phenotyping, fam
 status: active # draft | active | retired | unknown
 # MII CalVer YYYY.n.n; Ziel-Version 2027.0.0-ballot = User-Entscheid 2026-08-28
 # (Quelle: 2026.0.1). Analog Modul Bildgebung.
-version: "2027.0.0-ballot"
+version: "2027.0.0"
 packageId: de.medizininformatikinitiative.kerndatensatz.seltene
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: "2022+"
-releaseLabel: ballot # Ballotfassung. Bis 2027.0.0-ballot.rc1 stand hier ci-build,
+releaseLabel: release # Finale Fassung 2027.0.0; die Ballotfassung trug ballot. Bis 2027.0.0-ballot.rc1 stand hier ci-build,
                      # was fuer eine formale Publikation falsch ist. kerndatensatz-base
                      # fuehrt fuer seine Ballotfassung ebenfalls status=ballot und
                      # Release-Label=ballot (geprueft 2026-09-13 im dortigen QA-Report).
@@ -50,7 +50,7 @@ license: CC-BY-4.0
 # Nicht zu verwechseln mit approvalDate weiter unten: das steht auf 2026-09-02
 # und bezeichnet den Tag, an dem der Inhalt freigegeben wurde, nicht den Tag der
 # Veroeffentlichung. Beide duerfen auseinanderliegen und tun es hier.
-date: "2026-09-14" # Publikationstag der Ballotfassung
+date: "2026-12-18" # Publikationstag der Version 2027.0.0
 jurisdiction: urn:iso:std:iso:3166#DE "Germany" # package.json nutzt m49#276 (ebenfalls DE) — Template-Idiom übernommen
 publisher:
   name: Medizininformatik Initiative
@@ -74,7 +74,9 @@ extension:
     # LESART: Freigabe des BALLOT-ENTWURFS durch den Modulverantwortlichen, NICHT
     # eine Release-Freigabe durch die TF-KDS. Letztere waere fuer ein formales
     # Release nachzutragen.
-    valueDate: "2026-09-02"
+    # Version 2027.0.0: Freigabe- und Publikationsdatum sind derselbe Tag,
+    # 2026-12-18 (Entscheid des Modulverantwortlichen vom 2026-12-28).
+    valueDate: "2026-12-18"
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
     valueCode: shareable
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
@@ -83,6 +85,7 @@ extension:
     valueCodeableConcept:
       coding:
         - system: http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes
+          version: 3.0.0
           code: package
           display: Package
   # Package provenance: wiederholt packageId, version und canonical.
@@ -91,7 +94,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.seltene
       - url: version
-        valueString: "2027.0.0-ballot"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene
   - url: http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod
@@ -200,26 +203,41 @@ dependencies:
   # Umstellung nennt keine erzeugte Ressource mehr modul-icu. Spart 124
   # Ressourcen im Restore. Die Begruendung im Kopf jenes Profils.
   # war 2026.0.0
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # Quelle: 2026.0.x
-  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.0-ballot.1
+  de.medizininformatikinitiative.kerndatensatz.molgen: 2027.0.2
+  # Genomics Reporting, wie molgen 2027.0.2 es pinnt. Direkt gefuehrt, seit die
+  # Varianten-Beispiele MII_PR_MolGen_Variante beanspruchen: SUSHI laedt
+  # transitive Abhaengigkeiten nicht und findet sonst dessen Datentyp-Profile nicht.
+  hl7.fhir.uv.genomics-reporting: 3.0.0
   # war 2026.0.2
-  de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.studie: 2027.0.0
   # war 2026.0.1
-  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
   # Quelle: 2026.0.x
-  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
+  # Symptom / Klinischer Phaenotyp, aufgenommen 2026-11-12 (Nutzerentscheid). Bis
+  # dahin erbte mii-pr-seltene-symptom-condition direkt von Condition, weil vom
+  # Symptom-Modul nur ein Release Candidate vorlag (Issue #32, 2026-07-01). Mit
+  # 2027.0.0-ballot hat es denselben Stand wie base, studie und medikation, und
+  # sein Condition-Profil traegt die Lebensphase (fhir.de) auf onsetPeriod.start
+  # und .end — das Element, das dem SE-Symptomprofil fehlte.
+  # 2026-12-28: meta, studie, base, medikation und symptom auf die finale
+  # 2027.0.0. Base und Symptom fuehren die Lebensphase dort auf onsetRange
+  # (Slice Lebensphase-Beginn); die SE-Profile sind nachgezogen. molgen steht
+  # auf 2027.0.2, dem ersten veroeffentlichten 2027er-Stand (eine 2027.0.0 gibt es nicht).
+  de.medizininformatikinitiative.kerndatensatz.symptom: 2027.0.0
   # ── Template-Maschinerie (Gate A dokumentiert, Skill Schritt 3) ────────────
   # CRMI — verlangt von den meta.profile-Claims oben.
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   # THO direkt gepinnt — Injection-Guard; 7.3.0 kennt den Code 'package' des
   # artifact-version-policy-CS (behebt die bekannten Baseline-THO-Fehler).
   # THO und Extensions Pack laufen im Gleichschritt mit meta — meta ist dafuer
   # die Quelle der Wahrheit der Modulfamilie (scripts/meta-pin-drift.mjs prueft
   # das). Standen bis 2026-09-13 auf 7.3.0 bzw. 5.3.0 und lagen damit VOR meta;
   # mit meta 2027.0.0-ballot sind es 7.1.0 und 5.2.0. SUSHI 0/0 nach dem Angleich.
-  hl7.terminology.r4: 7.1.0
-  hl7.fhir.uv.extensions.r4: 5.2.0
+  hl7.terminology.r4: 7.5.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 pages:
   index.md:
     title: Home
@@ -245,6 +263,8 @@ pages:
     title: Capability Statements
   logical-models.md:
     title: Datasets and Descriptions
+    mapping-mvgenomseq.md:
+      title: Mapping Genome Sequencing Model Project (KDK)
   value-sets.md:
     title: Value Sets
   code-systems.md:
@@ -284,6 +304,7 @@ parameters:
   # Kein Modul hat es je gewechselt.
   special-url:
     - https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/Seltene
+    - https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/SelteneMVGenomSeq
     - https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CapabilityStatement/metadata
   path-resource:
     - input/predefined-resources

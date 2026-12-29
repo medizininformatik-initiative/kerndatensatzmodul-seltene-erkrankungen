@@ -3,7 +3,7 @@
   "id": "mii-exa-seltene-icf-koerperfunktion",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0-ballot"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0"
     ]
   },
   "category": [
@@ -42,10 +42,10 @@
     "coding": [
       {
         "code": "b730",
-        "system": "http://hl7.org/fhir/sid/icf",
-        "display": "Muscle power functions"
+        "system": "http://hl7.org/fhir/sid/icf"
       }
-    ]
+    ],
+    "text": "Funktionen der Muskelkraft"
   },
   "subject": {
     "reference": "Patient/mii-exa-seltene-patient-sma-001"
