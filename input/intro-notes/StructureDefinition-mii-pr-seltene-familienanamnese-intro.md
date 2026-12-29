@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation (en) of intro note; Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/Familienanamnese/Familienanamnese-FamilyMemberHistory.page.md (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
 This profile describes the family history in the context of rare diseases. It enables the structured recording of diseases in family members, with a particular focus on genetic and hereditary components of rare diseases.
 
 **Important:** A **separate FamilyMemberHistory resource** is created for **each family member**. A family member can have several diseases, all of which are documented in the same resource under `condition`. To document the **death of the index patient** due to a rare disease, a FamilyMemberHistory resource with `relationship.coding[snomed] = 116154003 | Patient |` can also be created (see section "For the index patient" below).
@@ -95,3 +94,5 @@ The elements of the logical data model are mapped to the FamilyMemberHistory pro
 **Search parameters** are declared module-wide in the [CapabilityStatement](CapabilityStatement-mii-cps-seltene-capabilitystatement.html) &mdash; machine-readable and complete there, rather than repeated by hand per profile.
 
 Example instances are linked in the "Examples" section of the profile page.
+
+<!-- TODO:REVIEW machine translation (en) of intro note; Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/Familienanamnese/Familienanamnese-FamilyMemberHistory.page.md (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->

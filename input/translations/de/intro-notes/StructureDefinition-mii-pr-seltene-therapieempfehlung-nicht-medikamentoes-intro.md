@@ -1,4 +1,3 @@
-<!-- Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/TherapieUndForschung/Therapie/StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.html (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
 Dieses Profil beschreibt eine **nicht-medikamentöse Therapieempfehlung** für Patienten mit Seltenen Erkrankungen. Es basiert auf der FHIR-Ressource ServiceRequest und umfasst operative Eingriffe, Ernährungstherapien, Physiotherapie, genetische Beratung und weitere nicht-medikamentöse Interventionen.
 
 ### Anwendungsfälle
@@ -73,3 +72,5 @@ Beispielinstanzen sind auf der Profilseite im Abschnitt „Examples" verlinkt.
 - [Therapieempfehlung-Medikamentoes](StructureDefinition-mii-pr-seltene-therapieempfehlung.html) - Für medikamentöse Therapien
 - [Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.html) - Übergeordneter Therapieplan
 - [Studieneinschluss-Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.html) - Für Studienteilnahme-Empfehlungen
+
+<!-- Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/TherapieUndForschung/Therapie/StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.html (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
