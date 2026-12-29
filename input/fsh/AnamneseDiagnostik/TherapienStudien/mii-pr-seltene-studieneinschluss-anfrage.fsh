@@ -1,11 +1,15 @@
 Profile: MII_PR_Seltene_Studieneinschluss_Anfrage
-Parent: ServiceRequest
+// Seit 2027.0.0 abgeleitet vom Profil des Moduls Studie (dort seit dem Ballot
+// 2027 definiert). Geerbt werden status/intent/subject MS, Kategorie und Code
+// (SNOMED 110465008 / 702475000) sowie die supportingInfo-Slices Studie und
+// Proband. Hier ergaenzt: statusReason, intent = proposal, Prioritaet, Publikation.
+Parent: https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studieneinschluss-anfrage
 Id: mii-pr-seltene-studieneinschluss-anfrage
 Title: "MII PR SE Studieneinschluss Anfrage"
 Description: "Anfrage zum Studieneinschluss"
 * insert PR_CS_VS_Version
 * insert Publisher
-* insert CRMIProfileMetadata
+* insert CRMIProfileMetadataInherited
 * ^experimental = false
 * ^status = #active
 
@@ -25,30 +29,8 @@ Description: "Anfrage zum Studieneinschluss"
 
 * intent = #proposal (exactly)
 
-* category 1..1 MS
-* category = $SCT#110465008 "Clinical trial (procedure)" (exactly)
-
-
-* code 1..1 MS
-* code ^short = "Studieneinschlussempfehlung"
-* code ^definition = "Empfehlung zum Einschluss in eine Studie"
-* code = $SCT#702475000 "Referral to clinical trial (procedure)" (exactly)
-
 * reasonReference 0..* MS
 //* reasonReference only Reference(MII_PR_MTB_Diagnose_Primaertumor or Condition)
-
-* supportingInfo 0..* MS
-* supportingInfo ^slicing.discriminator.type = #type
-* supportingInfo ^slicing.discriminator.path = "$this"
-* supportingInfo ^slicing.rules = #open
-* supportingInfo ^slicing.description = "Slice für Referenz auf eine Studie"
-* supportingInfo ^slicing.ordered = false
-
-* supportingInfo contains Studie 0..* MS
-* supportingInfo[Studie] only Reference(
-    MII_PR_Studie_Studie or
-    ResearchStudy
-)
 
 * extension contains
     MII_EX_Seltene_Empfehlung_Prioritaet named Prioritaet 0..1 MS and

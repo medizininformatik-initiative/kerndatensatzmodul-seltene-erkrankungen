@@ -122,13 +122,14 @@ outside the guide — still states who is responsible for it and what it is for.
 definition that not every value set of this module has, and `kerndatensatz-basis`
 likewise claims it on only one of fourteen.
 
-> **Open point:** five profiles derive from a profile of a neighbouring module —
+> **Open point:** six profiles derive from a profile of a neighbouring module —
 > the two diagnosis profiles from the `Diagnose` profile of `kerndatensatz-base`,
 > the therapy recommendation from the `MedicationRequest` profile of
-> `kerndatensatz-medikation`, the symptom profile from the Symptom module and the
-> family history from the Molecular Genetics module. A derived
+> `kerndatensatz-medikation`, the symptom profile from the Symptom module, the
+> family history from the Molecular Genetics module and the study enrollment
+> request from the Research Study module. A derived
 > `StructureDefinition` inherits the metadata extensions of its parent, and those
-> name the **parent module's** author. These five therefore claim only the CRMI
+> name the **parent module's** author. These six therefore claim only the CRMI
 > profiles and do not restate the metadata: a value of a different type cannot be
 > overwritten at the same extension index without both remaining in place.
 > Whether a derived profile should inherit its parent module's governance
