@@ -206,16 +206,16 @@ Die Studie-Profile des Moduls Seltene Erkrankungen ermöglichen die strukturiert
 
 #### Abgrenzung zum Modul Medizinische Forschungsvorhaben
 
-> **Hinweis:** Detaillierte Informationen zu medizinischen Forschungsvorhaben und Studien werden im [Modul Medizinische Forschungsvorhaben](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) der Medizininformatik-Initiative abgebildet. 
+> **Hinweis:** Detaillierte Informationen zu medizinischen Forschungsvorhaben und Studien werden im [Modul Medizinische Forschungsvorhaben](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/) der Medizininformatik-Initiative abgebildet. 
 >
-> Das Profil **Studieneinschluss-Anfrage** ist jedoch derzeit nicht im Modul Medizinische Forschungsvorhaben enthalten und wird daher hier im Modul Seltene Erkrankungen definiert. Dieses Profil basiert auf dem entsprechenden [Studieneinschluss-Anfrage Profil aus dem MTB-Modul](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html) und wurde für die Anforderungen bei seltenen Erkrankungen angepasst.
+> Seit Version 2027.0.0 definiert das Modul Medizinische Forschungsvorhaben eine eigene Studieneinschlussempfehlung, [MII PR Studie Studieneinschluss Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/de/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html), mit derselben Kategorie und demselben Code. Das Profil **Studieneinschluss-Anfrage** des Moduls Seltene Erkrankungen bleibt in dieser Version daneben bestehen: Es wurde hier definiert, als das Modul Medizinische Forschungsvorhaben kein solches Profil enthielt, basiert auf dem entsprechenden [Studieneinschluss-Anfrage Profil aus dem MTB-Modul](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html) und ergänzt die Extensions für Priorität und Publikation einer Empfehlung. Es leitet nicht vom Profil des Moduls Medizinische Forschungsvorhaben ab; wie sich beide zueinander verhalten, wird in einer späteren Version geklärt.
 
 #### Übersicht der Studie-Profile
 
 ##### Studieninformationen
 - **ResearchStudy**: Basisprofil für Studieninformationen
   - Dokumentiert grundlegende Studiendetails
-  - Verknüpfung zu detaillierten Informationen im Modul [Medizinische Forschungsvorhaben] https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html
+  - Verknüpfung zu detaillierten Informationen im Modul [Medizinische Forschungsvorhaben] https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/
 
 ##### Studieneinschluss
 - [**Studieneinschluss-Anfrage**](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.html) - ServiceRequest-basiertes Profil
