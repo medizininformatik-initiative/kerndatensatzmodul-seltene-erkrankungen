@@ -125,13 +125,14 @@ und wozu es dient.
 compose-Definition, die nicht jedes ValueSet dieses Moduls hat, und
 `kerndatensatz-basis` beansprucht es ebenfalls nur bei einem von vierzehn.
 
-> **Offener Punkt:** Fünf Profile leiten von einem Profil eines Nachbarmoduls ab —
+> **Offener Punkt:** Sechs Profile leiten von einem Profil eines Nachbarmoduls ab —
 > die beiden Diagnoseprofile vom `Diagnose`-Profil aus `kerndatensatz-base`, die
 > Therapieempfehlung vom `MedicationRequest`-Profil aus
-> `kerndatensatz-medikation`, das Symptomprofil vom Modul Symptom und die
-> Familienanamnese vom Modul Molekulargenetik. Eine abgeleitete
+> `kerndatensatz-medikation`, das Symptomprofil vom Modul Symptom, die
+> Familienanamnese vom Modul Molekulargenetik und die Studieneinschluss-Anfrage
+> vom Modul Medizinische Forschungsvorhaben. Eine abgeleitete
 > `StructureDefinition` erbt die Metadaten-Extensions ihres Elternprofils, und die
-> nennen den Autor des **Elternmoduls**. Diese fünf beanspruchen deshalb nur die
+> nennen den Autor des **Elternmoduls**. Diese sechs beanspruchen deshalb nur die
 > CRMI-Profile und wiederholen die Metadaten nicht: Ein andersartiger Wert lässt
 > sich am selben Extension-Index nicht ersetzen, ohne dass beide stehen bleiben.
 > Ob ein abgeleitetes Profil die Governance-Metadaten seines Elternmoduls

@@ -279,7 +279,7 @@ RuleSet: CRMICodeSystemMetadata
 
 // ── Profile mit MII-Elternprofil ─────────────────────────────────────────────
 //
-// Fuenf Profile leiten nicht von einer nackten FHIR-Ressource ab, sondern von
+// Sechs Profile leiten nicht von einer nackten FHIR-Ressource ab, sondern von
 // einem Profil eines Nachbarmoduls:
 //
 //   MII_PR_Seltene_ClinicalDiagnosis   → base   .../modul-diagnose/…/Diagnose
@@ -287,6 +287,7 @@ RuleSet: CRMICodeSystemMetadata
 //   MII_PR_Seltene_Therapieempfehlung  → medikation .../MedicationRequest
 //   MII_PR_Seltene_Familienanamnese    → molgen .../familienanamnese
 //   MII_PR_Seltene_Symptom_Condition   → symptom (seit symptom 2027.0.0, 2026-12-28)
+//   MII_PR_Seltene_Studieneinschluss_Anfrage → studie (seit 2026-12-29)
 //
 // Die Familienanamnese kam am 2026-09-13 dazu, nicht durch eine Aenderung hier:
 // molgen hat mit 2027.0.0-ballot.rc3 selbst CRMI auf seine Artefakte gelegt und
