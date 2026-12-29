@@ -1,4 +1,3 @@
-<!-- Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/TherapieUndForschung/Therapie/StructureDefinition-mii-pr-seltene-therapieempfehlung.html (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
 Dieses Profil beschreibt eine **medikamentöse Therapieempfehlung** für Patienten mit Seltenen Erkrankungen. Es basiert auf der FHIR-Ressource MedicationRequest und umfasst systemische, gezielte, präventive und gentherapeutische Behandlungsansätze.
 
 ### Anwendungsfälle
@@ -64,3 +63,5 @@ Beispielinstanzen sind auf der Profilseite im Abschnitt „Examples" verlinkt.
 - [Therapieempfehlung-Kombination](StructureDefinition-mii-pr-seltene-therapieempfehlung-kombination.html) - Für Kombinationstherapien
 - [Therapieempfehlung-Nicht-Medikamentoes](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.html) - Für nicht-medikamentöse Therapien
 - [Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.html) - Übergeordneter Therapieplan
+
+<!-- Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/TherapieUndForschung/Therapie/StructureDefinition-mii-pr-seltene-therapieempfehlung.html (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->

@@ -422,7 +422,6 @@ MII PR SE Familienanamnese
 
 <div style="display:inline-block" markdown="1">
 
-<!-- Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/Familienanamnese/Familienanamnese-FamilyMemberHistory.page.md (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
 <p>Dieses Profil beschreibt die Familienanamnese im Kontext Seltener Erkrankungen. Es ermöglicht die strukturierte Erfassung von Erkrankungen bei Familienmitgliedern, insbesondere mit Fokus auf genetische und erbliche Komponenten seltener Erkrankungen.</p>
 
 <p><strong>Wichtig:</strong> Für <strong>jedes Familienmitglied</strong> wird eine <strong>separate FamilyMemberHistory-Ressource</strong> erstellt. Ein Familienmitglied kann mehrere Erkrankungen haben, die alle in derselben Ressource unter <code class="language-plaintext highlighter-rouge">condition</code> dokumentiert werden. Für die Dokumentation des <strong>Todes des Indexpatienten</strong> durch eine seltene Erkrankung kann ebenfalls eine FamilyMemberHistory-Ressource mit <code class="language-plaintext highlighter-rouge">relationship.coding[snomed] = 116154003 | Patient |</code> erstellt werden (siehe Abschnitt "Für den Indexpatienten" unten).</p>
@@ -571,6 +570,8 @@ MII PR SE Familienanamnese
 <p><strong>Suchparameter</strong> sind modulweit im <a href="CapabilityStatement-mii-cps-seltene-capabilitystatement.html">CapabilityStatement</a> deklariert — dort maschinenlesbar und vollständig, statt je Profil von Hand wiederholt.</p>
 
 <p>Beispielinstanzen sind auf der Profilseite im Abschnitt „Examples" verlinkt.</p>
+
+<!-- Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/Familienanamnese/Familienanamnese-FamilyMemberHistory.page.md (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
 
 
 </div>
@@ -5987,7 +5988,7 @@ Summary
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-29 11:04:00 +0000">
+  <span title="2026-12-29 12:38:00 +0000">
     2026-12-29
   </span>
 

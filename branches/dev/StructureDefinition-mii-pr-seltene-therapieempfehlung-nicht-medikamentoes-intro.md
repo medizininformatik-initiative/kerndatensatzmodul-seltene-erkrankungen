@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation (en) of intro note; Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/TherapieUndForschung/Therapie/StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.html (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
 This profile describes a **non-medicinal therapy recommendation** for patients with rare diseases. It is based on the FHIR resource ServiceRequest and covers surgical procedures, nutritional therapies, physiotherapy, genetic counseling and further non-drug interventions.
 
 ### Use cases
@@ -73,3 +72,5 @@ Example instances are linked in the "Examples" section of the profile page.
 - [Therapieempfehlung-Medikamentoes](StructureDefinition-mii-pr-seltene-therapieempfehlung.html) — for medicinal therapies
 - [Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.html) — overarching therapy plan
 - [Studieneinschluss-Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.html) — for study participation recommendations
+
+<!-- TODO:REVIEW machine translation (en) of intro note; Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/TherapieUndForschung/Therapie/StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.html (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
