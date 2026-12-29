@@ -203,7 +203,7 @@ The study profiles of the Rare Diseases module enable structured documentation o
 
 ##### Demarcation from the Research Study module
 
-> **Note:** Detailed information on medical research projects and studies is represented in the [Research Study module (Modul Medizinische Forschungsvorhaben)](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) of the Medical Informatics Initiative.However, the **study enrollment request** profile is currently not contained in the Research Study module and is therefore defined here in the Rare Diseases module. This profile is based on the corresponding [study enrollment request profile from the MTB module](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html) and was adapted to the requirements of rare diseases.
+> **Note:** Detailed information on medical research projects and studies is represented in the [Research Study module (Modul Medizinische Forschungsvorhaben)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/) of the Medical Informatics Initiative.The Research Study module defines the study inclusion recommendation, [MII PR Studie Studieneinschluss Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/en/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html). The **study enrollment request** profile of the Rare Diseases module derives from it since version 2027.0.0 and inherits category, code and the references to study and study participant. It adds what the rare-disease workflow needs: the reason for a status, and the extensions for priority and publication of a recommendation. Up to the ballot version the profile was defined here on its own, modelled on the [study enrollment request profile from the MTB module](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html).
 
 ##### Overview of the study profiles
 
@@ -211,7 +211,7 @@ The study profiles of the Rare Diseases module enable structured documentation o
 
 * **ResearchStudy**: base profile for study information 
 * Documents basic study details
-* Link to detailed information in the [Research Study module](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html)
+* Link to detailed information in the [Research Study module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/)
  
 
 ###### Study enrollment

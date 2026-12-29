@@ -24,7 +24,7 @@ Profile: [MII PR SE Therapieplan](StructureDefinition-mii-pr-seltene-therapiepla
 
 > **activity****reference**: [ServiceRequest Physiotherapie zur Erhaltung der motorischen Funktionen](ServiceRequest-mii-exa-seltene-therapieempfehlung-physiotherapie-sma.md)
 
-> **activity****reference**: [ServiceRequest Referral to clinical trial (procedure)](ServiceRequest-mii-exa-seltene-studieneinschluss-anfrage.md)
+> **activity****reference**: [ServiceRequest Referral to clinical trial](ServiceRequest-mii-exa-seltene-studieneinschluss-anfrage.md)
 
 
 

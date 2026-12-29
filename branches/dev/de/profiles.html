@@ -568,9 +568,9 @@ Abhängigkeit, seine Profile werden referenziert statt kopiert.</p>
 <h5 id="abgrenzung-zum-modul-medizinische-forschungsvorhaben">Abgrenzung zum Modul Medizinische Forschungsvorhaben</h5>
 
 <blockquote>
-  <p><strong>Hinweis:</strong> Detaillierte Informationen zu medizinischen Forschungsvorhaben und Studien werden im <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html">Modul Medizinische Forschungsvorhaben</a> der Medizininformatik-Initiative abgebildet.</p>
+  <p><strong>Hinweis:</strong> Detaillierte Informationen zu medizinischen Forschungsvorhaben und Studien werden im <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/">Modul Medizinische Forschungsvorhaben</a> der Medizininformatik-Initiative abgebildet.</p>
 
-  <p>Das Profil <strong>Studieneinschluss-Anfrage</strong> ist jedoch derzeit nicht im Modul Medizinische Forschungsvorhaben enthalten und wird daher hier im Modul Seltene Erkrankungen definiert. Dieses Profil basiert auf dem entsprechenden <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html">Studieneinschluss-Anfrage Profil aus dem MTB-Modul</a> und wurde für die Anforderungen bei seltenen Erkrankungen angepasst.</p>
+  <p>Das Modul Medizinische Forschungsvorhaben definiert die Studieneinschlussempfehlung, <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/de/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html">MII PR Studie Studieneinschluss Anfrage</a>. Das Profil <strong>Studieneinschluss-Anfrage</strong> des Moduls Seltene Erkrankungen leitet seit Version 2027.0.0 davon ab und erbt Kategorie, Code und die Verweise auf Studie und Proband. Es ergänzt, was der Ablauf bei seltenen Erkrankungen braucht: den Grund für einen Status sowie die Extensions für Priorität und Publikation einer Empfehlung. Bis zur Ballotfassung war das Profil hier eigenständig definiert, angelehnt an das <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html">Studieneinschluss-Anfrage Profil aus dem MTB-Modul</a>.</p>
 </blockquote>
 
 <h5 id="übersicht-der-studie-profile">Übersicht der Studie-Profile</h5>
@@ -580,7 +580,7 @@ Abhängigkeit, seine Profile werden referenziert statt kopiert.</p>
   <li><strong>ResearchStudy</strong>: Basisprofil für Studieninformationen
     <ul>
       <li>Dokumentiert grundlegende Studiendetails</li>
-      <li>Verknüpfung zu detaillierten Informationen im Modul [Medizinische Forschungsvorhaben] https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html</li>
+      <li>Verknüpfung zu detaillierten Informationen im Modul [Medizinische Forschungsvorhaben] https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/</li>
     </ul>
   </li>
 </ul>
@@ -798,7 +798,7 @@ Abhängigkeit, seine Profile werden referenziert statt kopiert.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-29 08:23:00 +0000">
+  <span title="2026-12-29 11:04:00 +0000">
     2026-12-29
   </span>
 

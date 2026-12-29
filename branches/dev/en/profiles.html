@@ -603,9 +603,9 @@ dependency and its profiles are referenced, not copied.</p>
 <h5 id="demarcation-from-the-research-study-module">Demarcation from the Research Study module</h5>
 
 <blockquote>
-  <p><strong>Note:</strong> Detailed information on medical research projects and studies is represented in the <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html">Research Study module (Modul Medizinische Forschungsvorhaben)</a> of the Medical Informatics Initiative.</p>
+  <p><strong>Note:</strong> Detailed information on medical research projects and studies is represented in the <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/">Research Study module (Modul Medizinische Forschungsvorhaben)</a> of the Medical Informatics Initiative.</p>
 
-  <p>However, the <strong>study enrollment request</strong> profile is currently not contained in the Research Study module and is therefore defined here in the Rare Diseases module. This profile is based on the corresponding <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html">study enrollment request profile from the MTB module</a> and was adapted to the requirements of rare diseases.</p>
+  <p>The Research Study module defines the study inclusion recommendation, <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/en/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html">MII PR Studie Studieneinschluss Anfrage</a>. The <strong>study enrollment request</strong> profile of the Rare Diseases module derives from it since version 2027.0.0 and inherits category, code and the references to study and study participant. It adds what the rare-disease workflow needs: the reason for a status, and the extensions for priority and publication of a recommendation. Up to the ballot version the profile was defined here on its own, modelled on the <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html">study enrollment request profile from the MTB module</a>.</p>
 </blockquote>
 
 <h5 id="overview-of-the-study-profiles">Overview of the study profiles</h5>
@@ -615,7 +615,7 @@ dependency and its profiles are referenced, not copied.</p>
   <li><strong>ResearchStudy</strong>: base profile for study information
     <ul>
       <li>Documents basic study details</li>
-      <li>Link to detailed information in the <a href="https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html">Research Study module</a></li>
+      <li>Link to detailed information in the <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/">Research Study module</a></li>
     </ul>
   </li>
 </ul>
@@ -833,7 +833,7 @@ dependency and its profiles are referenced, not copied.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-29 08:23:00 +0000">
+  <span title="2026-12-29 11:04:00 +0000">
     2026-12-29
   </span>
 

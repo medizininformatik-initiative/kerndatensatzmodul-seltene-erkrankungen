@@ -37,16 +37,20 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
   },
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "shareable"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "publishable"
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
-    "valueMarkdown" : "Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
@@ -60,24 +64,34 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-12-18"
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
+    "valueMarkdown" : "Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-        "code" : "C4873"
+        "code" : "C15206"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+        "code" : "C15429"
       }]
     }
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
     "valueContactDetail" : {
+      "name" : "Matthias Löbe",
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "matthias.loebe@imise.uni-leipzig.de"
       }]
     }
   },
@@ -88,6 +102,26 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Thomas Debertshäuser",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "thomas.debertshaeuser@charite.de"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Margaux Gatrio",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "margaux.gatrio@bih-charite.de"
+      }]
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
     "valueContactDetail" : {
       "name" : "Interoperability Working Group",
@@ -125,6 +159,16 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-16"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage",
@@ -187,7 +231,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
   "kind" : "resource",
   "abstract" : false,
   "type" : "ServiceRequest",
-  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/ServiceRequest",
+  "baseDefinition" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studieneinschluss-anfrage",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
@@ -254,74 +298,13 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
     {
       "id" : "ServiceRequest.status",
       "path" : "ServiceRequest.status",
+      "short" : "draft | active | on-hold | revoked | completed | entered-in-error | unknown",
       "definition" : "Status des Studieneinschlusses",
-      "comment" : "\n    draft: Nicht umgesetzt, \n    active: In Umsetzung, \n    completed: Abgeschlossen oder abgebrochen (Patient verstorben)",
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.intent",
-      "path" : "ServiceRequest.intent",
-      "fixedCode" : "proposal"
-    },
-    {
-      "id" : "ServiceRequest.category",
-      "path" : "ServiceRequest.category",
-      "min" : 1,
-      "max" : "1",
-      "fixedCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "110465008",
-          "display" : "Clinical trial (procedure)"
-        }]
-      },
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.code",
-      "path" : "ServiceRequest.code",
-      "short" : "Studieneinschlussempfehlung",
-      "definition" : "Empfehlung zum Einschluss in eine Studie",
-      "min" : 1,
-      "fixedCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "702475000",
-          "display" : "Referral to clinical trial (procedure)"
-        }]
-      },
-      "mustSupport" : true
+      "comment" : "\n    draft: Nicht umgesetzt, \n    active: In Umsetzung, \n    completed: Abgeschlossen oder abgebrochen (Patient verstorben)"
     },
     {
       "id" : "ServiceRequest.reasonReference",
       "path" : "ServiceRequest.reasonReference",
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.supportingInfo",
-      "path" : "ServiceRequest.supportingInfo",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "description" : "Slice für Referenz auf eine Studie",
-        "ordered" : false,
-        "rules" : "open"
-      },
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.supportingInfo:Studie",
-      "path" : "ServiceRequest.supportingInfo",
-      "sliceName" : "Studie",
-      "min" : 0,
-      "max" : "*",
-      "type" : [{
-        "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie",
-        "http://hl7.org/fhir/StructureDefinition/ResearchStudy"]
-      }],
       "mustSupport" : true
     }]
   }
