@@ -303,11 +303,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-st
       "comment" : "\n    draft: Nicht umgesetzt, \n    active: In Umsetzung, \n    completed: Abgeschlossen oder abgebrochen (Patient verstorben)"
     },
     {
-      "id" : "ServiceRequest.intent",
-      "path" : "ServiceRequest.intent",
-      "fixedCode" : "proposal"
-    },
-    {
       "id" : "ServiceRequest.reasonReference",
       "path" : "ServiceRequest.reasonReference",
       "mustSupport" : true

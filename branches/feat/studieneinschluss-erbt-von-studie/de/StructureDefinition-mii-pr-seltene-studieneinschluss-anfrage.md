@@ -339,11 +339,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
       "comment" : "\n    draft: Nicht umgesetzt, \n    active: In Umsetzung, \n    completed: Abgeschlossen oder abgebrochen (Patient verstorben)"
     },
     {
-      "id" : "ServiceRequest.intent",
-      "path" : "ServiceRequest.intent",
-      "fixedCode" : "proposal"
-    },
-    {
       "id" : "ServiceRequest.reasonReference",
       "path" : "ServiceRequest.reasonReference",
       "mustSupport" : true
