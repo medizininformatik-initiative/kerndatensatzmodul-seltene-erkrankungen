@@ -602,16 +602,20 @@ definition that not every value set of this module has, and <code class="languag
 likewise claims it on only one of fourteen.</p>
 
 <blockquote class="ig-highlight ig-highlight-grey">
-  <p><strong>Open point for the ballot:</strong> three profiles derive from a profile of a
-neighbouring module — the two diagnosis profiles from the <code class="language-plaintext highlighter-rouge">Diagnose</code> profile of
-<code class="language-plaintext highlighter-rouge">kerndatensatz-base</code>, the therapy recommendation from the <code class="language-plaintext highlighter-rouge">MedicationRequest</code>
-profile of <code class="language-plaintext highlighter-rouge">kerndatensatz-medikation</code>. A derived <code class="language-plaintext highlighter-rouge">StructureDefinition</code> inherits
-the metadata extensions of its parent, and those name the <strong>parent module's</strong>
-author. These three therefore claim only the CRMI profiles and do not restate
-the metadata: a value of a different type cannot be overwritten at the same
-extension index without both remaining in place. Whether a derived profile
-should inherit its parent module's governance metadata at all is a question for
-the MII-wide conventions, not for this module.</p>
+  <p><strong>Open point:</strong> five profiles derive from a profile of a neighbouring module —
+the two diagnosis profiles from the <code class="language-plaintext highlighter-rouge">Diagnose</code> profile of <code class="language-plaintext highlighter-rouge">kerndatensatz-base</code>,
+the therapy recommendation from the <code class="language-plaintext highlighter-rouge">MedicationRequest</code> profile of
+<code class="language-plaintext highlighter-rouge">kerndatensatz-medikation</code>, the symptom profile from the Symptom module and the
+family history from the Molecular Genetics module. A derived
+<code class="language-plaintext highlighter-rouge">StructureDefinition</code> inherits the metadata extensions of its parent, and those
+name the <strong>parent module's</strong> author. These five therefore claim only the CRMI
+profiles and do not restate the metadata: a value of a different type cannot be
+overwritten at the same extension index without both remaining in place.
+Whether a derived profile should inherit its parent module's governance
+metadata at all is a question for the MII-wide conventions, not for this
+module. One alternative under consideration for a later version is to define
+these profiles without derivation and to state the relation to the neighbouring
+module's profile explicitly instead.</p>
 </blockquote>
 
 <h4 id="codesystem-supplements">CodeSystem supplements</h4>
@@ -917,8 +921,8 @@ metadata.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 23:32:00 +0000">
-    2026-12-28
+  <span title="2026-12-29 08:02:00 +0000">
+    2026-12-29
   </span>
 
           <br/>
