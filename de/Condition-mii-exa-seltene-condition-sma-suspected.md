@@ -1,8 +1,4 @@
-# SMA Verdacht - Neugeborenenscreening - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **SMA Verdacht - Neugeborenenscreening**
+# SMA Verdacht - Neugeborenenscreening - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Condition: SMA Verdacht - Neugeborenenscreening
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-07-18
 
@@ -26,7 +22,7 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 
 **subject**: [Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)](Patient-mii-exa-seltene-patient-sma-001.md)
 
-**encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Neonatal screening (procedure); period = 2024-07-18 --> 2024-07-18; reasonCode = ](Encounter-mii-exa-seltene-encounter-screening-001.md)
+**encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Neonatal screening (procedure); period = 2024-07-18 --> 2024-07-18; reasonCode = Neugeborenenscreening](Encounter-mii-exa-seltene-encounter-screening-001.md)
 
 **recordedDate**: 2024-07-18
 
@@ -53,7 +49,7 @@ Verdacht beim Neugeborenenscreening gestellt - SMN1 Exon 7 nicht nachweisbar
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-condition-sma-suspected",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

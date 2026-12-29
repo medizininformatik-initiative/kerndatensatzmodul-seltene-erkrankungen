@@ -1,8 +1,4 @@
-# Marfan-Syndrom - Klinisch ausgeschlossen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Marfan-Syndrom - Klinisch ausgeschlossen**
+# Marfan-Syndrom - Klinisch ausgeschlossen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Condition: Marfan-Syndrom - Klinisch ausgeschlossen
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-12-15
 
@@ -52,7 +48,7 @@ Marfan-Syndrom klinisch ausgeschlossen. Ghent-Kriterien nicht erfüllt. Aortenwu
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-example-marfan-excluded-clinical",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

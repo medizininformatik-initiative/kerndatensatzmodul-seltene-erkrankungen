@@ -1,8 +1,4 @@
-# Beispiel Physiotherapie bei SMA - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Physiotherapie bei SMA**
+# Beispiel Physiotherapie bei SMA - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel ServiceRequest: Beispiel Physiotherapie bei SMA
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0
 
 **status**: Active
 
@@ -48,7 +44,7 @@ Regelmäßige Physiotherapie 2x wöchentlich zur Kontrakturprophylaxe und Erhalt
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-seltene-therapieempfehlung-physiotherapie-sma",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",

@@ -1,8 +1,4 @@
-# Beispiel Aortenwurzelersatz bei Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Aortenwurzelersatz bei Marfan-Syndrom**
+# Beispiel Aortenwurzelersatz bei Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example ServiceRequest: Beispiel Aortenwurzelersatz bei Marfan-Syndrom
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0
 
 **status**: Active
 
@@ -48,7 +44,7 @@ Geplanter elektiver Eingriff bei progredienter Aortenwurzeldilatation (48mm) zur
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-seltene-therapieempfehlung-aortenwurzelersatz-marfan",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",

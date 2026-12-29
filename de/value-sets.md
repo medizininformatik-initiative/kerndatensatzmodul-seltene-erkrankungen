@@ -1,11 +1,8 @@
-# ValueSets - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **ValueSets**
+# ValueSets - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## ValueSets
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Diese Seite beschreibt die ValueSets des Moduls **Seltene Erkrankungen** (Namenskonvention `MII_VS_<Modul>_<Name>`). Allgemeine Hinweise zur Verwendung von Codes: siehe [FHIR Terminology](http://hl7.org/fhir/R4/terminologies.html); die zugrunde liegenden CodeSystems beschreibt die Seite [CodeSystems](code-systems.md).
 
@@ -52,5 +49,5 @@ Das Modul definiert die folgenden ValueSets. Auch solche, die lediglich Codes ei
 | | | |
 | :--- | :--- | :--- |
 | MII VS SE Clinical Diagnosis Category (retired) | [`mii-vs-seltene-clinical-diagnosis-category`](ValueSet-mii-vs-seltene-clinical-diagnosis-category.md) | RETIRED. Nicht verwenden. Das ValueSet war zur Kategorisierung klinischer Diagnosen gedacht, beantwortet aber die falsche Frage: Condition.category bezeichnet in FHIR die Rolle der Condition im Datensatz, nicht die Art der Krankheit. Die Krankheitsart gehört in Condition.code. |
-| MII VS SE Genetic Basis (retired) | [`mii-vs-seltene-genetic-basis`](ValueSet-mii-vs-seltene-genetic-basis.md) | RETIRED. Nicht verwenden. Acht der neun enthaltenen SNOMED-Codes bezeichnen etwas anderes als ihr Display behauptet oder existieren nicht; das ValueSet muss neu erstellt werden. |
+| MII VS SE Genetic Basis (retired) | [`mii-vs-seltene-genetic-basis`](ValueSet-mii-vs-seltene-genetic-basis.md) | RETIRED. Nicht verwenden. Von ursprünglich neun SNOMED-Codes war einer richtig: fünf bezeichnen etwas anderes als ihr Display behauptet, drei existierten nicht und sind seit 2026-12-28 entfernt. Erbgang und klinische Bewertung führt das Profil Diagnostische Implikation des Moduls Molekulargenetik. |
 

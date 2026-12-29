@@ -1,8 +1,4 @@
-# Studieneinschlussempfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Studieneinschlussempfehlung**
+# Studieneinschlussempfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel ServiceRequest: Studieneinschlussempfehlung
 
@@ -12,15 +8,15 @@
 
 -------
 
-Profile: [MII PR SE Studieneinschluss Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Studieneinschluss Anfrage](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md) version: 2027.0.0
 
 **status**: Active
 
 **intent**: Proposal
 
-**category**: Clinical trial (procedure)
+**category**: Clinical trial
 
-**code**: Referral to clinical trial (procedure)
+**code**: Referral to clinical trial
 
 **subject**: [Max Mustermann (official) Male, DoB: 1990-01-01 ( http://test-krankenhaus.de/fhir/sid/patienten#12345)](Patient-mii-exa-seltene-patient.md)
 
@@ -42,7 +38,7 @@ Pruefung des Einschlusses in eine laufende Studie zur Gentherapie empfohlen.
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-seltene-studieneinschluss-anfrage",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",
@@ -50,14 +46,14 @@ Pruefung des Einschlusses in eine laufende Studie zur Gentherapie empfohlen.
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "110465008",
-      "display" : "Clinical trial (procedure)"
+      "display" : "Clinical trial"
     }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "702475000",
-      "display" : "Referral to clinical trial (procedure)"
+      "display" : "Referral to clinical trial"
     }]
   },
   "subject" : {

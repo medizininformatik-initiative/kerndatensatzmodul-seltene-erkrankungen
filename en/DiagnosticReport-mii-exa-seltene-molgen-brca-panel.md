@@ -1,8 +1,4 @@
-# BRCA1/2 Panel - Diagnostische Implikation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **BRCA1/2 Panel - Diagnostische Implikation**
+# BRCA1/2 Panel - Diagnostische Implikation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example DiagnosticReport: BRCA1/2 Panel - Diagnostische Implikation
 
@@ -12,7 +8,7 @@
 
 -------
 
-## Master HL7 genetic variant reporting panel (Laboratory) 
+### Master HL7 genetic variant reporting panel (Laboratory) 
 
 | | |
 | :--- | :--- |
@@ -22,8 +18,9 @@
 **Report Details**
 
 * **Code**: [Genetic variant assessment](Observation-mii-exa-seltene-molgen-variant-brca1-pathogenic.md)
-  * **Value**: Positive
+  * **Value**: Present
   * **Flags**: Final
+  * **Note**: > Klinische Bewertung der Variante: pathogen.,> ClinVar: VCV000017662
 
 Pathogene Variante c.68_69del (p.Glu23Valfs*17) in BRCA1 nachgewiesen. Diese Frameshift-Mutation führt zu einem vorzeitigen Stopcodon. Erhöhtes Risiko für Mamma- und Ovarialkarzinom. Lebenszeitrisiko Mammakarzinom: 60-72%, Ovarialkarzinom: 40-44%.
 

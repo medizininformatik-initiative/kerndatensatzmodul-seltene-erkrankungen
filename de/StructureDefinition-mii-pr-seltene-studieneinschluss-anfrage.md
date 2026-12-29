@@ -1,18 +1,6 @@
-# MII PR SE Studieneinschluss Anfrage - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SE Studieneinschluss Anfrage**
+# MII PR SE Studieneinschluss Anfrage - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Ressourcenprofil: MII PR SE Studieneinschluss Anfrage 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_Seltene_Studieneinschluss_Anfrage |
-
- 
-Anfrage zum Studieneinschluss 
 
 Dieses Profil beschreibt eine Anfrage für den Einschluss eines Patienten mit seltener Erkrankung in eine klinische Studie. Es ermöglicht die strukturierte Erfassung von Studienanfragen und deren Status im Rahmen der Versorgung und Forschung bei seltenen Erkrankungen. Es ist angelehnt an die MTB-Implementierung (Molekulares Tumorboard).
 
@@ -22,9 +10,9 @@ Beispielinstanzen sind auf der Profilseite im Abschnitt „Examples" verlinkt.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR SE Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.md)
-* Examples for this Profile: [ServiceRequest/mii-exa-seltene-studieneinschluss-anfrage](ServiceRequest-mii-exa-seltene-studieneinschluss-anfrage.md)
-* CapabilityStatements using this Profile: [MII CPS Seltene Erkrankungen CapabilityStatement](CapabilityStatement-mii-cps-seltene-capabilitystatement.md)
+* Refer to this Profil: [MII PR SE Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.md)
+* Examples for this Profil: [ServiceRequest/mii-exa-seltene-studieneinschluss-anfrage](ServiceRequest-mii-exa-seltene-studieneinschluss-anfrage.md)
+* CapabilityStatements using this Profil: [MII CPS Seltene Erkrankungen CapabilityStatement](CapabilityStatement-mii-cps-seltene-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.seltene|current/StructureDefinition/StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.json)
 
@@ -42,39 +30,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studieneinschluss_Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
-
-** Summary **
-
-Mandatory: 2 elements(1 nested mandatory element)
- Must-Support: 10 elements
- Fixed: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Studie Studie (https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot/StructureDefinition-mii-pr-studie-studie.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/request-statusReason](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-request-statusReason.html)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-prioritaet](StructureDefinition-mii-ex-seltene-empfehlung-prioritaet.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-publikation](StructureDefinition-mii-ex-seltene-empfehlung-publikation.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.supportingInfo
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studieneinschluss_Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -84,7 +46,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studieneinschluss_Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -92,33 +54,7 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
-
-** Summary **
-
-Mandatory: 2 elements(1 nested mandatory element)
- Must-Support: 10 elements
- Fixed: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Studie Studie (https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie)](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0-ballot/StructureDefinition-mii-pr-studie-studie.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/request-statusReason](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-request-statusReason.html)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-prioritaet](StructureDefinition-mii-ex-seltene-empfehlung-prioritaet.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-publikation](StructureDefinition-mii-ex-seltene-empfehlung-publikation.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.supportingInfo
+Diese Struktur ist abgeleitet von [MII_PR_Studie_Studieneinschluss_Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html) 
 
  
 
@@ -137,6 +73,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
   },
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "shareable"
   },
@@ -145,38 +89,45 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
     "valueCode" : "publishable"
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
-    "valueMarkdown" : "Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
+    "valueMarkdown" : "Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-        "code" : "C4873"
+        "code" : "C15206"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+        "code" : "C15429"
       }]
     }
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
     "valueContactDetail" : {
+      "name" : "Matthias Löbe",
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "matthias.loebe@imise.uni-leipzig.de"
       }]
     }
   },
@@ -187,6 +138,26 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
     }
   },
   {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Thomas Debertshäuser",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "thomas.debertshaeuser@charite.de"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Margaux Gatrio",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "margaux.gatrio@bih-charite.de"
+      }]
+    }
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
     "valueContactDetail" : {
       "name" : "Interoperability Working Group",
@@ -224,15 +195,25 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-16"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Seltene_Studieneinschluss_Anfrage",
   "title" : "MII PR SE Studieneinschluss Anfrage",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T22:11:28+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -286,7 +267,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
   "kind" : "resource",
   "abstract" : false,
   "type" : "ServiceRequest",
-  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/ServiceRequest",
+  "baseDefinition" : "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studieneinschluss-anfrage",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
@@ -353,74 +334,13 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
     {
       "id" : "ServiceRequest.status",
       "path" : "ServiceRequest.status",
+      "short" : "draft | active | on-hold | revoked | completed | entered-in-error | unknown",
       "definition" : "Status des Studieneinschlusses",
-      "comment" : "\n    draft: Nicht umgesetzt, \n    active: In Umsetzung, \n    completed: Abgeschlossen oder abgebrochen (Patient verstorben)",
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.intent",
-      "path" : "ServiceRequest.intent",
-      "fixedCode" : "proposal"
-    },
-    {
-      "id" : "ServiceRequest.category",
-      "path" : "ServiceRequest.category",
-      "min" : 1,
-      "max" : "1",
-      "fixedCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "110465008",
-          "display" : "Clinical trial (procedure)"
-        }]
-      },
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.code",
-      "path" : "ServiceRequest.code",
-      "short" : "Studieneinschlussempfehlung",
-      "definition" : "Empfehlung zum Einschluss in eine Studie",
-      "min" : 1,
-      "fixedCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "702475000",
-          "display" : "Referral to clinical trial (procedure)"
-        }]
-      },
-      "mustSupport" : true
+      "comment" : "\n    draft: Nicht umgesetzt, \n    active: In Umsetzung, \n    completed: Abgeschlossen oder abgebrochen (Patient verstorben)"
     },
     {
       "id" : "ServiceRequest.reasonReference",
       "path" : "ServiceRequest.reasonReference",
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.supportingInfo",
-      "path" : "ServiceRequest.supportingInfo",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "description" : "Slice für Referenz auf eine Studie",
-        "ordered" : false,
-        "rules" : "open"
-      },
-      "mustSupport" : true
-    },
-    {
-      "id" : "ServiceRequest.supportingInfo:Studie",
-      "path" : "ServiceRequest.supportingInfo",
-      "sliceName" : "Studie",
-      "min" : 0,
-      "max" : "*",
-      "type" : [{
-        "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-pr-studie-studie",
-        "http://hl7.org/fhir/StructureDefinition/ResearchStudy"]
-      }],
       "mustSupport" : true
     }]
   }

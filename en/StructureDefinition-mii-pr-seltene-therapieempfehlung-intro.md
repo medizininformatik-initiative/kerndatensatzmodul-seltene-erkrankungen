@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation (en) of intro note; Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/TherapieUndForschung/Therapie/StructureDefinition-mii-pr-seltene-therapieempfehlung.html (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->
 This profile describes a **medicinal therapy recommendation** for patients with rare diseases. It is based on the FHIR resource MedicationRequest and covers systemic, targeted, preventive and gene-therapeutic treatment approaches.
 
 ### Use cases
@@ -64,3 +63,5 @@ Example instances are linked in the "Examples" section of the profile page.
 - [Therapieempfehlung-Kombination](StructureDefinition-mii-pr-seltene-therapieempfehlung-kombination.html) — for combination therapies
 - [Therapieempfehlung-Nicht-Medikamentoes](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.html) — for non-medicinal therapies
 - [Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.html) — overarching therapy plan
+
+<!-- TODO:REVIEW machine translation (en) of intro note; Quelle: MIIIGModulSeltene/Technische-Implementierung/FHIR-Profile/TherapieUndForschung/Therapie/StructureDefinition-mii-pr-seltene-therapieempfehlung.html (Simplifier-Guide 2026.0.1, migriert 2026-08-28, Direktiven gestript) -->

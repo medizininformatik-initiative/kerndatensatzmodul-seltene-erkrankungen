@@ -1,18 +1,6 @@
-# MII PR SE Therapieempfehlung Kombinationstherapie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR SE Therapieempfehlung Kombinationstherapie**
+# MII PR SE Therapieempfehlung Kombinationstherapie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Ressourcenprofil: MII PR SE Therapieempfehlung Kombinationstherapie 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-kombination | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-14 | *Maschinenlesbarer Name*:MII_PR_Seltene_Therapieempfehlung_Kombination |
-
- 
-Therapieempfehlung für eine medikamentöse Kombinationstherapie 
 
 Dieses Profil beschreibt eine kombinierte Therapieempfehlung für Patienten mit seltenen Erkrankungen. Es ermöglicht die strukturierte Erfassung von Therapieempfehlungen, die mehrere koordinierte Behandlungsansätze umfassen und gemeinsam angewendet werden sollen. Es ist angelehnt an die MTB-Implementierung (Molekulares Tumorboard).
 
@@ -22,8 +10,8 @@ Beispielinstanzen sind auf der Profilseite im Abschnitt „Examples" verlinkt.
 
 **Usages:**
 
-* Refer to this Profile: [MII PR SE Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.md)
-* CapabilityStatements using this Profile: [MII CPS Seltene Erkrankungen CapabilityStatement](CapabilityStatement-mii-cps-seltene-capabilitystatement.md)
+* Refer to this Profil: [MII PR SE Therapieplan](StructureDefinition-mii-pr-seltene-therapieplan.md)
+* CapabilityStatements using this Profil: [MII CPS Seltene Erkrankungen CapabilityStatement](CapabilityStatement-mii-cps-seltene-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.seltene|current/StructureDefinition/StructureDefinition-mii-pr-seltene-therapieempfehlung-kombination.json)
 
@@ -49,25 +37,6 @@ Diese Struktur ist abgeleitet von [RequestGroup](http://hl7.org/fhir/R4/requestg
 
 Diese Struktur ist abgeleitet von [RequestGroup](http://hl7.org/fhir/R4/requestgroup.html) 
 
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 7 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR SE Therapieempfehlung Systemische Therapie (https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung)](StructureDefinition-mii-pr-seltene-therapieempfehlung.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-prioritaet](StructureDefinition-mii-ex-seltene-empfehlung-prioritaet.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-publikation](StructureDefinition-mii-ex-seltene-empfehlung-publikation.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -85,25 +54,6 @@ Diese Struktur ist abgeleitet von [RequestGroup](http://hl7.org/fhir/R4/requestg
 #### Constraints
 
 Diese Struktur ist abgeleitet von [RequestGroup](http://hl7.org/fhir/R4/requestgroup.html) 
-
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 7 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR SE Therapieempfehlung Systemische Therapie (https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung)](StructureDefinition-mii-pr-seltene-therapieempfehlung.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-prioritaet](StructureDefinition-mii-ex-seltene-empfehlung-prioritaet.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-publikation](StructureDefinition-mii-ex-seltene-empfehlung-publikation.md)
 
  
 
@@ -138,6 +88,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -145,7 +96,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -212,12 +163,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-selte
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-kombination",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Seltene_Therapieempfehlung_Kombination",
   "title" : "MII PR SE Therapieempfehlung Kombinationstherapie",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T22:11:28+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

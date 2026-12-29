@@ -1,9 +1,8 @@
-# Profile - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Profile**
+# Profile - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Profile
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Die Arbeiten der Kerndatensatzspezifikationen basieren, falls möglich, auf internationalen Standards und Terminologien. Insbesondere sei hier die [International Patient Summary](https://hl7.org/fhir/uv/ips/history.html) hervorgehoben. Eine Anpassung an die allgemeinen Gegebenheiten des deutschen Gesundheitswesens erfolgt durch die Verwendung der [Deutschen FHIR Basisprofile](https://simplifier.net/basisprofil-de-r4) von HL7 Deutschland. Außerdem wird Kompatibilität zu den FHIR-Spezifikationen der [Kassenärztlichen Bundesvereinigung (KBV)](https://simplifier.net/organization/kassenrztlichebundesvereinigungkbv) und der [Gematik](https://simplifier.net/organization/gematik) angestrebt.
 
@@ -17,13 +16,13 @@ Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen f�
 
 > **Festlegung (2026-09-04).** Dieses Modul definiert **keine** Laborprofile; die Fallbeispiele führen deshalb blanke `Observation`-Ressourcen mit `category = laboratory`. Sollten künftig Laborparameter ins Modul aufgenommen werden, **erben sie vom MII-Modul Laborbefund** und werden nicht hier aus `Observation` heraus profiliert. Der erste Schritt dazu ist, `de.medizininformatikinitiative.kerndatensatz.laborbefund` als Abhängigkeit aufzunehmen. Dieselbe Arbeitsteilung gilt für Variantenbefunde, die in den **Molekulargenetischen Befund** gehören — jenes Modul **ist** bereits Abhängigkeit, seine Profile werden referenziert statt kopiert.
 
-## Profilgruppen
+### Profilgruppen
 
-### Anamnese und Diagnostik
+#### Anamnese und Diagnostik
 
 Dieser Bereich umfasst alle FHIR-Profile zur strukturierten Erfassung von Anamnese und Diagnostik bei Patienten mit Seltenen Erkrankungen. Die Profile ermöglichen eine standardisierte Dokumentation des diagnostischen Prozesses von der initialen Untersuchung über die Phänotypisierung bis zur finalen Diagnosestellung.
 
-#### Kernbereiche
+##### Kernbereiche
 
 Die Anamnese und Diagnostik gliedert sich in folgende Hauptbereiche:
 
@@ -34,27 +33,27 @@ Die Anamnese und Diagnostik gliedert sich in folgende Hauptbereiche:
 
 Diese Profile bilden die Grundlage für eine umfassende und interoperable Dokumentation des diagnostischen Pfades bei Seltenen Erkrankungen.
 
-### Diagnose
+#### Diagnose
 
 Die Diagnosestellung bei Seltenen Erkrankungen erfolgt in zwei komplementären Dimensionen, die durch separate FHIR-Profile abgebildet werden:
 
-#### Klinische Diagnose
+##### Klinische Diagnose
 
 Die klinische Diagnose basiert auf der Beobachtung und Bewertung phänotypischer Merkmale, klinischer Symptome und Untersuchungsbefunde. Sie wird mittels standardisierter Terminologien wie ICD-10-GM, ORPHAcodes und Datei Alpha-ID-SE kodiert.
 
-#### Genetische Diagnose
+##### Genetische Diagnose
 
 Die genetische Diagnose dokumentiert die molekulargenetischen Befunde und identifizierten Genvarianten. Sie ergänzt die klinische Diagnose um die genetische Komponente und ermöglicht eine präzise ätiologische Zuordnung der Erkrankung.
 
 Beide Diagnosetypen sind essentiell für das vollständige Verständnis und die optimale Versorgung von Patienten mit Seltenen Erkrankungen.
 
-### Messbefunde
+#### Messbefunde
 
 Die Erfassung von Messbefunden spielt bei der Diagnostik und Verlaufskontrolle von Seltenen Erkrankungen eine wichtige Rolle. Diese Profile ermöglichen die standardisierte Dokumentation verschiedener körperlicher Messparameter, die für die Beurteilung und Überwachung relevant sind.
 
-#### Verfügbare Messbefund-Profile
+##### Verfügbare Messbefund-Profile
 
-##### Anthropometrische Messungen
+###### Anthropometrische Messungen
 
 * **[Body-Mass-Index-Observation](StructureDefinition-mii-pr-seltene-bodymassindex.md)**: Erfassung des BMI als wichtiger Parameter für Stoffwechselerkrankungen und Syndrome mit Gewichtsveränderungen
 * **[Kopfumfang-Observation](StructureDefinition-mii-pr-seltene-kopfumfang.md)**: Messung des okzipital-frontalen Kopfumfangs, relevant bei Skelettdysplasien und neurologischen Erkrankungen (LOINC 9843-4)
@@ -62,17 +61,17 @@ Die Erfassung von Messbefunden spielt bei der Diagnostik und Verlaufskontrolle v
 * **[Hueftumfang-Observation](StructureDefinition-mii-pr-seltene-hueftumfang.md)**: Messung an der maximalen Gesäßprotuberanz, relevant für Körperproportionen und metabolische Beurteilung (LOINC 56063-1)
 * **Waist-to-Hip-Ratio**: Berechnung des Waist-to-Hip Ratio aus Taillen- und Hüftumfang
 
-##### Laborparameter
+###### Laborparameter
 
 * **[Blutgruppe-Observation](StructureDefinition-mii-pr-seltene-blutgruppe.md)**: Strukturierte Erfassung der Blutgruppe einschließlich AB0-System und Rhesusfaktor
 
 Diese Messbefunde ergänzen die klinische Phänotypisierung und unterstützen die ganzheitliche Beurteilung des Gesundheitszustands bei Patienten mit Seltenen Erkrankungen.
 
-### Familienanamnese
+#### Familienanamnese
 
 Die Familienanamnese ist bei Seltenen Erkrankungen von zentraler Bedeutung, da etwa 80% dieser Erkrankungen genetisch bedingt sind. Die strukturierte Erfassung der Familiengeschichte ermöglicht es, Vererbungsmuster zu erkennen, Risikopersonen zu identifizieren und gezielte genetische Beratung anzubieten.
 
-#### Bedeutung für Seltene Erkrankungen
+##### Bedeutung für Seltene Erkrankungen
 
 * **Vererbungsmuster**: Identifikation autosomal-dominanter, autosomal-rezessiver, X-chromosomaler oder mitochondrialer Vererbung
 * **Risikostratifizierung**: Einschätzung des Erkrankungsrisikos für Familienmitglieder
@@ -81,11 +80,11 @@ Die Familienanamnese ist bei Seltenen Erkrankungen von zentraler Bedeutung, da e
 
 Das FamilyMemberHistory-Profil erfasst dabei nicht nur das Vorhandensein von Erkrankungen bei Verwandten, sondern auch deren Verwandtschaftsgrad, Geschlecht und Vitalstatus, um ein vollständiges Bild der familiären Belastung zu erhalten.
 
-### Therapie und Forschung
+#### Therapie und Forschung
 
 Dieser Bereich dokumentiert therapeutische Maßnahmen und die Teilnahme an Forschungsprojekten für Patienten mit Seltenen Erkrankungen. Die strukturierte Erfassung von Therapien und Studienteilnahmen ist essentiell für die Versorgungsqualität und die Weiterentwicklung der Behandlungsmöglichkeiten.
 
-#### Therapie
+##### Therapie
 
 Die Therapiedokumentation umfasst sowohl medikamentöse als auch nicht-medikamentöse Behandlungsansätze:
 
@@ -94,7 +93,7 @@ Die Therapiedokumentation umfasst sowohl medikamentöse als auch nicht-medikamen
 * Erfassung von Off-Label-Medikationen
 * Kombinationstherapien
 
-#### Forschung und Studien
+##### Forschung und Studien
 
 Die Einbindung in Forschungsprojekte ist bei Seltenen Erkrankungen besonders wichtig:
 
@@ -104,13 +103,13 @@ Die Einbindung in Forschungsprojekte ist bei Seltenen Erkrankungen besonders wic
 
 Diese Profile unterstützen die Vernetzung von Versorgung und Forschung und tragen zur Verbesserung der Evidenzlage bei Seltenen Erkrankungen bei.
 
-### Therapie (Profile)
+#### Therapie (Profile)
 
 Die Therapie-Profile des Moduls Seltene Erkrankungen ermöglichen die strukturierte Dokumentation von Therapieempfehlungen und -plänen für Patienten mit seltenen Erkrankungen. Die Profile unterscheiden klar zwischen medikamentösen und nicht-medikamentösen Therapieansätzen.
 
-#### Übersicht der Therapie-Profile
+##### Übersicht der Therapie-Profile
 
-##### Therapieempfehlungen
+###### Therapieempfehlungen
 
 **Medikamentöse Therapien (MedicationRequest-basiert):**
 
@@ -135,7 +134,7 @@ Die Therapie-Profile des Moduls Seltene Erkrankungen ermöglichen die strukturie
 * Genetische Beratung
  
 
-##### Therapieplanung
+###### Therapieplanung
 
 * [**Therapieplan**](StructureDefinition-mii-pr-seltene-therapieplan.md) - Übergeordneter Behandlungsplan (CarePlan) 
 * Integriert medikamentöse und nicht-medikamentöse Empfehlungen
@@ -143,9 +142,9 @@ Die Therapie-Profile des Moduls Seltene Erkrankungen ermöglichen die strukturie
 * Dokumentiert Behandlungsziele und -verlauf
  
 
-#### Implementierungshinweise
+##### Implementierungshinweise
 
-##### Unterscheidung der Therapietypen
+###### Unterscheidung der Therapietypen
 
 Die klare Trennung zwischen medikamentösen und nicht-medikamentösen Therapien erfolgt durch:
 
@@ -161,14 +160,14 @@ Die klare Trennung zwischen medikamentösen und nicht-medikamentösen Therapien 
 * CarePlan.activity mit entsprechenden Slices
 * Referenzen auf die jeweiligen Request-Ressourcen
 
-##### Workflow
+###### Workflow
 
 1. **Empfehlung**: Therapievorschläge als "proposal" mit Status "draft"
 1. **Genehmigung**: Übergang zu Status "active" und Intent "order"
 1. **Durchführung**: Dokumentation über MedicationStatement/Administration bzw. Procedure
 1. **Monitoring**: Verlaufskontrolle über Observation und DiagnosticReport
 
-#### Hintergrund: Modellvorhaben Genomsequenzierung
+##### Hintergrund: Modellvorhaben Genomsequenzierung
 
 > **Hinweis:** Die Unterscheidung zwischen **Therapieplan** und **Therapieempfehlung** entstammt den Anforderungen des **Modellvorhabens Genomsequenzierung** für Seltene Erkrankungen.
 
@@ -179,19 +178,19 @@ In der klinischen Praxis bei seltenen Erkrankungen werden Therapieentscheidungen
 
 Diese Trennung ermöglicht eine klare Nachvollziehbarkeit der Entscheidungsfindung: Welche Therapien wurden empfohlen, welche wurden tatsächlich geplant und umgesetzt, und welche Abweichungen gab es zwischen Empfehlung und Umsetzung.
 
-#### Anwendungsbeispiele
+##### Anwendungsbeispiele
 
-##### Marfan-Syndrom
+###### Marfan-Syndrom
 
 * Medikamentös: ACE-Hemmer (Losartan) zur Progressionshemmung
 * Nicht-medikamentös: Aortenwurzelersatz bei Dilatation
 
-##### Spinale Muskelatrophie (SMA)
+###### Spinale Muskelatrophie (SMA)
 
 * Medikamentös: Gentherapie (Onasemnogene abeparvovec)
 * Nicht-medikamentös: Physiotherapie zur Funktionserhaltung
 
-#### Qualitätssicherung
+##### Qualitätssicherung
 
 Alle Therapieempfehlungen sollten:
 
@@ -200,24 +199,24 @@ Alle Therapieempfehlungen sollten:
 * Zeitangaben spezifizieren (`authoredOn`, `occurrence[x]`)
 * Status korrekt pflegen (draft → active → completed)
 
-### Studie
+#### Studie
 
 Die Studie-Profile des Moduls Seltene Erkrankungen ermöglichen die strukturierte Dokumentation von Studieninformationen und Studieneinschluss-Anfragen für Patienten mit seltenen Erkrankungen.
 
-#### Abgrenzung zum Modul Medizinische Forschungsvorhaben
+##### Abgrenzung zum Modul Medizinische Forschungsvorhaben
 
-> **Hinweis:** Detaillierte Informationen zu medizinischen Forschungsvorhaben und Studien werden im [Modul Medizinische Forschungsvorhaben](https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html) der Medizininformatik-Initiative abgebildet.Das Profil **Studieneinschluss-Anfrage** ist jedoch derzeit nicht im Modul Medizinische Forschungsvorhaben enthalten und wird daher hier im Modul Seltene Erkrankungen definiert. Dieses Profil basiert auf dem entsprechenden [Studieneinschluss-Anfrage Profil aus dem MTB-Modul](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html) und wurde für die Anforderungen bei seltenen Erkrankungen angepasst.
+> **Hinweis:** Detaillierte Informationen zu medizinischen Forschungsvorhaben und Studien werden im [Modul Medizinische Forschungsvorhaben](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/) der Medizininformatik-Initiative abgebildet.Das Modul Medizinische Forschungsvorhaben definiert die Studieneinschlussempfehlung, [MII PR Studie Studieneinschluss Anfrage](https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/de/StructureDefinition-mii-pr-studie-studieneinschluss-anfrage.html). Das Profil **Studieneinschluss-Anfrage** des Moduls Seltene Erkrankungen leitet seit Version 2027.0.0 davon ab und erbt Kategorie, Code und die Verweise auf Studie und Proband. Es ergänzt, was der Ablauf bei seltenen Erkrankungen braucht: den Grund für einen Status sowie die Extensions für Priorität und Publikation einer Empfehlung. Bis zur Ballotfassung war das Profil hier eigenständig definiert, angelehnt an das [Studieneinschluss-Anfrage Profil aus dem MTB-Modul](https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Molekulares_Tumorboard/MIIIGModulMolekularesTumorboard-TechnischeImplementierung-FHIRProfile-Behandlungsepisode-Therapieplan-MTB-Beschluss-Studieneinschlussempfehlung-Studieneinschluss-Anfrage-ServiceRequest.html).
 
-#### Übersicht der Studie-Profile
+##### Übersicht der Studie-Profile
 
-##### Studieninformationen
+###### Studieninformationen
 
 * **ResearchStudy**: Basisprofil für Studieninformationen 
 * Dokumentiert grundlegende Studiendetails
-* Verknüpfung zu detaillierten Informationen im Modul [Medizinische Forschungsvorhaben] https://www.medizininformatik-initiative.de/Kerndatensatz/Modul_Medizinische_Forschungsvorhaben/IGMIIKDSModulMedizinischeForschungsvorhaben.html
+* Verknüpfung zu detaillierten Informationen im Modul [Medizinische Forschungsvorhaben] https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0/
  
 
-##### Studieneinschluss
+###### Studieneinschluss
 
 * [**Studieneinschluss-Anfrage**](StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.md) - ServiceRequest-basiertes Profil 
 * Empfehlung zur Studienteilnahme, aber Bestätigung nicht zwingenderweise gegeben
@@ -225,9 +224,9 @@ Die Studie-Profile des Moduls Seltene Erkrankungen ermöglichen die strukturiert
 * Basiert auf dem MTB-Modul-Profil
  
 
-#### Implementierungshinweise
+##### Implementierungshinweise
 
-##### Integration mit anderen Modulen
+###### Integration mit anderen Modulen
 
 1. **Modul Medizinische Forschungsvorhaben**:
 * Für umfassende Studiendokumentation
@@ -243,14 +242,14 @@ Die Studie-Profile des Moduls Seltene Erkrankungen ermöglichen die strukturiert
 * repräsentiert Studienbeteiligungen nach Modellvorhaben Genomsequenzierung und NARSE
 * Integration in Therapieplan über CarePlan
 
-#### Anwendungsbeispiele
+##### Anwendungsbeispiele
 
-##### Seltene genetische Erkrankungen
+###### Seltene genetische Erkrankungen
 
 * Gentherapie-Studien
 * Register-basierte Studien
 
-##### Orphan Drug Entwicklung
+###### Orphan Drug Entwicklung
 
 * Phase I/II Studien für seltene Erkrankungen
 * Compassionate Use Programme

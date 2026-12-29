@@ -1,8 +1,4 @@
-# ICF example — environmental factor (chapter e), facilitator - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **ICF example — environmental factor (chapter e), facilitator**
+# ICF example — environmental factor (chapter e), facilitator - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: ICF example — environmental factor (chapter e), facilitator
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0-ballot
+Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0
 
 **status**: Final
 
 **category**: Survey
 
-**code**: Assistive products and technology for personal indoor and outdoor mobility and transportation
+**code**: Hilfsprodukte und unterstützende Technologien zur persönlichen Mobilität drinnen und draußen und zum Transport
 
 **subject**: [Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)](Patient-mii-exa-seltene-patient-sma-001.md)
 
@@ -47,7 +43,7 @@ Angepasste Sitzschale und Lagerungshilfen.
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-icf-umweltfaktor",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{
@@ -59,9 +55,9 @@ Angepasste Sitzschale und Lagerungshilfen.
   "code" : {
     "coding" : [{
       "system" : "http://hl7.org/fhir/sid/icf",
-      "code" : "e1201",
-      "display" : "Assistive products and technology for personal indoor and outdoor mobility and transportation"
-    }]
+      "code" : "e1201"
+    }],
+    "text" : "Hilfsprodukte und unterstützende Technologien zur persönlichen Mobilität drinnen und draußen und zum Transport"
   },
   "subject" : {
     "reference" : "Patient/mii-exa-seltene-patient-sma-001"

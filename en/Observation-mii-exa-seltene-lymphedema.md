@@ -1,8 +1,4 @@
-# Lymphödem - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Lymphödem - HPO-kodiert**
+# Lymphödem - HPO-kodiert - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: Lymphödem - HPO-kodiert
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0-ballot
+Profile: [MII Profile SE HPO Assessment](StructureDefinition-mii-pr-seltene-hpo-assessment.md) version: 2027.0.0
 
 **status**: Final
 
@@ -51,7 +47,7 @@ Beidseitiges Lymphödem der unteren Extremitäten
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-lymphedema",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

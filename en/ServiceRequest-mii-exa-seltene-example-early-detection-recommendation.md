@@ -1,8 +1,4 @@
-# Beispiel Früherkennungsprogramm-Empfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Früherkennungsprogramm-Empfehlung**
+# Beispiel Früherkennungsprogramm-Empfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example ServiceRequest: Beispiel Früherkennungsprogramm-Empfehlung
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0
 
 **status**: Draft
 
@@ -26,7 +22,7 @@ Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-
 
 **subject**: [Anonymous Patient Male, DoB: 2005-01-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#MRF-2024-001)](Patient-mii-exa-seltene-patient-marfan-001.md)
 
-**reasonReference**: [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-clinical.md)
+**reasonReference**: [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-clinical.md)
 
 **note**: 
 
@@ -44,7 +40,7 @@ Jährliche Echokardiographie zur Früherkennung von Aortenwurzeldilatation empfo
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-seltene-example-early-detection-recommendation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes|2027.0.0"]
   },
   "status" : "draft",
   "intent" : "proposal",

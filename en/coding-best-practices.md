@@ -1,8 +1,4 @@
-# Coding Best Practices - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Coding Best Practices**
+# Coding Best Practices - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Coding Best Practices
 

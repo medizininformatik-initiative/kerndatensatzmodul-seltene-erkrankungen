@@ -1,29 +1,31 @@
-# de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot: MII IG Kerndatensatz-Modul Seltene Erkrankungen(en)
+# de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0: MII IG Kerndatensatz-Modul Seltene Erkrankungen(en)
 
 ## Pages
 
 * [Home](en/index.md)
-* [Security and Privacy](en/security-and-privacy.md)
+* [Downloads](en/downloads.md)
 * [Changelog](en/changes.md)
-* [Code Systems](en/code-systems.md)
-* [Value Sets](en/value-sets.md)
+* [Newborn Screening](en/newborn-screening.md)
+* [Metadata Overview](en/metadata.md)
+* [Case Example Marfan Syndrome](en/marfan-example-annotations.md)
+* [Datasets and Descriptions](en/logical-models.md)
 * [Case Example Spinal Muscular Atrophy (SMA)](en/sma-example-annotations.md)
+* [Guidance for Implementers](en/implementer-guidance.md)
+* [Versioning](en/version-history.md)
+* [Extensions](en/extensions.md)
+* [Clinical vs. Genetic Diagnosis](en/clinical-genetic-diagnosis-guide.md)
+* [Code Systems](en/code-systems.md)
+* [](en/validate.md)
+* [UML Diagrams](en/uml-diagrams.md)
+* [Profiles](en/profiles.md)
+* [Coding Best Practices](en/coding-best-practices.md)
+* [Guidance](en/guidance.md)
+* [Value Sets](en/value-sets.md)
+* [Security and Privacy](en/security-and-privacy.md)
 * [Capability Statements](en/capability-statements.md)
 * [Artifacts Summary](en/artifacts.md)
-* [Case Example Marfan Syndrome](en/marfan-example-annotations.md)
-* [Metadata Overview](en/metadata.md)
-* [UML Diagrams](en/uml-diagrams.md)
-* [Newborn Screening](en/newborn-screening.md)
+* [Mapping Genome Sequencing Model Project (KDK)](en/mapping-mvgenomseq.md)
 * [Translation Information](en/translationinfo.md)
-* [Downloads](en/downloads.md)
-* [Guidance](en/guidance.md)
-* [Extensions](en/extensions.md)
-* [Profiles](en/profiles.md)
-* [Clinical vs. Genetic Diagnosis](en/clinical-genetic-diagnosis-guide.md)
-* [Coding Best Practices](en/coding-best-practices.md)
-* [Versioning](en/version-history.md)
-* [Guidance for Implementers](en/implementer-guidance.md)
-* [Datasets and Descriptions](en/logical-models.md)
 
 ## Resources
 
@@ -70,6 +72,7 @@
 
 ### Logicals
 
+* [MII LM Modellvorhaben Genomsequenzierung Seltene Erkrankungen](en/StructureDefinition-mii-lm-seltene-mvgenomseq.md)
 * [MII LM SE](en/StructureDefinition-mii-lm-seltene.md)
 
 ### Resource Profiles
@@ -109,6 +112,11 @@
 ### CapabilityStatements
 
 * [MII CPS Seltene Erkrankungen CapabilityStatement](en/CapabilityStatement-mii-cps-seltene-capabilitystatement.md)
+
+### ConceptMaps
+
+* [MII CM Seltene Therapieempfehlung zu MVGenomSeq-KDK-Codes](en/ConceptMap-mii-cm-seltene-therapieempfehlung-to-mvgenomseq.md)
+* [MII CM Seltene Erkrankungen zu Modellvorhaben Genomsequenzierung (KDK)](en/ConceptMap-mii-cm-seltene-to-mvgenomseq.md)
 
 ### ImplementationGuides
 

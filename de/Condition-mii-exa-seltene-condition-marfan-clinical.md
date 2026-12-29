@@ -1,10 +1,6 @@
-# Marfan-Syndrom - Klinische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
+# Marfan-Syndrom - Klinische Diagnose (Fallbeispiel) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Marfan-Syndrom - Klinische Diagnose**
-
-## Beispiel Condition: Marfan-Syndrom - Klinische Diagnose
+## Beispiel Condition: Marfan-Syndrom - Klinische Diagnose (Fallbeispiel)
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-12-15
 
@@ -26,21 +22,21 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 
 **subject**: [Anonymous Patient Male, DoB: 2005-01-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#MRF-2024-001)](Patient-mii-exa-seltene-patient-marfan-001.md)
 
-**encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Seen in cardiac clinic (finding); period = 2024-12-15 --> 2024-12-15; reasonCode = Chest pain](Encounter-mii-exa-seltene-encounter-cardiology.md)
+**encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Seen in cardiac clinic (finding); period = 2024-12-15 --> 2024-12-15; reasonCode = Thoraxschmerzen bei V.a. Marfan-Syndrom](Encounter-mii-exa-seltene-encounter-cardiology.md)
 
 **recordedDate**: 2024-12-15
 
-> **evidence****code**: Aortic root aneurysm**detail**: [Observation Aortic root aneurysm](Observation-mii-exa-seltene-symptom-aortic-root.md)
+> **evidence****code**: Aortic root aneurysm**detail**: [Observation Aortenwurzeldilatation](Observation-mii-exa-seltene-symptom-aortic-root.md)
 
-> **evidence****code**: Aortic regurgitation**detail**: [Observation Aortic regurgitation](Observation-mii-exa-seltene-symptom-aortic-regurg.md)
+> **evidence****code**: Aortic regurgitation**detail**: [Observation Aortenklappeninsuffizienz](Observation-mii-exa-seltene-symptom-aortic-regurg.md)
 
-> **evidence****code**: Mitral regurgitation**detail**: [Observation Mitral regurgitation](Observation-mii-exa-seltene-symptom-mitral-regurg.md)
+> **evidence****code**: Mitral regurgitation**detail**: [Observation Mitralklappeninsuffizienz](Observation-mii-exa-seltene-symptom-mitral-regurg.md)
 
 > **evidence****code**: Tall stature**detail**: [Observation Body height](Observation-mii-exa-seltene-observation-height-001.md)
 
 > **evidence****code**: Lower limb asymmetry**detail**: [Observation Leg length discrepancy](Observation-mii-exa-seltene-observation-leg-asymmetry.md)
 
-> **evidence****code**: Chest pain**detail**: [Observation Chest pain](Observation-mii-exa-seltene-symptom-chest-pain.md)
+> **evidence****code**: Chest pain**detail**: [Observation Thoraxschmerzen](Observation-mii-exa-seltene-symptom-chest-pain.md)
 
 **note**: 
 
@@ -58,7 +54,7 @@ Marfan-Syndrom klinisch diagnostiziert basierend auf kardialen Befunden, Skelett
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-condition-marfan-clinical",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

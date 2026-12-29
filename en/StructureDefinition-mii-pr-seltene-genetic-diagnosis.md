@@ -1,18 +1,6 @@
-# MII PR SE Genetic Diagnosis - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR SE Genetic Diagnosis**
+# MII PR SE Genetic Diagnosis - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Resource Profile: MII PR SE Genetic Diagnosis 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-14 | *Computable Name*:MII_PR_Seltene_GeneticDiagnosis |
-
- 
-Profile for genetically confirmed diagnosis of rare diseases with OMIM codes and links to MolGen variant/diagnostic implication resources. This profile is used when a rare disease diagnosis has been confirmed through genetic testing. 
 
 This profile describes a genetically confirmed diagnosis of a rare disease. It is used when the diagnosis has been confirmed by molecular genetic examination.
 
@@ -29,7 +17,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -153,12 +141,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-ge
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Seltene_GeneticDiagnosis",
   "title" : "MII PR SE Genetic Diagnosis",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-14T22:11:28+00:00",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -394,6 +382,29 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-seltene-ge
         "identity" : "SE-LogicalModel",
         "map" : "anamneseUndDiagnostik.genetischeDiagnose.feststellungsdatumGenDia",
         "comment" : "Feststellungsdatum genetische SE-Diagnose"
+      }]
+    },
+    {
+      "id" : "Condition.onset[x]:onsetRange",
+      "path" : "Condition.onset[x]",
+      "sliceName" : "onsetRange",
+      "type" : [{
+        "code" : "Range"
+      }]
+    },
+    {
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn",
+      "path" : "Condition.onset[x].extension",
+      "sliceName" : "Lebensphase-Beginn",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x]",
+      "path" : "Condition.onset[x].extension.value[x]",
+      "mapping" : [{
+        "identity" : "SE-LogicalModel",
+        "map" : "anamneseUndDiagnostik.genetischeDiagnose.zeitpunktGenDia",
+        "comment" : "Lebensphase bei genetischer SE-Diagnose"
       }]
     },
     {

@@ -1,8 +1,4 @@
-# Katarakt-Operation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Katarakt-Operation**
+# Katarakt-Operation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Procedure: Katarakt-Operation
 
@@ -22,7 +18,7 @@
 
 **performed**: 2024-11-12
 
-**reasonReference**: [Condition Katarakt, nicht näher bezeichnet](Condition-mii-exa-seltene-condition-cataract.md)
+**reasonReference**: [Condition Katarakt bilateral](Condition-mii-exa-seltene-condition-cataract.md)
 
 **outcome**: Erfolgreiche Linsenimplantation ohne Komplikationen
 

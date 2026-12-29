@@ -1,8 +1,4 @@
-# Beispiel Geburtslänge - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Geburtslänge**
+# Beispiel Geburtslänge - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: Beispiel Geburtslänge
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Geburtslänge](StructureDefinition-mii-pr-seltene-geburtslaenge.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Geburtslänge](StructureDefinition-mii-pr-seltene-geburtslaenge.md) version: 2027.0.0
 
 **status**: Final
 
@@ -35,7 +31,7 @@ Profile: [MII PR SE Geburtslänge](StructureDefinition-mii-pr-seltene-geburtslae
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-geburtslaenge",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-geburtslaenge|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-geburtslaenge|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

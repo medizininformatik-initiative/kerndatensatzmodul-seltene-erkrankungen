@@ -1,8 +1,4 @@
-# FBN1 Gen - Pathogene Mutation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **FBN1 Gen - Pathogene Mutation**
+# FBN1 Gen - Pathogene Mutation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: FBN1 Gen - Pathogene Mutation
 
@@ -12,21 +8,28 @@
 
 -------
 
+Profile: [MII PR MolGen Variante](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html) version: 2027.0.2
+
 **status**: Final
 
-**category**: Laboratory
+**category**: Laboratory, Genetics
 
-**code**: Genetic analysis master panel
+**code**: Genetic variant assessment
 
 **subject**: [Anonymous Patient Male, DoB: 2005-01-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#MRF-2024-001)](Patient-mii-exa-seltene-patient-marfan-001.md)
 
 **effective**: 2024-12-20
 
-**value**: Positive
+**value**: Present
 
 **interpretation**: Positive
 
-**note**: 
+**note**: , 
+
+> 
+
+Klinische Bewertung der Variante: pathogen.
+
 
 > 
 
@@ -35,11 +38,9 @@ Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom
 
 > **component****code**: Gene studied [ID]**value**: FBN1
 
-> **component****code**: DNA change (c.HGVS)**value**: c.3217G>A
+> **component****code**: DNA change (c.HGVS)**value**: NM_000138.5:c.3217G>A
 
-> **component****code**: Amino acid change (pHGVS)**value**: p.Gly1073Arg
-
-> **component****code**: Genetic variation clinical significance [Imp]**value**: Pathogenic
+> **component****code**: Amino acid change (pHGVS)**value**: NP_000129.3:p.Glu1073Lys
 
 
 
@@ -49,18 +50,27 @@ Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom
 {
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-variant-fbn1-001",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"]
+  },
   "status" : "final",
   "category" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
       "code" : "laboratory"
     }]
+  },
+  {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v2-0074",
+      "code" : "GE"
+    }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "55233-1",
-      "display" : "Genetic analysis master panel"
+      "code" : "69548-6",
+      "display" : "Genetic variant assessment"
     }]
   },
   "subject" : {
@@ -69,9 +79,9 @@ Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom
   "effectiveDateTime" : "2024-12-20",
   "valueCodeableConcept" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "10828004",
-      "display" : "Positive"
+      "system" : "http://loinc.org",
+      "code" : "LA9633-4",
+      "display" : "Present"
     }]
   },
   "interpretation" : [{
@@ -82,14 +92,16 @@ Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom
     }]
   }],
   "note" : [{
+    "text" : "Klinische Bewertung der Variante: pathogen."
+  },
+  {
     "text" : "Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom"
   }],
   "component" : [{
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48018-6",
-        "display" : "Gene studied [ID]"
+        "code" : "48018-6"
       }]
     },
     "valueCodeableConcept" : {
@@ -104,39 +116,27 @@ Pathogene FBN1-Mutation, krankheitsursächlich für Marfan-Syndrom
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48004-6",
-        "display" : "DNA change (c.HGVS)"
+        "code" : "48004-6"
       }]
     },
     "valueCodeableConcept" : {
-      "text" : "c.3217G>A"
+      "coding" : [{
+        "system" : "http://varnomen.hgvs.org",
+        "code" : "NM_000138.5:c.3217G>A"
+      }]
     }
   },
   {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48005-3",
-        "display" : "Amino acid change (pHGVS)"
-      }]
-    },
-    "valueCodeableConcept" : {
-      "text" : "p.Gly1073Arg"
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "53037-8",
-        "display" : "Genetic variation clinical significance [Imp]"
+        "code" : "48005-3"
       }]
     },
     "valueCodeableConcept" : {
       "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "LA6668-3",
-        "display" : "Pathogenic"
+        "system" : "http://varnomen.hgvs.org",
+        "code" : "NP_000129.3:p.Glu1073Lys"
       }]
     }
   }]

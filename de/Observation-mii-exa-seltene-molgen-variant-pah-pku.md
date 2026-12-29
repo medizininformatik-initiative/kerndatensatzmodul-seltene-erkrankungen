@@ -1,8 +1,4 @@
-# PAH c.1222C>T - MolGen Variante - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PAH c.1222C>T - MolGen Variante**
+# PAH c.1222C>T - MolGen Variante - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: PAH c.1222C>T - MolGen Variante
 
@@ -12,9 +8,11 @@
 
 -------
 
+Profil: [MII PR MolGen Variante](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html) version: 2027.0.2
+
 **status**: Final
 
-**category**: Laboratory
+**category**: Laboratory, Genetik
 
 **code**: Genetic variant assessment
 
@@ -22,9 +20,14 @@
 
 **effective**: 2024-08-25
 
-**value**: Positive
+**value**: Present
 
-**note**: 
+**note**: , 
+
+> 
+
+Klinische Bewertung der Variante: pathogen.
+
 
 > 
 
@@ -33,15 +36,13 @@ Homozygote pathogene PAH-Variante. Klassische Phenylketonurie; diaetetische Ther
 
 > **component****code**: Gene studied [ID]**value**: PAH
 
-> **component****code**: Genomic source class**value**: Germline
+> **component****code**: Genomic source class [Type]**value**: Germline
 
-> **component****code**: DNA change (c.HGVS)**value**: c.1222C>T
+> **component****code**: DNA change (c.HGVS)**value**: NM_000277.3:c.1222C>T
 
-> **component****code**: Amino acid change (pHGVS)**value**: p.Arg408Trp
+> **component****code**: Amino acid change (pHGVS)**value**: NP_000268.1:p.Arg408Trp
 
 > **component****code**: Allelic state**value**: Homozygous
-
-> **component****code**: Genetic variation clinical significance [Imp]**value**: Pathogenic
 
 
 
@@ -51,11 +52,20 @@ Homozygote pathogene PAH-Variante. Klassische Phenylketonurie; diaetetische Ther
 {
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-molgen-variant-pah-pku",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"]
+  },
   "status" : "final",
   "category" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
       "code" : "laboratory"
+    }]
+  },
+  {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v2-0074",
+      "code" : "GE"
     }]
   }],
   "code" : {
@@ -71,20 +81,22 @@ Homozygote pathogene PAH-Variante. Klassische Phenylketonurie; diaetetische Ther
   "effectiveDateTime" : "2024-08-25",
   "valueCodeableConcept" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "10828004",
-      "display" : "Positive"
+      "system" : "http://loinc.org",
+      "code" : "LA9633-4",
+      "display" : "Present"
     }]
   },
   "note" : [{
+    "text" : "Klinische Bewertung der Variante: pathogen."
+  },
+  {
     "text" : "Homozygote pathogene PAH-Variante. Klassische Phenylketonurie; diaetetische Therapie indiziert."
   }],
   "component" : [{
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48018-6",
-        "display" : "Gene studied [ID]"
+        "code" : "48018-6"
       }]
     },
     "valueCodeableConcept" : {
@@ -99,8 +111,7 @@ Homozygote pathogene PAH-Variante. Klassische Phenylketonurie; diaetetische Ther
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48002-0",
-        "display" : "Genomic source class"
+        "code" : "48002-0"
       }]
     },
     "valueCodeableConcept" : {
@@ -115,32 +126,35 @@ Homozygote pathogene PAH-Variante. Klassische Phenylketonurie; diaetetische Ther
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48004-6",
-        "display" : "DNA change (c.HGVS)"
+        "code" : "48004-6"
       }]
     },
     "valueCodeableConcept" : {
-      "text" : "c.1222C>T"
+      "coding" : [{
+        "system" : "http://varnomen.hgvs.org",
+        "code" : "NM_000277.3:c.1222C>T"
+      }]
     }
   },
   {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48005-3",
-        "display" : "Amino acid change (pHGVS)"
+        "code" : "48005-3"
       }]
     },
     "valueCodeableConcept" : {
-      "text" : "p.Arg408Trp"
+      "coding" : [{
+        "system" : "http://varnomen.hgvs.org",
+        "code" : "NP_000268.1:p.Arg408Trp"
+      }]
     }
   },
   {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "53034-5",
-        "display" : "Allelic state"
+        "code" : "53034-5"
       }]
     },
     "valueCodeableConcept" : {
@@ -148,22 +162,6 @@ Homozygote pathogene PAH-Variante. Klassische Phenylketonurie; diaetetische Ther
         "system" : "http://loinc.org",
         "code" : "LA6705-3",
         "display" : "Homozygous"
-      }]
-    }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "53037-8",
-        "display" : "Genetic variation clinical significance [Imp]"
-      }]
-    },
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "LA6668-3",
-        "display" : "Pathogenic"
       }]
     }
   }]

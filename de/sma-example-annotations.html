@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Fallbeispiel Spinale Muskelatrophie (SMA) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot</title>
+    <title>Fallbeispiel Spinale Muskelatrophie (SMA) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"10"}
     h3,h4,h5,h6{--heading-prefix:"10"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Seltene Erkrankungen</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -229,18 +232,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/sma-example-annotations.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/sma-example-annotations.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -251,7 +256,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Fallbeispiel Spinale Muskelatrophie (SMA)</b></li>
@@ -274,11 +279,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Seltene Erkrankungen (v2027.0.0-ballot: 2027 Ballot 1) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Seltene Erkrankungen (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Fallbeispiel Spinale Muskelatrophie (SMA)</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -290,59 +303,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div class="markdown-toc">
-<ul id="markdown-toc">
-  <li><a href="#sma-fallbeispiel---semantische-annotationen" id="markdown-toc-sma-fallbeispiel---semantische-annotationen">SMA Fallbeispiel - Semantische Annotationen</a>    <ul>
-      <li><a href="#übersicht" id="markdown-toc-übersicht">Übersicht</a></li>
-      <li><a href="#zeitlicher-verlauf" id="markdown-toc-zeitlicher-verlauf">Zeitlicher Verlauf</a>        <ul>
-          <li><a href="#1-neugeborenenscreening-18072024" id="markdown-toc-1-neugeborenenscreening-18072024">1. Neugeborenenscreening (18.07.2024)</a></li>
-          <li><a href="#2-ambulante-erstvorstellung-22072024" id="markdown-toc-2-ambulante-erstvorstellung-22072024">2. Ambulante Erstvorstellung (22.07.2024)</a></li>
-          <li><a href="#3-molekulargenetische-diagnostik-26072024" id="markdown-toc-3-molekulargenetische-diagnostik-26072024">3. Molekulargenetische Diagnostik (26.07.2024)</a></li>
-          <li><a href="#4-stationäre-therapie-29072024" id="markdown-toc-4-stationäre-therapie-29072024">4. Stationäre Therapie (29.07.2024)</a></li>
-          <li><a href="#5-nachsorge-12082024" id="markdown-toc-5-nachsorge-12082024">5. Nachsorge (12.08.2024)</a></li>
-        </ul>
-      </li>
-      <li><a href="#semantische-annotationen" id="markdown-toc-semantische-annotationen">Semantische Annotationen</a>        <ul>
-          <li><a href="#patient" id="markdown-toc-patient">Patient</a></li>
-          <li><a href="#familienanamnese" id="markdown-toc-familienanamnese">Familienanamnese</a></li>
-          <li><a href="#diagnosen" id="markdown-toc-diagnosen">Diagnosen</a></li>
-          <li><a href="#genetische-befunde" id="markdown-toc-genetische-befunde">Genetische Befunde</a></li>
-          <li><a href="#prozeduren" id="markdown-toc-prozeduren">Prozeduren</a></li>
-          <li><a href="#laborwerte" id="markdown-toc-laborwerte">Laborwerte</a></li>
-          <li><a href="#behandlungsplan" id="markdown-toc-behandlungsplan">Behandlungsplan</a></li>
-        </ul>
-      </li>
-      <li><a href="#fhir-mapping" id="markdown-toc-fhir-mapping">FHIR-Mapping</a>        <ul>
-          <li><a href="#verwendete-profile" id="markdown-toc-verwendete-profile">Verwendete Profile</a></li>
-          <li><a href="#ressourcen-übersicht" id="markdown-toc-ressourcen-übersicht">Ressourcen-Übersicht</a></li>
-          <li><a href="#bundle" id="markdown-toc-bundle">Bundle</a></li>
-        </ul>
-      </li>
-      <li><a href="#implementierung" id="markdown-toc-implementierung">Implementierung</a>        <ul>
-          <li><a href="#ressourcen-diagramme" id="markdown-toc-ressourcen-diagramme">Ressourcen-Diagramme</a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-</ul>
-
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 <!-- DE-Uebersetzungsseite; Quelle(n): sma-example-annotations.md + SMA_Case_Resources_Diagram.svg (restauriert) — Migration 2026-08-28, page-map.tsv -->
-<h1 id="sma-fallbeispiel---semantische-annotationen">SMA Fallbeispiel - Semantische Annotationen</h1>
+<h3 id="sma-fallbeispiel---semantische-annotationen">SMA Fallbeispiel - Semantische Annotationen</h3>
 
-<h2 id="übersicht">Übersicht</h2>
+<h4 id="übersicht">Übersicht</h4>
 <p>Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel einer Spinalen Muskelatrophie (SMA) bei einem Neugeborenen.</p>
 
-<h2 id="zeitlicher-verlauf">Zeitlicher Verlauf</h2>
+<h4 id="zeitlicher-verlauf">Zeitlicher Verlauf</h4>
 
-<h3 id="1-neugeborenenscreening-18072024">1. Neugeborenenscreening (18.07.2024)</h3>
+<h5 id="1-neugeborenenscreening-18072024">1. Neugeborenenscreening (18.07.2024)</h5>
 <ul>
   <li><strong>Verdachtsdiagnose</strong>: Spinale Muskelatrophie (SMA)</li>
   <li><strong>Setting</strong>: Screening</li>
   <li><strong>Status</strong>: Verdacht</li>
 </ul>
 
-<h3 id="2-ambulante-erstvorstellung-22072024">2. Ambulante Erstvorstellung (22.07.2024)</h3>
+<h5 id="2-ambulante-erstvorstellung-22072024">2. Ambulante Erstvorstellung (22.07.2024)</h5>
 <ul>
   <li><strong>Einweisungsdiagnose</strong>:
     <ul>
@@ -354,7 +333,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Zentrum</strong>: Spezialisiertes SMA-Zentrum</li>
 </ul>
 
-<h3 id="3-molekulargenetische-diagnostik-26072024">3. Molekulargenetische Diagnostik (26.07.2024)</h3>
+<h5 id="3-molekulargenetische-diagnostik-26072024">3. Molekulargenetische Diagnostik (26.07.2024)</h5>
 <ul>
   <li><strong>Untersuchungsmaterial</strong>: EDTA-Blut</li>
   <li><strong>Befund</strong>:
@@ -367,7 +346,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Bestätigung</strong>: Klinischer Verdacht bestätigt</li>
 </ul>
 
-<h3 id="4-stationäre-therapie-29072024">4. Stationäre Therapie (29.07.2024)</h3>
+<h5 id="4-stationäre-therapie-29072024">4. Stationäre Therapie (29.07.2024)</h5>
 <ul>
   <li><strong>Behandlung</strong>: Gentherapeutikum</li>
   <li><strong>Begleitmedikation</strong>: Prednisolon (prätherapeutisch)</li>
@@ -382,7 +361,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </li>
 </ul>
 
-<h3 id="5-nachsorge-12082024">5. Nachsorge (12.08.2024)</h3>
+<h5 id="5-nachsorge-12082024">5. Nachsorge (12.08.2024)</h5>
 <ul>
   <li><strong>Setting</strong>: Ambulant</li>
   <li><strong>Laborwerte</strong>:
@@ -403,22 +382,22 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </li>
 </ul>
 
-<h2 id="semantische-annotationen">Semantische Annotationen</h2>
+<h4 id="semantische-annotationen">Semantische Annotationen</h4>
 
-<h3 id="patient">Patient</h3>
+<h5 id="patient">Patient</h5>
 <ul>
   <li><strong>Geschlecht</strong>: Weiblich</li>
   <li><strong>Geburtsdatum</strong>: ~Juli 2024 (Neugeborenes)</li>
   <li><strong>Relevante Merkmale</strong>: Neugeborenes mit SMA</li>
 </ul>
 
-<h3 id="familienanamnese">Familienanamnese</h3>
+<h5 id="familienanamnese">Familienanamnese</h5>
 <ul>
   <li><strong>Urgroßmutter</strong>: Unbekannte Muskelerkrankung</li>
   <li><strong>Sonstige Familie</strong>: Unauffällig</li>
 </ul>
 
-<h3 id="diagnosen">Diagnosen</h3>
+<h5 id="diagnosen">Diagnosen</h5>
 <ol>
   <li><strong>Hauptdiagnose</strong>:
     <ul>
@@ -432,26 +411,30 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </li>
 </ol>
 
-<h3 id="genetische-befunde">Genetische Befunde</h3>
+<h5 id="genetische-befunde">Genetische Befunde</h5>
+<p>Beide Befunde sind Instanzen von <code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code> (LOINC 69548-6 „Genetic variant assessment").</p>
+
 <ol>
   <li><strong>SMN1-Gen Deletion</strong>:
     <ul>
-      <li><strong>Gen</strong>: SMN1 (OMIM: 600354, HGNC: HGNC:11117)</li>
-      <li><strong>Variante</strong>: Homozygote Deletion</li>
-      <li><strong>Kopienanzahl</strong>: 0</li>
-      <li><strong>Interpretation</strong>: Pathologisch, krankheitsursächlich</li>
+      <li><strong>Gen</strong>: SMN1 (OMIM: 600354) — LOINC 48018-6 = HGNC:11117</li>
+      <li><strong>Ergebnis</strong>: Variante vorhanden — LOINC LA9633-4 „Present"</li>
+      <li><strong>Variante</strong>: Homozygote Deletion — Zygotie, LOINC 53034-5 = LA6705-3 „Homozygous"</li>
+      <li><strong>Kopienanzahl</strong>: 0 — LOINC 82155-3</li>
+      <li><strong>Referenz-Assembly</strong>: GRCh38 — LOINC 62374-4 = LA26806-2</li>
+      <li><strong>Interpretation</strong>: Pathologisch, krankheitsursächlich — <code class="language-plaintext highlighter-rouge">interpretation</code> POS und eine Anmerkung</li>
     </ul>
   </li>
   <li><strong>SMN2-Gen Kopienanzahl</strong>:
     <ul>
-      <li><strong>Gen</strong>: SMN2 (OMIM: 601627, HGNC: HGNC:11118)</li>
-      <li><strong>Kopienanzahl</strong>: 2</li>
-      <li><strong>Interpretation</strong>: Modifikator des Phänotyps</li>
+      <li><strong>Gen</strong>: SMN2 (OMIM: 601627) — LOINC 48018-6 = HGNC:11118</li>
+      <li><strong>Kopienanzahl</strong>: 2 — LOINC 82155-3</li>
+      <li><strong>Interpretation</strong>: Modifikator des Phänotyps — als Anmerkung</li>
     </ul>
   </li>
 </ol>
 
-<h3 id="prozeduren">Prozeduren</h3>
+<h5 id="prozeduren">Prozeduren</h5>
 <ol>
   <li><strong>Gentherapie</strong>:
     <ul>
@@ -465,7 +448,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </li>
 </ol>
 
-<h3 id="laborwerte">Laborwerte</h3>
+<h5 id="laborwerte">Laborwerte</h5>
 <ol>
   <li><strong>ALT (Alanin-Aminotransferase)</strong>:
     <ul>
@@ -494,7 +477,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </li>
 </ol>
 
-<h3 id="behandlungsplan">Behandlungsplan</h3>
+<h5 id="behandlungsplan">Behandlungsplan</h5>
 <ul>
   <li><strong>Gentherapie</strong>: Einmalig verabreicht</li>
   <li><strong>Prednisolon</strong>: Fortführung nach Entlassung</li>
@@ -508,17 +491,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </li>
 </ul>
 
-<h2 id="fhir-mapping">FHIR-Mapping</h2>
+<h4 id="fhir-mapping">FHIR-Mapping</h4>
 
-<h3 id="verwendete-profile">Verwendete Profile</h3>
+<h5 id="verwendete-profile">Verwendete Profile</h5>
 
 <p>Die Liste nennt, was die Beispielinstanzen tatsächlich in <code class="language-plaintext highlighter-rouge">meta.profile</code>
 deklarieren. Ressourcen ohne Eintrag verwenden bewusst die blanke
 FHIR-Basisressource: Dieses Modul profiliert, was für seltene Erkrankungen
-spezifisch ist, und verweist für den Rest auf die Nachbarmodule — Laborwerte
-gehören ins <strong>Laborbefund</strong>-Modul, Variantenbefunde in den
-<strong>Molekulargenetischen Befund</strong>. Keines von beiden ist eine Abhängigkeit dieses
-Moduls, und nichts hier erbt davon.</p>
+spezifisch ist, und verweist für den Rest auf die Nachbarmodule. Laborwerte
+gehören ins <strong>Laborbefund</strong>-Modul, das keine Abhängigkeit dieses Moduls ist; die
+Labor-Observations hier sind deshalb unprofiliert. Variantenbefunde gehören in den
+<strong>Molekulargenetischen Befund</strong>, der eine Abhängigkeit ist: Die Varianten-Beispiele
+sind Instanzen seines Varianten-Profils.</p>
 
 <ul>
   <li><strong>Klinische Diagnose</strong> (Verdacht, klinisch): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-clinical-diagnosis</code></li>
@@ -526,13 +510,14 @@ Moduls, und nichts hier erbt davon.</p>
   <li><strong>Therapieempfehlung, medikamentös</strong> (Gentherapie): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-therapieempfehlung</code></li>
   <li><strong>Therapieempfehlung, nicht-medikamentös</strong> (Physiotherapie): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-therapieempfehlung-nicht-medikamentoes</code></li>
   <li><strong>Durchgeführte Therapie</strong> (NARSE): <code class="language-plaintext highlighter-rouge">mii-pr-seltene-therapie-durchgefuehrt</code></li>
-  <li><strong>Unprofilierte Basisressourcen</strong>: Patient, die Labor- und Varianten-Observations,
+  <li><strong>Variante</strong> (SMN1, SMN2): <code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code> des Moduls Molekulargenetischer Befund</li>
+  <li><strong>Unprofilierte Basisressourcen</strong>: Patient, die Labor-Observations,
 die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
 </ul>
 
-<h3 id="ressourcen-übersicht">Ressourcen-Übersicht</h3>
+<h5 id="ressourcen-übersicht">Ressourcen-Übersicht</h5>
 
-<h4 id="patient-und-familienanamnese">Patient und Familienanamnese</h4>
+<h6 id="patient-und-familienanamnese">Patient und Familienanamnese</h6>
 
 <table>
   <thead>
@@ -562,7 +547,7 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
   </tbody>
 </table>
 
-<h4 id="diagnose-verlauf">Diagnose-Verlauf</h4>
+<h6 id="diagnose-verlauf">Diagnose-Verlauf</h6>
 
 <table>
   <thead>
@@ -603,7 +588,7 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
   </tbody>
 </table>
 
-<h4 id="screening-und-genetische-befunde">Screening und Genetische Befunde</h4>
+<h6 id="screening-und-genetische-befunde">Screening und Genetische Befunde</h6>
 
 <table>
   <thead>
@@ -627,24 +612,24 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">mii-exa-seltene-variant-smn1-001</code></td>
-      <td>Observation</td>
+      <td>Observation (<code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code>)</td>
       <td>SMN1 (HGNC:11117) - Konfirmatorisch</td>
-      <td>0 Kopien (Deletion)</td>
+      <td>Vorhanden (LA9633-4), homozygot (LA6705-3), 0 Kopien (LOINC 82155-3)</td>
       <td>26.07.2024</td>
-      <td>Pathologisch, krankheitsursächlich</td>
+      <td>Pathologisch, krankheitsursächlich (POS)</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">mii-exa-seltene-variant-smn2-001</code></td>
-      <td>Observation</td>
+      <td>Observation (<code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code>)</td>
       <td>SMN2 (HGNC:11118) - Konfirmatorisch</td>
-      <td>2 Kopien</td>
+      <td>2 Kopien (LOINC 82155-3)</td>
       <td>26.07.2024</td>
       <td>Phänotyp-Modifikator</td>
     </tr>
   </tbody>
 </table>
 
-<h4 id="behandlung">Behandlung</h4>
+<h6 id="behandlung">Behandlung</h6>
 
 <table>
   <thead>
@@ -669,7 +654,7 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
   </tbody>
 </table>
 
-<h4 id="laborwerte-1">Laborwerte</h4>
+<h6 id="laborwerte-1">Laborwerte</h6>
 
 <table>
   <thead>
@@ -742,7 +727,7 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
   </tbody>
 </table>
 
-<h4 id="behandlungskontakte">Behandlungskontakte</h4>
+<h6 id="behandlungskontakte">Behandlungskontakte</h6>
 
 <table>
   <thead>
@@ -791,7 +776,7 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
   </tbody>
 </table>
 
-<h4 id="klinische-beurteilungen">Klinische Beurteilungen</h4>
+<h6 id="klinische-beurteilungen">Klinische Beurteilungen</h6>
 
 <table>
   <thead>
@@ -824,7 +809,7 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
   </tbody>
 </table>
 
-<h3 id="bundle">Bundle</h3>
+<h5 id="bundle">Bundle</h5>
 
 <table>
   <thead>
@@ -845,17 +830,17 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
   </tbody>
 </table>
 
-<h2 id="implementierung">Implementierung</h2>
+<h4 id="implementierung">Implementierung</h4>
 
 <p>Die vollständigen FHIR-Ressourcen sind in den FSH-Quellen dieses Moduls definiert (<code class="language-plaintext highlighter-rouge">input/fsh/Beispiel_SMA/</code>), inklusive Transaction Bundle.</p>
 
-<h3 id="ressourcen-diagramme">Ressourcen-Diagramme</h3>
+<h5 id="ressourcen-diagramme">Ressourcen-Diagramme</h5>
 
-<h4 id="gesamtübersicht-aller-ressourcen-und-beziehungen">Gesamtübersicht aller Ressourcen und Beziehungen</h4>
+<h6 id="gesamtübersicht-aller-ressourcen-und-beziehungen">Gesamtübersicht aller Ressourcen und Beziehungen</h6>
 
 <p><img src="SMA_Case_Resources_Diagram.svg" alt="SMA-Fallbeispiel Ressourcenübersicht" /></p>
 
-<h4 id="zeitlicher-verlauf-1">Zeitlicher Verlauf</h4>
+<h6 id="zeitlicher-verlauf-1">Zeitlicher Verlauf</h6>
 
 <p><img src="SMA_Case_Timeline_Diagram.svg" alt="SMA-Fallbeispiel zeitlicher Verlauf" /></p>
 
@@ -873,9 +858,11 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -883,8 +870,12 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 22:11+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-29 13:42:00 +0000">
+    2026-12-29
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -894,9 +885,8 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -907,10 +897,25 @@ die MolGen-DiagnosticReports und das Transaktions-Bundle</li>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

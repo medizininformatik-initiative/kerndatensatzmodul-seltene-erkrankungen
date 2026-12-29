@@ -1,8 +1,4 @@
-# Beispiel NARSE Gentherapie bei SMA - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel NARSE Gentherapie bei SMA**
+# Beispiel NARSE Gentherapie bei SMA - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Procedure: Beispiel NARSE Gentherapie bei SMA
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Seltene Erkrankungen Therapie Durchgeführt](StructureDefinition-mii-pr-seltene-therapie-durchgefuehrt.md) version: 2027.0.0-ballot
+Profile: [MII PR Seltene Erkrankungen Therapie Durchgeführt](StructureDefinition-mii-pr-seltene-therapie-durchgefuehrt.md) version: 2027.0.0
 
 **status**: Completed
 
@@ -31,7 +27,7 @@ Profile: [MII PR Seltene Erkrankungen Therapie Durchgeführt](StructureDefinitio
   "resourceType" : "Procedure",
   "id" : "mii-exa-seltene-narse-gentherapie-sma",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapie-durchgefuehrt|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapie-durchgefuehrt|2027.0.0"]
   },
   "status" : "completed",
   "code" : {

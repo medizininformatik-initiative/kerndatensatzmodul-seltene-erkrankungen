@@ -1,8 +1,4 @@
-# SMA Diagnostische Implikation - MolGen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **SMA Diagnostische Implikation - MolGen**
+# SMA Diagnostische Implikation - MolGen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example DiagnosticReport: SMA Diagnostische Implikation - MolGen
 
@@ -12,7 +8,7 @@
 
 -------
 
-## Genetic analysis report (Laboratory) 
+### Genetic analysis report (Laboratory) 
 
 | | |
 | :--- | :--- |
@@ -22,8 +18,9 @@
 **Report Details**
 
 * **Code**: [Genetic variant assessment](Observation-mii-exa-seltene-molgen-variant-smn1-deletion.md)
-  * **Value**: Positive
+  * **Value**: Present
   * **Flags**: Final,Positive
+  * **Note**: > Klinische Bewertung der Variante: pathogen.
 
 Homozygote Deletion des SMN1-Gens nachgewiesen. Diagnose: Spinale Muskelatrophie. 2 Kopien des SMN2-Gens vorhanden, vereinbar mit schwerem Phänotyp (Typ 1).
 

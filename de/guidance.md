@@ -1,9 +1,8 @@
-# Anleitung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Anleitung**
+# Anleitung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Anleitung
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Im vorliegenden IG wird daraus abgeleitet, nach europäischem Datensatz ([CDS-ERDRI.eu](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/JRC-2018-00192-00-00-DE-TRA-00-Final.pdf)) und französischen Datensatz ([SDM-MR.fr](https://www.bndmr.fr/les-donnees-collectees/le-set-de-donnees-minimal/)) Vorbild in möglichst vielen Einrichtungen, an möglichst vielen klnischen Arbeitsplätzen für möglichst viele Betroffene von Seltenen Erkrankungen sowie durch Betroffene in eigener Regie die Dokumentation einheitlicher, interoperabler Minimalbasisdatensätze anzustreben.
 

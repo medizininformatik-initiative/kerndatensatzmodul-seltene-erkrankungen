@@ -1,8 +1,4 @@
-# Hereditäres Mamma- und Ovarialkarzinom-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Hereditäres Mamma- und Ovarialkarzinom-Syndrom**
+# Hereditäres Mamma- und Ovarialkarzinom-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Condition: Hereditäres Mamma- und Ovarialkarzinom-Syndrom
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Genetic Diagnosis](StructureDefinition-mii-pr-seltene-genetic-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-11-01
 
@@ -48,7 +44,7 @@ Pathogene Variante c.68_69del (p.Glu23Valfs*17) in BRCA1 nachgewiesen. Penetranz
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-example-brca1-genetic-diagnosis",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

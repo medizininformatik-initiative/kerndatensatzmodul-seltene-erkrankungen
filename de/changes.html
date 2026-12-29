@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot</title>
+    <title>Änderungshistorie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"13"}
     h3,h4,h5,h6{--heading-prefix:"13"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Seltene Erkrankungen</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -229,18 +232,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -251,7 +256,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Änderungshistorie</b></li>
@@ -274,11 +279,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Seltene Erkrankungen (v2027.0.0-ballot: 2027 Ballot 1) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Seltene Erkrankungen (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungshistorie</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -292,31 +305,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#version-202700-ballotrc1" id="markdown-toc-version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</a>    <ul>
-      <li><a href="#neue-funktionen" id="markdown-toc-neue-funktionen">Neue Funktionen</a></li>
-      <li><a href="#breaking-changes" id="markdown-toc-breaking-changes">Breaking Changes</a></li>
-      <li><a href="#fehlerbehebungen" id="markdown-toc-fehlerbehebungen">Fehlerbehebungen</a></li>
-      <li><a href="#dokumentation" id="markdown-toc-dokumentation">Dokumentation</a></li>
-      <li><a href="#governance" id="markdown-toc-governance">Governance</a></li>
-    </ul>
-  </li>
-  <li><a href="#version-202601-patch-release" id="markdown-toc-version-202601-patch-release">Version 2026.0.1 (Patch-Release)</a>    <ul>
-      <li><a href="#abhängigkeiten" id="markdown-toc-abhängigkeiten">Abhängigkeiten</a></li>
-      <li><a href="#fehlerbehebungen-1" id="markdown-toc-fehlerbehebungen-1">Fehlerbehebungen</a></li>
-      <li><a href="#cicd-und-tooling" id="markdown-toc-cicd-und-tooling">CI/CD und Tooling</a></li>
-    </ul>
-  </li>
-  <li><a href="#version-202600-finale-version" id="markdown-toc-version-202600-finale-version">Version 2026.0.0 (Finale Version)</a>    <ul>
-      <li><a href="#änderungen-seit-v202600-rc1" id="markdown-toc-änderungen-seit-v202600-rc1">Änderungen seit v2026.0.0-rc.1</a></li>
-    </ul>
-  </li>
-  <li><a href="#änderungen-version-v202600-rc1-release-candidate-1" id="markdown-toc-änderungen-version-v202600-rc1-release-candidate-1">Änderungen Version v2026.0.0-rc.1 (Release Candidate 1)</a>    <ul>
-      <li><a href="#neue-funktionen-1" id="markdown-toc-neue-funktionen-1">Neue Funktionen</a></li>
-      <li><a href="#dokumentationsverbesserungen" id="markdown-toc-dokumentationsverbesserungen">Dokumentationsverbesserungen</a></li>
-      <li><a href="#fehlerbehebungen-2" id="markdown-toc-fehlerbehebungen-2">Fehlerbehebungen</a></li>
-      <li><a href="#validierung-und-qualitätsverbesserungen-aus-ballot-feedback" id="markdown-toc-validierung-und-qualitätsverbesserungen-aus-ballot-feedback">Validierung und Qualitätsverbesserungen (aus Ballot-Feedback)</a></li>
-    </ul>
-  </li>
+  <li><a href="#version-202700-finale-version-nach-ballot-auflösung" id="markdown-toc-version-202700-finale-version-nach-ballot-auflösung">Version 2027.0.0 (finale Version nach Ballot-Auflösung)</a></li>
+  <li><a href="#version-202700-ballotrc1" id="markdown-toc-version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</a></li>
+  <li><a href="#version-202601-patch-release" id="markdown-toc-version-202601-patch-release">Version 2026.0.1 (Patch-Release)</a></li>
+  <li><a href="#version-202600-finale-version" id="markdown-toc-version-202600-finale-version">Version 2026.0.0 (Finale Version)</a></li>
+  <li><a href="#änderungen-version-v202600-rc1-release-candidate-1" id="markdown-toc-änderungen-version-v202600-rc1-release-candidate-1">Änderungen Version v2026.0.0-rc.1 (Release Candidate 1)</a></li>
 </ul>
 
 </div>
@@ -325,9 +318,74 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <hr />
 
-<h2 id="version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</h2>
+<h3 id="version-202700-finale-version-nach-ballot-auflösung">Version 2027.0.0 (finale Version nach Ballot-Auflösung)</h3>
 
-<h3 id="neue-funktionen">Neue Funktionen</h3>
+<h4 id="breaking-changes">Breaking Changes</h4>
+
+<ul>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">change</code> <strong><code class="language-plaintext highlighter-rouge">mii-pr-seltene-symptom-condition</code> erbt jetzt vom Modul Symptom</strong> (<code class="language-plaintext highlighter-rouge">MII_PR_Symptom_Condition</code>, Paket <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.symptom</code> 2027.0.0) statt von <code class="language-plaintext highlighter-rouge">Condition</code>. Die Ableitung von <code class="language-plaintext highlighter-rouge">Condition</code> war im Juli 2026 bewusst gewählt (Issue #32), weil das Modul Symptom nur als Release Candidate vorlag. Inzwischen ist es wie die übrigen Abhängigkeiten veröffentlicht, und sein Condition-Profil trägt die fhir.de-Extension <code class="language-plaintext highlighter-rouge">lebensphase</code> an <code class="language-plaintext highlighter-rouge">onsetRange</code> (Slice <code class="language-plaintext highlighter-rouge">Lebensphase-Beginn</code>), in einem Kontext, den die Extension zulässt. Die Ballotfassung des Moduls Symptom führte sie an <code class="language-plaintext highlighter-rouge">onsetPeriod.start</code> und <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code>; mit 2027.0.0 gibt es eine Lebensphase je Symptom, die bei Beginn, und dieses Modul folgt dem. Die Lebensphase bei Symptombeginn hat damit einen kodierten Platz; vorher lief sie auf <code class="language-plaintext highlighter-rouge">onsetString</code>, Freitext ohne ValueSet. <code class="language-plaintext highlighter-rouge">string</code> entfällt in <code class="language-plaintext highlighter-rouge">onset[x]</code> und <code class="language-plaintext highlighter-rouge">abatement[x]</code>; die eigenen Regeln (HPO-Bindung, HPO-Schweregrad) bleiben darüber bestehen. Die Coding-Slices für HPO, SNOMED CT und ICD-10-GM sind jetzt die des Moduls Symptom (<code class="language-plaintext highlighter-rouge">hpo</code>, <code class="language-plaintext highlighter-rouge">sct</code>, <code class="language-plaintext highlighter-rouge">icd10-gm</code>, auf 0..1 eingeschränkt) statt eigener Slices <code class="language-plaintext highlighter-rouge">hpoCoding</code>, <code class="language-plaintext highlighter-rouge">snomedCoding</code> und <code class="language-plaintext highlighter-rouge">icd10GMCoding</code> auf denselben Systemen; eigen bleibt nur <code class="language-plaintext highlighter-rouge">mondoCoding</code>. Das Beispiel <code class="language-plaintext highlighter-rouge">mii-exa-seltene-symptom-condition</code> zeigt eine <code class="language-plaintext highlighter-rouge">Range</code> mit Lebensphase</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">change</code> <strong><code class="language-plaintext highlighter-rouge">mii-pr-seltene-studieneinschluss-anfrage</code> erbt jetzt vom Modul Medizinische Forschungsvorhaben</strong> (<code class="language-plaintext highlighter-rouge">MII_PR_Studie_Studieneinschluss_Anfrage</code>, Paket <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.studie</code> 2027.0.0) statt direkt von <code class="language-plaintext highlighter-rouge">ServiceRequest</code>. <code class="language-plaintext highlighter-rouge">intent = proposal</code>, Kategorie (<code class="language-plaintext highlighter-rouge">110465008</code>) und Code (<code class="language-plaintext highlighter-rouge">702475000</code>) sind unverändert, werden aber als Pattern statt als fester Wert geerbt, die beiden letzten mit den Displays <em>Clinical trial</em> und <em>Referral to clinical trial</em> geerbt; <code class="language-plaintext highlighter-rouge">subject</code> ist auf Patient eingeschränkt und Must Support; der Slice <code class="language-plaintext highlighter-rouge">supportingInfo[Studie]</code> wird geerbt und nach Profil diskriminiert, der Slice <code class="language-plaintext highlighter-rouge">supportingInfo[Proband]</code> (0..1) ist neu. <code class="language-plaintext highlighter-rouge">statusReason</code> und die Extensions für Priorität und Publikation bleiben. Das Profil beansprucht nur die CRMI-Profile und erbt die Governance-Metadaten des Moduls Medizinische Forschungsvorhaben</p>
+  </li>
+</ul>
+
+<h4 id="neue-funktionen">Neue Funktionen</h4>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">feat</code> <strong>Mapping zum Modellvorhaben Genomsequenzierung (KDK Seltene Erkrankungen, BfArM-Schema v2.3)</strong>, nach dem Muster des Moduls Onkologie. Neu sind das Logical Model <code class="language-plaintext highlighter-rouge">mii-lm-seltene-mvgenomseq</code> (Teile <code class="language-plaintext highlighter-rouge">case</code>, <code class="language-plaintext highlighter-rouge">plan</code>, <code class="language-plaintext highlighter-rouge">followUp</code>, Feldnamen unverändert aus dem JSON-Schema), die ConceptMap <code class="language-plaintext highlighter-rouge">mii-cm-seltene-to-mvgenomseq</code> (Profilelement zu KDK-Feld, 10 Profile, 47 Zuordnungen) und die ConceptMap <code class="language-plaintext highlighter-rouge">mii-cm-seltene-therapieempfehlung-to-mvgenomseq</code> für die Therapie-Codes, die vom KDK abweichen (<code class="language-plaintext highlighter-rouge">gene-therapy</code> gegenüber <code class="language-plaintext highlighter-rouge">genetic</code>, kebab-case gegenüber camelCase). Die neue Seite <a href="mapping-mvgenomseq.html">Mapping Modellvorhaben Genomsequenzierung</a> zeigt Abdeckung, Zuordnungen und die KDK-Felder ohne Quelle, erzeugt von <code class="language-plaintext highlighter-rouge">scripts/generate-mvgenomseq-mapping.py</code>. <code class="language-plaintext highlighter-rouge">metaData</code> (Person, Consent) und <code class="language-plaintext highlighter-rouge">molecular</code> (Molekulargenetik) sind wie in der Onkologie nicht Gegenstand. Der auskommentierte Mapping-Block zum Modellvorhaben in <code class="language-plaintext highlighter-rouge">mii-lm-seltene</code> ist entfernt: Er beschrieb einen älteren Schemastand und mischte Felder der Onkologie hinein</li>
+</ul>
+
+<h4 id="änderungen">Änderungen</h4>
+
+<ul>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">change</code> <strong>SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt</strong> (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, basiert auf International 2026-10-01; vorher: International 2026-07-01 im Manifest, International 2025-07-01 im Alias) im Expansions-Manifest und im <code class="language-plaintext highlighter-rouge">$sct</code>-Alias, gemäß der MII Terminology Version Policy für v2027.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">build</code> <strong>Abhängigkeiten auf die Pins des Meta-Moduls angehoben</strong>: <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.1.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0 → 5.4.1. Die MII-Module Meta, Basis, Studie, Medikation und Symptom wechseln von 2027.0.0-ballot auf die veröffentlichte 2027.0.0; Molekulargenetik wechselt von 2027.0.0-ballot.1 auf 2027.0.2.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">change</code> <strong>Die Varianten-Beispiele sind Instanzen des Profils <code class="language-plaintext highlighter-rouge">MII_PR_MolGen_Variante</code></strong> des Moduls Molekulargenetik (2027.0.2) und beanspruchen es in <code class="language-plaintext highlighter-rouge">meta.profile</code>; vorher waren es unprofilierte <code class="language-plaintext highlighter-rouge">Observation</code>-Ressourcen. Das betrifft die acht Varianten, auf die die Beispiele der genetischen Diagnose verweisen, und die drei in den Fallbündeln SMA und Marfan. Sie tragen die zweite Kategorie <code class="language-plaintext highlighter-rouge">GE</code>, den Code <code class="language-plaintext highlighter-rouge">69548-6</code>, das Ergebnis als vorhanden/nicht vorhanden und ihre Angaben in den Slices des Profils (Gen, HGVS mit Referenzsequenz, Zygotie, Kopienzahl, DNA-Region). Die klinische Bewertung, die das Varianten-Profil nicht führt, steht jetzt in einer Anmerkung. Die Variantenangaben sind gegen RefSeq, ClinVar, HGNC und VariantValidator geprüft; dabei wurden drei Werte korrigiert: Die FBN1-Variante <code class="language-plaintext highlighter-rouge">c.3217G&gt;A</code> ist <code class="language-plaintext highlighter-rouge">p.Glu1073Lys</code> (nicht <code class="language-plaintext highlighter-rouge">p.Gly1073Arg</code>), der ClinVar-Eintrag zu BRCA1 <code class="language-plaintext highlighter-rouge">c.68_69del</code> ist VCV000017662 (nicht 17668), und der genomische Bereich der DMD-Deletion der Exons 45 bis 47 passte nicht zu diesen Exons. <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.genomics-reporting</code> 3.0.0 ist dafür direkte Abhängigkeit, in der Version, die Molekulargenetik pinnt</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">change</code> <strong>Lebensphase bei Diagnose ist jetzt Must Support</strong> in <code class="language-plaintext highlighter-rouge">mii-pr-seltene-clinical-diagnosis</code> und <code class="language-plaintext highlighter-rouge">mii-pr-seltene-genetic-diagnosis</code>. Das Basisprofil Diagnose lässt die fhir.de-Extension <code class="language-plaintext highlighter-rouge">lebensphase</code> an <code class="language-plaintext highlighter-rouge">onsetRange</code> zu, kennzeichnet sie aber nicht; das Logical Model führt <code class="language-plaintext highlighter-rouge">zeitpunktKlinischeDia</code> und <code class="language-plaintext highlighter-rouge">zeitpunktGenDia</code> als eigene Datenelemente, also verlangt das Modul jetzt ihre Unterstützung. Die Mappings beider Elemente im Logical Model zeigen auf die fhir.de-Extension statt auf die entfernte Modul-Extension <code class="language-plaintext highlighter-rouge">mii-ext-seltene-onset-age</code>; die klinischen Beispiele Marfan und CF tragen jetzt das Alter bei Diagnose. Bis Basis 2027.0.0-ballot lag der Slice an <code class="language-plaintext highlighter-rouge">onsetAge</code>, einem Kontext, den die fhir.de-Extension nicht zulässt; Basis 2027.0.0 hat ihn nach <code class="language-plaintext highlighter-rouge">onsetRange</code> verlegt (HDB-1075), Must Support und Mappings folgen. Die beiden Beispiele behalten das Alter und tragen deshalb keine Lebensphase, weil <code class="language-plaintext highlighter-rouge">onset[x]</code> je Instanz nur einen Typ hält</p>
+  </li>
+  <li>
+    <table>
+      <tbody>
+        <tr>
+          <td><code class="language-plaintext highlighter-rouge">change</code> <strong>UML-Diagramm des Logical Models mit dem Logical Model abgeglichen</strong> (<a href="uml-diagrams.html">Datensatz</a>). Es deckt jetzt alle 88 Elemente ab (vorher 61); jedes Attribut trägt einen maschinenlesbaren Verweis auf sein Element im Logical Model, und <code class="language-plaintext highlighter-rouge">scripts/check-lm-uml.py</code> meldet Elemente, die im Diagramm fehlen. Im Einzelnen: Körpergröße und -gewicht kommen aus ISiK Vitalparameter (<code class="language-plaintext highlighter-rouge">ISiKKoerpergroesse</code>, <code class="language-plaintext highlighter-rouge">ISiKKoerpergewicht</code>) statt aus dem Modul Intensivmedizin; die Diagnose ist geteilt in klinische Diagnose (ICD-10-GM</td>
+          <td>ORPHA) und genetische Diagnose (OMIM</td>
+          <td>ORPHA, fehlende Penetranz), beide abgeleitet von der Basis-Diagnose; <code class="language-plaintext highlighter-rouge">MII_MolGen_Variante_SE</code> entfällt, weil es dieses Profil nicht gibt, die genetische Diagnose verweist auf die Variante des Moduls Molekulargenetischer Befundbericht; neu sind Registerteilnahme (ResearchSubject, mit Verweis auf Studie und Registerkatalog des Moduls Studie), prä-/perinatale Angaben, Funktionsfähigkeit nach ICF und Taillenumfang; ergänzt sind Anlass und Methode der Diagnosestellung an der Untersuchung, HPO-Status und -Version am Symptom, Dokumentationsdatum und Tod durch die SE in der Familienanamnese sowie Tod durch die SE und andere Todesursache beim Indexpatienten</td>
+        </tr>
+      </tbody>
+    </table>
+  </li>
+</ul>
+
+<h4 id="fehlerbehebungen">Fehlerbehebungen</h4>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>ICF-Beispiele führen den deutschen Text in <code class="language-plaintext highlighter-rouge">code.text</code> statt in <code class="language-plaintext highlighter-rouge">coding.display</code></strong> (b730, s120, d550, e1201). Der Validator prüft ein Display gegen das CodeSystem, ohne das BfArM-Supplement <code class="language-plaintext highlighter-rouge">icf-translation</code> anzuwenden, und meldete die deutschen Displays als Fehler; die Unterdrückung dieser Meldung in <code class="language-plaintext highlighter-rouge">advisor.json</code> entfällt</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>QA-Fehler des Publishers behoben:</strong> die Überschriftenebenen auf <em>Startseite</em>, <em>Profile</em> und <em>Versionierung</em> überspringen keine Ebene mehr; die Beispiele <code class="language-plaintext highlighter-rouge">mii-exa-seltene-condition-marfan-clinical</code>, <code class="language-plaintext highlighter-rouge">mii-exa-seltene-condition-cataract</code> und <code class="language-plaintext highlighter-rouge">mii-exa-seltene-symptom-cataract</code> tragen unterscheidbare Titel; die sechs HL7-Standardskripte (<code class="language-plaintext highlighter-rouge">_genonce</code>, <code class="language-plaintext highlighter-rouge">_gencontinuous</code>, <code class="language-plaintext highlighter-rouge">_updatePublisher</code>) liegen nicht mehr im Wurzelverzeichnis, <code class="language-plaintext highlighter-rouge">scripts/build-local.sh</code> baut mit der festgelegten Werkzeugkette</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong><code class="language-plaintext highlighter-rouge">HP:0001428</code> durch <code class="language-plaintext highlighter-rouge">HP:0001442</code> ersetzt</strong> (<em>Typified by somatic mosaicism</em>) in <code class="language-plaintext highlighter-rouge">mii-vs-seltene-hpo-inheritance-pattern</code>. HPO hat <code class="language-plaintext highlighter-rouge">HP:0001428</code> obsolet gesetzt und nennt <code class="language-plaintext highlighter-rouge">HP:0001442</code> als Ersatz; HPO 20260623 auf dem MII-Terminologieserver kennt den alten Code nicht mehr</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>Drei nicht existierende SNOMED-CT-Codes aus dem stillgelegten ValueSet <code class="language-plaintext highlighter-rouge">mii-vs-seltene-genetic-basis</code> entfernt</strong> (<code class="language-plaintext highlighter-rouge">268298002</code>, <code class="language-plaintext highlighter-rouge">718211000119104</code>, <code class="language-plaintext highlighter-rouge">429252008</code>). Sie erzeugten in jedem Build einen Fehler und standen im Bericht von <code class="language-plaintext highlighter-rouge">mii-terminology-watch</code>. Das ValueSet bleibt retired und unbenutzt</li>
+  <li><code class="language-plaintext highlighter-rouge">build</code> <strong>LOINC 2.83 und HPO 20260623 im Expansions-Manifest gepinnt</strong>, neben SNOMED CT. Die ValueSets des Neugeborenenscreenings (LOINC-Filter) und die HPO-ValueSets (<code class="language-plaintext highlighter-rouge">is-a</code>) ändern sich mit dem CodeSystem; der Pin macht eine solche Änderung zu einer sichtbaren Entscheidung</li>
+  <li><code class="language-plaintext highlighter-rouge">build</code> die pauschale QA-Anmerkung zu <code class="language-plaintext highlighter-rouge">VALUESET_INCLUDE_INVALID_CONCEPT_CODE</code> ist aus <code class="language-plaintext highlighter-rouge">input/ignoreWarnings.txt</code> entfernt. Sie deckte 354 Protokollfehler zwischen IG Publisher 2.3.2 und dem Terminologieserver ab, die mit IG Publisher 3.0.11 nicht mehr auftreten</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>Alle Profile, Extensions, Logical Models, ValueSets und CodeSystems tragen ein <code class="language-plaintext highlighter-rouge">date</code></strong>, wie es die beanspruchten CRMI-Publishable-Profile verlangen; es wird an einer Stelle gesetzt (<code class="language-plaintext highlighter-rouge">PR_CS_VS_Date</code> in <code class="language-plaintext highlighter-rouge">input/fsh/rulesets/version.fsh</code>) und entspricht dem Datum des Implementation Guides</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>Der Version-Policy-Code ist auf die Version seines CodeSystems gepinnt</strong> (<code class="language-plaintext highlighter-rouge">artifact-version-policy-codes|3.0.0#package</code>), wie in den übrigen MII-Modulen. Ohne Pin löst ein Validator das CodeSystem in einer älteren Fassung auf, die <code class="language-plaintext highlighter-rouge">package</code> nicht kennt</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>HPO-Slice in <code class="language-plaintext highlighter-rouge">mii-pr-seltene-symptom-condition</code> nutzt die bevorzugte HPO-URI</strong> <code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code>, wie der Alias, alle HPO-ValueSets und alle Beispiele des Moduls. Der Slice <code class="language-plaintext highlighter-rouge">hpoCoding</code> war auf die OBO-URI <code class="language-plaintext highlighter-rouge">http://purl.obolibrary.org/obo/hp.owl</code> gepatternt, die das NamingSystem von HL7 als nicht bevorzugt führt und die keine Instanz des Moduls verwendete; der Must-Support-Slice traf deshalb nie ein Coding</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>ICF-ValueSet verweist auf das BfArM-Sprachsupplement</strong> (HDB-1125). Das Basis-CodeSystem des BfArM <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/sid/icf</code> trägt nur Codes und Hierarchie, in keiner Sprache ein Display; die deutschen Bezeichnungen stehen im Supplement <code class="language-plaintext highlighter-rouge">icf-translation</code>, das ein Terminologieserver nur anwendet, wenn es referenziert ist. <code class="language-plaintext highlighter-rouge">mii-vs-seltene-icf</code> trägt jetzt die Extension <code class="language-plaintext highlighter-rouge">valueset-supplement</code> mit Verweis auf das Supplement, sodass Expansionen mit <code class="language-plaintext highlighter-rouge">displayLanguage=de</code> deutschen Text liefern und deutsche Displays validieren. Geprüft gegen den Staging-Server der SU-TermServ, der das BfArM-Paket seit 2026-11-05 führt; die Produktion ist noch nicht nachgezogen</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> die vier ICF-Beispiele tragen die deutsche Bezeichnung aus dem Supplement statt eines englischen Textes, den das Basis-CodeSystem nicht validieren kann</li>
+</ul>
+
+<hr />
+
+<h3 id="version-202700-ballotrc1">Version 2027.0.0-ballot.rc1</h3>
+
+<h4 id="neue-funktionen-1">Neue Funktionen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">feat</code> <strong>JARDIN-Datenpunkte</strong> aus der Gegenüberstellung des europäischen Minimaldatensatzes mit dem Modul (Issues #35, #36, #38). Alle drei sind konkrete Datenbedarfe eines europäischen Referenznetzwerks, keiner davon ist auf seltene Erkrankungen beschränkt — die Profile sagen das im Kopfkommentar auch selbst
@@ -343,7 +401,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">feat</code> 13 neue Beispielinstanzen, angebunden an das bestehende SMA-Fallbeispiel</li>
 </ul>
 
-<h3 id="breaking-changes">Breaking Changes</h3>
+<h4 id="breaking-changes-1">Breaking Changes</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">remove</code> Extension <code class="language-plaintext highlighter-rouge">mii-ex-seltene-empfehlung-evidenzgraduierung</code> entfernt, samt ihrer Verwendung in den drei Therapieempfehlungs-Profilen. Sie war eine Kopie aus dem MTB-Modul, deren <code class="language-plaintext highlighter-rouge">system</code>-Discriminator nie einen Wert trug — der Pflicht-Slice <code class="language-plaintext highlighter-rouge">Evidenzgrad 1..1</code> war von keiner Instanz erfüllbar. Publiziert, aber unbenutzbar, und von keinem Beispiel verwendet. Die Skalenfrage verhandelt Ballot-Ticket HDB-543 und ist onkologisch geprägt; für seltene Erkrankungen wurde sie nie beantwortet</li>
@@ -363,7 +421,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">change</code> alle Konformitätsressourcen tragen jetzt <code class="language-plaintext highlighter-rouge">2027.0.0-ballot.rc1</code>. <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>, <code class="language-plaintext highlighter-rouge">input/fsh/rulesets/version.fsh</code> und <code class="language-plaintext highlighter-rouge">package.json</code> behaupteten drei verschiedene Stände; 56 Ressourcen trugen die Version des bereits publizierten Vorgängers <code class="language-plaintext highlighter-rouge">2026.0.1</code>, neun gar keine. Die <code class="language-plaintext highlighter-rouge">meta.profile</code>-Claims der Beispiele ziehen mit</li>
 </ul>
 
-<h3 id="fehlerbehebungen">Fehlerbehebungen</h3>
+<h4 id="fehlerbehebungen-1">Fehlerbehebungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> <strong>zwei Beispiele widersprachen sich fachlich.</strong> Die Deletion der Exons 45-47 im DMD-Gen wurde an einer Stelle als „Out-of-frame … Duchenne-Muskeldystrophie" geführt, im Ausschlussbeispiel dagegen als „In-frame … vereinbar mit Becker, NICHT Duchenne". Die Arithmetik entscheidet: <code class="language-plaintext highlighter-rouge">c.6439</code>–<code class="language-plaintext highlighter-rouge">c.6912</code> sind 474 Basen, 474 ÷ 3 = 158 — das Leseraster bleibt erhalten. Die Deletion ist in-frame und führt zu Becker. Variante und diagnostischer Bericht sind korrigiert (<code class="language-plaintext highlighter-rouge">conclusionCode</code> jetzt OMIM 300376 Becker); das bestätigte Duchenne-Beispiel hat mit der Deletion des Exons 45 einen echten out-of-frame Beleg erhalten (176 Basen, nicht durch drei teilbar)</li>
@@ -388,7 +446,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">fix</code> fünf Verweise auf <code class="language-plaintext highlighter-rouge">Patient/example-patient</code>, eine nie definierte Instanz</li>
 </ul>
 
-<h3 id="dokumentation">Dokumentation</h3>
+<h4 id="dokumentation">Dokumentation</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">docs</code> der Leitfaden zu klinischer und genetischer Diagnose zeigt statt FSH-Blöcken drei Diagramme (Strukturvergleich, Parallelmodell, Entscheidungsbaum). Der bisherige <code class="language-plaintext highlighter-rouge">plantuml</code>-Block wurde nie gerendert und war zudem syntaktisch defekt; der englischen Fassung fehlte der Entscheidungsbaum ganz</li>
@@ -396,7 +454,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">docs</code> neue Seite zum Neugeborenenscreening</li>
 </ul>
 
-<h3 id="governance">Governance</h3>
+<h4 id="governance">Governance</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">chore</code> Lizenz auf IG-Ebene als <code class="language-plaintext highlighter-rouge">CC-BY-4.0</code> deklariert (Gate-A-Entscheidung). Das Modul deklarierte zuvor weder in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code> noch in <code class="language-plaintext highlighter-rouge">package.json</code> noch als LICENSE-Datei eine Lizenz; auf Artefakt-Ebene war CC-BY-4.0 über <code class="language-plaintext highlighter-rouge">LicenseCodeableCCBY40</code> bereits in Gebrauch</li>
@@ -404,16 +462,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <hr />
 
-<h2 id="version-202601-patch-release">Version 2026.0.1 (Patch-Release)</h2>
+<h3 id="version-202601-patch-release">Version 2026.0.1 (Patch-Release)</h3>
 
-<h3 id="abhängigkeiten">Abhängigkeiten</h3>
+<h4 id="abhängigkeiten">Abhängigkeiten</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">chore</code> Abhängigkeit auf Modul Studie von <code class="language-plaintext highlighter-rouge">2026.0.0-ballot</code> auf <code class="language-plaintext highlighter-rouge">2026.0.2</code> aktualisiert</li>
   <li><code class="language-plaintext highlighter-rouge">chore</code> Abhängigkeit auf Modul ICU auf <code class="language-plaintext highlighter-rouge">2026.0.x</code> (resolved: <code class="language-plaintext highlighter-rouge">2026.0.2</code>) aktualisiert</li>
 </ul>
 
-<h3 id="fehlerbehebungen-1">Fehlerbehebungen</h3>
+<h4 id="fehlerbehebungen-2">Fehlerbehebungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> ICU-Kopfumfang-Alias auf umbenanntes Profil <code class="language-plaintext highlighter-rouge">mii-pr-icu-muv-kopfumfang</code> aktualisiert</li>
@@ -423,7 +481,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">fix</code> CPS Version über RuleSet statt Hardcoding, SupportProfile ohne Version-Suffix</li>
 </ul>
 
-<h3 id="cicd-und-tooling">CI/CD und Tooling</h3>
+<h4 id="cicd-und-tooling">CI/CD und Tooling</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">feat</code> Validierungsregeln (qc/custom.rules.yaml) für Ressourcenvalidierung hinzugefügt</li>
@@ -438,11 +496,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <hr />
 
-<h2 id="version-202600-finale-version">Version 2026.0.0 (Finale Version)</h2>
+<h3 id="version-202600-finale-version">Version 2026.0.0 (Finale Version)</h3>
 
 <p>Diese Version ist die finale Veröffentlichung des MII Moduls Seltene Erkrankungen nach erfolgreichem Ballot-Verfahren.</p>
 
-<h3 id="änderungen-seit-v202600-rc1">Änderungen seit v2026.0.0-rc.1</h3>
+<h4 id="änderungen-seit-v202600-rc1">Änderungen seit v2026.0.0-rc.1</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">chore</code> Alle Ressourcen auf Status "active" gesetzt</li>
@@ -452,16 +510,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <hr />
 
-<h2 id="änderungen-version-v202600-rc1-release-candidate-1">Änderungen Version v2026.0.0-rc.1 (Release Candidate 1)</h2>
+<h3 id="änderungen-version-v202600-rc1-release-candidate-1">Änderungen Version v2026.0.0-rc.1 (Release Candidate 1)</h3>
 
-<h3 id="neue-funktionen-1">Neue Funktionen</h3>
+<h4 id="neue-funktionen-2">Neue Funktionen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">feat</code> MetaProfile RuleSet für alle Beispiel-Instanzen mit versionierter Profil-URL hinzugefügt</li>
   <li><code class="language-plaintext highlighter-rouge">feat</code> Therapietyp-Kategorie (kausal/symptomatisch) für Therapieempfehlungen hinzugefügt</li>
 </ul>
 
-<h3 id="dokumentationsverbesserungen">Dokumentationsverbesserungen</h3>
+<h4 id="dokumentationsverbesserungen">Dokumentationsverbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">docs</code> HPO-Phänotypisierung Dokumentation aktualisiert entsprechend HL7 Phenomics IG Pattern (HDB-755, HDB-737)</li>
@@ -472,7 +530,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">docs</code> Dokumentationsklarstellungen (HDB-741, HDB-739)</li>
 </ul>
 
-<h3 id="fehlerbehebungen-2">Fehlerbehebungen</h3>
+<h4 id="fehlerbehebungen-3">Fehlerbehebungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> Inkorrekte oBDS-Mappings aus Therapieplan-Seite entfernt (HDB-751)</li>
@@ -484,7 +542,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">fix</code> HPO Assessment-Profil nach HL7 Phenomics IG Pattern refaktoriert</li>
 </ul>
 
-<h3 id="validierung-und-qualitätsverbesserungen-aus-ballot-feedback">Validierung und Qualitätsverbesserungen (aus Ballot-Feedback)</h3>
+<h4 id="validierung-und-qualitätsverbesserungen-aus-ballot-feedback">Validierung und Qualitätsverbesserungen (aus Ballot-Feedback)</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix</code> SNOMED CT-basiertes ValueSet für "Von SE betroffen" erstellt mit Codes 373066001 "Yes", 373067005 "No", 261665006 "Unknown". HL7 v2 Codes für Rückwärtskompatibilität beibehalten.</li>
@@ -509,9 +567,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -519,8 +579,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 22:11+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-29 13:42:00 +0000">
+    2026-12-29
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -530,9 +594,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -543,10 +606,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

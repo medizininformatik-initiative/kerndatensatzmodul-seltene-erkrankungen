@@ -1,8 +1,4 @@
-# Beispiel Losartan bei Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Losartan bei Marfan-Syndrom**
+# Beispiel Losartan bei Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example MedicationRequest: Beispiel Losartan bei Marfan-Syndrom
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-seltene-therapieempfehlung.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition-mii-pr-seltene-therapieempfehlung.md) version: 2027.0.0
 
 **status**: Active
 
@@ -45,7 +41,7 @@ Profile: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition
   "resourceType" : "MedicationRequest",
   "id" : "mii-exa-seltene-therapieempfehlung-losartan-marfan",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",
@@ -66,6 +62,7 @@ Profile: [MII PR SE Therapieempfehlung Systemische Therapie](StructureDefinition
   "medicationCodeableConcept" : {
     "coding" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/atc",
+      "version" : "2026",
       "code" : "C09CA01",
       "display" : "Losartan"
     }]

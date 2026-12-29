@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>CodeSystems - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot</title>
+    <title>CodeSystems - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"9"}
     h3,h4,h5,h6{--heading-prefix:"9"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Kerndatensatz-Modul Seltene Erkrankungen</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -229,18 +232,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/code-systems.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/code-systems.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -251,7 +256,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>CodeSystems</b></li>
@@ -274,11 +279,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Seltene Erkrankungen (v2027.0.0-ballot: 2027 Ballot 1) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Seltene Erkrankungen (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>CodeSystems</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -290,22 +303,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#icd-10-gm-internationale-statistische-klassifikation-der-krankheiten-und-verwandter-gesundheitsprobleme---german-modification" id="markdown-toc-icd-10-gm-internationale-statistische-klassifikation-der-krankheiten-und-verwandter-gesundheitsprobleme---german-modification">ICD-10-GM <a href="https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html" target="_blank">(Internationale statistische Klassifikation der Krankheiten und verwandter Gesundheitsprobleme - German Modification)</a></a></li>
+  <li><a href="#orphacodes-orphanet-nomenclature-of-rare-diseases" id="markdown-toc-orphacodes-orphanet-nomenclature-of-rare-diseases">ORPHAcodes <a href="https://www.orpha.net" target="_blank">(Orphanet Nomenclature of Rare Diseases)</a></a></li>
+  <li><a href="#datei-alpha-id-se-mapping-datei-für-seltene-erkrankungen" id="markdown-toc-datei-alpha-id-se-mapping-datei-für-seltene-erkrankungen">Datei Alpha-ID-SE <a href="https://www.bfarm.de/DE/Kodiersysteme/Terminologien/Alpha-ID-SE/_node.html" target="_blank">(Mapping-Datei für Seltene Erkrankungen)</a></a></li>
+  <li><a href="#hpo-human-phenotype-ontology" id="markdown-toc-hpo-human-phenotype-ontology">HPO <a href="https://hpo.jax.org" target="_blank">(Human Phenotype Ontology)</a></a></li>
+  <li><a href="#omim-online-mendelian-inheritance-in-man" id="markdown-toc-omim-online-mendelian-inheritance-in-man">OMIM <a href="https://www.omim.org" target="_blank">(Online Mendelian Inheritance in Man)</a></a></li>
+  <li><a href="#mondo-monarch-disease-ontology---sekundäre-harmonisierungsontologie" id="markdown-toc-mondo-monarch-disease-ontology---sekundäre-harmonisierungsontologie">MONDO <a href="https://mondo.monarchinitiative.org" target="_blank">(Monarch Disease Ontology)</a> - Sekundäre Harmonisierungsontologie</a></li>
+</ul>
+
 </div>
-
-<p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
-
-Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.
-
-</p>
-
 <!-- DE-Uebersetzungsseite; Quelle(n): terminology.md — Migration 2026-08-28, page-map.tsv -->
 <blockquote>
   <p><strong>Hinweis zum BfArM Terminologieserver:</strong> Die nachfolgend beschriebenen Kodesysteme ICD-10-GM und ORPHAcodes können über den <a href="https://www.bfarm.de/DE/Kodiersysteme/Terminologieserver/_node.html">Terminologieserver des BfArM</a> abgerufen und in FHIR-basierten Systemen genutzt werden. Der Server stellt diese Terminologien als FHIR-konforme CodeSystem- und ValueSet-Ressourcen zur Verfügung.</p>
 </blockquote>
 
-<h1 id="icd-10-gm-internationale-statistische-klassifikation-der-krankheiten-und-verwandter-gesundheitsprobleme---german-modification">ICD-10-GM <a href="https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html" target="_blank">(Internationale statistische Klassifikation der Krankheiten und verwandter Gesundheitsprobleme - German Modification)</a></h1>
+<h3 id="icd-10-gm-internationale-statistische-klassifikation-der-krankheiten-und-verwandter-gesundheitsprobleme---german-modification">ICD-10-GM <a href="https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html" target="_blank">(Internationale statistische Klassifikation der Krankheiten und verwandter Gesundheitsprobleme - German Modification)</a></h3>
 
 <p><strong>ICD-10-GM</strong> ist die deutsche Modifikation der internationalen Diagnosenklassifikation ICD-10 der WHO. Sie dient als gesetzlich vorgeschriebene Klassifikation zur Verschlüsselung von Diagnosen in der ambulanten und stationären Versorgung in Deutschland. Die ICD-10-GM wird jährlich vom BfArM (Bundesinstitut für Arzneimittel und Medizinprodukte) aktualisiert und an die Bedürfnisse des deutschen Gesundheitswesens angepasst. Für Seltene Erkrankungen enthält die ICD-10-GM nur wenige spezifische Kodes (z.B. Q87.4 für das Marfan-Syndrom). Die meisten Seltenen Erkrankungen werden unter Sammelkodes (sogenannte Resteklassen) gruppiert (z.B. Q87.8 für sonstige näher bezeichnete angeborene Fehlbildungssyndrome).</p>
 
@@ -315,7 +329,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
   <li><a href="https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/Download/_node.html">ICD-10-GM Download</a></li>
 </ul>
 
-<h1 id="orphacodes-orphanet-nomenclature-of-rare-diseases">ORPHAcodes <a href="https://www.orpha.net" target="_blank">(Orphanet Nomenclature of Rare Diseases)</a></h1>
+<h3 id="orphacodes-orphanet-nomenclature-of-rare-diseases">ORPHAcodes <a href="https://www.orpha.net" target="_blank">(Orphanet Nomenclature of Rare Diseases)</a></h3>
 
 <p><strong>ORPHAcodes</strong> sind eindeutige numerische Identifikatoren für seltene Erkrankungen aus der Orphanet-Datenbank. Orphanet ist das europäische Referenzportal für Informationen zu seltenen Erkrankungen und Orphan Drugs. Die Orphanet-Nomenklatur bietet eine präzisere Klassifikation seltener Erkrankungen als ICD-10 und ermöglicht eine eindeutige Identifikation von über 6.000 seltenen Erkrankungen. Die Codes werden international für Forschung, Diagnostik und epidemiologische Zwecke verwendet. In Deutschland ist die Kodierung mit ORPHAcodes für die Dokumentation in Zentren für Seltene Erkrankungen und für die Datenerhebung im Rahmen der Medizininformatik-Initiative von besonderer Bedeutung.</p>
 
@@ -332,7 +346,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
   <li><a href="https://www.orpha.net/consor/cgi-bin/index.php?lng=DE">Orphanet Deutschland</a></li>
 </ul>
 
-<h1 id="datei-alpha-id-se-mapping-datei-für-seltene-erkrankungen">Datei Alpha-ID-SE <a href="https://www.bfarm.de/DE/Kodiersysteme/Terminologien/Alpha-ID-SE/_node.html" target="_blank">(Mapping-Datei für Seltene Erkrankungen)</a></h1>
+<h3 id="datei-alpha-id-se-mapping-datei-für-seltene-erkrankungen">Datei Alpha-ID-SE <a href="https://www.bfarm.de/DE/Kodiersysteme/Terminologien/Alpha-ID-SE/_node.html" target="_blank">(Mapping-Datei für Seltene Erkrankungen)</a></h3>
 
 <blockquote>
   <p><strong>Hinweis:</strong> Die <strong>Datei Alpha-ID-SE</strong> ist eine <strong>Mapping-Datei</strong>, kein eigenständiges Kodiersystem. Sie dient der Verknüpfung von ORPHAcodes mit ICD-10-GM-Kodes und deutschen Bezeichnungen.</p>
@@ -357,7 +371,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
   <li><a href="https://www.bfarm.de/DE/Kodiersysteme/Terminologien/Alpha-ID/_node.html">Alpha-ID Terminologie</a></li>
 </ul>
 
-<h1 id="hpo-human-phenotype-ontology">HPO <a href="https://hpo.jax.org" target="_blank">(Human Phenotype Ontology)</a></h1>
+<h3 id="hpo-human-phenotype-ontology">HPO <a href="https://hpo.jax.org" target="_blank">(Human Phenotype Ontology)</a></h3>
 
 <p><strong>HPO</strong> wird zur präzisen und hierarchischen <strong>Beschreibung klinischer Phänotypen und Symptome</strong> beim Menschen genutzt. Die Ontologie umfasst strukturierte Begriffe (sogenannte „Terms") für phänotypische Merkmale und ermöglicht die computergestützte Auswertung sowie den Vergleich von Patienten- oder Krankheitsdaten. HPO kommt insbesondere bei der Diagnostik Seltener Erkrankungen, in der Forschung und beim Austausch zwischen medizinischen Datenbanken zum Einsatz.</p>
 
@@ -369,11 +383,11 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
   <li>FHIR-HPO Codesystem: <a href="https://build.fhir.org/ig/HL7/UTG/CodeSystem-HPO.html">HL7 FHIR HPO CodeSystem</a></li>
 </ul>
 
-<h1 id="omim-online-mendelian-inheritance-in-man">OMIM <a href="https://www.omim.org" target="_blank">(Online Mendelian Inheritance in Man)</a></h1>
+<h3 id="omim-online-mendelian-inheritance-in-man">OMIM <a href="https://www.omim.org" target="_blank">(Online Mendelian Inheritance in Man)</a></h3>
 
 <p><strong>OMIM</strong> ist eine frei zugängliche medizinische Online-Datenbank, die menschliche Gene und die mit ihnen verbundenen genetisch bedingten Erkrankungen katalogisiert. Sie enthält detaillierte Informationen zu Genen, Mutationen, klinischen Symptomen, Erbgängen und den molekulargenetischen Grundlagen. OMIM dient als zentrale Ressource für die genetische Forschung und Diagnostik, indem sie Zusammenhänge zwischen Genotyp und Phänotyp aufzeigt und regelmäßig aktualisiert wird.</p>
 
-<h1 id="mondo-monarch-disease-ontology---sekundäre-harmonisierungsontologie">MONDO <a href="https://mondo.monarchinitiative.org" target="_blank">(Monarch Disease Ontology)</a> - Sekundäre Harmonisierungsontologie</h1>
+<h3 id="mondo-monarch-disease-ontology---sekundäre-harmonisierungsontologie">MONDO <a href="https://mondo.monarchinitiative.org" target="_blank">(Monarch Disease Ontology)</a> - Sekundäre Harmonisierungsontologie</h3>
 
 <blockquote>
   <p><strong>Hinweis:</strong> MONDO ist in diesem Implementierungsleitfaden eine <strong>sekundäre Harmonisierungsontologie</strong> und <strong>kein primäres Diagnoseziel</strong>. Die primäre Dokumentation von Diagnosen erfolgt weiterhin über die etablierten Kodiersysteme ICD-10-GM und ORPHAcodes. MONDO-Codes können optional ergänzend angegeben werden, um die internationale Interoperabilität zu verbessern.</p>
@@ -381,7 +395,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 <p><strong>MONDO</strong> (Monarch Disease Ontology) ist eine integrierte Ontologie, die verschiedene Krankheitsklassifikationen harmonisiert und zusammenführt. MONDO wurde vom Monarch Initiative Konsortium entwickelt, um Krankheitsdaten aus unterschiedlichen Quellen interoperabel zu machen.</p>
 
-<h2 id="zweck-der-mondo-integration">Zweck der MONDO-Integration</h2>
+<h4 id="zweck-der-mondo-integration">Zweck der MONDO-Integration</h4>
 
 <p>MONDO wird in diesem Modul als <strong>Sekundärkodierung für internationale Interoperabilität</strong> verwendet:</p>
 
@@ -397,7 +411,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
   <li><strong>Semantische Interoperabilität:</strong> MONDO ermöglicht die Verknüpfung von Daten, die mit unterschiedlichen nationalen Klassifikationen kodiert wurden</li>
 </ol>
 
-<h2 id="verwendung-in-fhir-profilen">Verwendung in FHIR-Profilen</h2>
+<h4 id="verwendung-in-fhir-profilen">Verwendung in FHIR-Profilen</h4>
 
 <p>In den FHIR-Profilen dieses Moduls wird MONDO als <strong>optionaler</strong> Coding-Slice bereitgestellt:</p>
 <ul>
@@ -406,7 +420,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
   <li>Die Angabe von MONDO-Codes ist <strong>nicht verpflichtend</strong>, kann aber die internationale Datenaustauschbarkeit verbessern</li>
 </ul>
 
-<h2 id="beispiele-für-mondo-codes">Beispiele für MONDO-Codes</h2>
+<h4 id="beispiele-für-mondo-codes">Beispiele für MONDO-Codes</h4>
 
 <table>
   <thead>
@@ -504,9 +518,11 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -514,8 +530,12 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Sep 14, 2026 22:11+0000">2026-09-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.seltene#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-29 13:42:00 +0000">
+    2026-12-29
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -525,9 +545,8 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -538,10 +557,25 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

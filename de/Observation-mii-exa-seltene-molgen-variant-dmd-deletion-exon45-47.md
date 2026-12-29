@@ -1,8 +1,4 @@
-# DMD Exon 45-47 Deletion - MolGen Variante - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **DMD Exon 45-47 Deletion - MolGen Variante**
+# DMD Exon 45-47 Deletion - MolGen Variante - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: DMD Exon 45-47 Deletion - MolGen Variante
 
@@ -12,9 +8,11 @@
 
 -------
 
+Profil: [MII PR MolGen Variante](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html) version: 2027.0.2
+
 **status**: Final
 
-**category**: Laboratory
+**category**: Laboratory, Genetik
 
 **code**: Genetic variant assessment
 
@@ -22,19 +20,24 @@
 
 **effective**: 2024-09-15
 
-**value**: Positive
+**value**: Present
+
+**note**: 
+
+> 
+
+Klinische Bewertung der Variante: pathogen.
+
 
 > **component****code**: Gene studied [ID]**value**: DMD
 
-> **component****code**: Genomic source class**value**: Germline
+> **component****code**: Genomic source class [Type]**value**: Germline
 
-> **component****code**: Genomic DNA change (gHGVS)**value**: NC_000023.11:g.31774346_31953400del
+> **component****code**: Genomic DNA change (gHGVS)**value**: NC_000023.11:g.(?_31929599)_(31968517_?)del
 
-> **component****code**: DNA change (c.HGVS)**value**: c.6439-?_6912+?del
+> **component****code**: DNA change (c.HGVS)**value**: NM_004006.3:c.6439-?_6912+?del
 
-> **component****code**: Deleted Exons**value**: Exons 45-47
-
-> **component****code**: Genetic variation clinical significance [Imp]**value**: Pathogenic
+> **component****code**: DNA region name [Identifier]**value**: Exons 45-47
 
 
 
@@ -44,11 +47,20 @@
 {
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"]
+  },
   "status" : "final",
   "category" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
       "code" : "laboratory"
+    }]
+  },
+  {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v2-0074",
+      "code" : "GE"
     }]
   }],
   "code" : {
@@ -64,17 +76,19 @@
   "effectiveDateTime" : "2024-09-15",
   "valueCodeableConcept" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "10828004",
-      "display" : "Positive"
+      "system" : "http://loinc.org",
+      "code" : "LA9633-4",
+      "display" : "Present"
     }]
   },
+  "note" : [{
+    "text" : "Klinische Bewertung der Variante: pathogen."
+  }],
   "component" : [{
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48018-6",
-        "display" : "Gene studied [ID]"
+        "code" : "48018-6"
       }]
     },
     "valueCodeableConcept" : {
@@ -89,8 +103,7 @@
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48002-0",
-        "display" : "Genomic source class"
+        "code" : "48002-0"
       }]
     },
     "valueCodeableConcept" : {
@@ -105,47 +118,38 @@
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "81290-9",
-        "display" : "Genomic DNA change (gHGVS)"
+        "code" : "81290-9"
       }]
     },
     "valueCodeableConcept" : {
-      "text" : "NC_000023.11:g.31774346_31953400del"
+      "coding" : [{
+        "system" : "http://varnomen.hgvs.org",
+        "code" : "NC_000023.11:g.(?_31929599)_(31968517_?)del"
+      }]
     }
   },
   {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48004-6",
-        "display" : "DNA change (c.HGVS)"
+        "code" : "48004-6"
       }]
     },
     "valueCodeableConcept" : {
-      "text" : "c.6439-?_6912+?del"
+      "coding" : [{
+        "system" : "http://varnomen.hgvs.org",
+        "code" : "NM_004006.3:c.6439-?_6912+?del"
+      }]
     }
   },
   {
     "code" : {
-      "text" : "Deleted Exons"
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "47999-8"
+      }]
     },
     "valueString" : "Exons 45-47"
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "53037-8",
-        "display" : "Genetic variation clinical significance [Imp]"
-      }]
-    },
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "LA6668-3",
-        "display" : "Pathogenic"
-      }]
-    }
   }]
 }
 

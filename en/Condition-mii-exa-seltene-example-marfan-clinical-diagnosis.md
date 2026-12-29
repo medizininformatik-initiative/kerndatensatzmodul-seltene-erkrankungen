@@ -1,8 +1,4 @@
-# Marfan-Syndrom - Klinische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Marfan-Syndrom - Klinische Diagnose**
+# Marfan-Syndrom - Klinische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Condition: Marfan-Syndrom - Klinische Diagnose
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-12-15
 
@@ -28,15 +24,17 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 
 **encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Seen in cardiac clinic (finding); period = 2024-12-15 --> 2024-12-15](Encounter-mii-exa-seltene-encounter-cardiology-consultation.md)
 
+**onset**: 14 years (Details: UCUM codea = 'a')
+
 **recordedDate**: 2024-12-15
 
-> **evidence****code**: Aortenwurzeldilatation**detail**: [Observation Aortic root aneurysm](Observation-mii-exa-seltene-aortic-root-dilatation.md)
+> **evidence****code**: Aortenwurzeldilatation**detail**: [Observation Aortenwurzeldilatation](Observation-mii-exa-seltene-aortic-root-dilatation.md)
 
-> **evidence****code**: Linsenluxation**detail**: [Observation Ectopia lentis](Observation-mii-exa-seltene-lens-dislocation.md)
+> **evidence****code**: Linsenluxation**detail**: [Observation Linsenluxation](Observation-mii-exa-seltene-lens-dislocation.md)
 
-> **evidence****code**: Hochwuchs**detail**: [Observation Tall stature](Observation-mii-exa-seltene-tall-stature.md)
+> **evidence****code**: Hochwuchs**detail**: [Observation Hochwuchs](Observation-mii-exa-seltene-tall-stature.md)
 
-> **evidence****code**: Arachnodaktylie**detail**: [Observation Arachnodactyly](Observation-mii-exa-seltene-arachnodactyly.md)
+> **evidence****code**: Arachnodaktylie**detail**: [Observation Arachnodaktylie](Observation-mii-exa-seltene-arachnodactyly.md)
 
 **note**: 
 
@@ -54,7 +52,7 @@ Klinische Diagnose basierend auf Ghent-Kriterien. Patient erfüllt Major-Kriteri
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-example-marfan-clinical-diagnosis",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -102,6 +100,12 @@ Klinische Diagnose basierend auf Ghent-Kriterien. Patient erfüllt Major-Kriteri
   },
   "encounter" : {
     "reference" : "Encounter/mii-exa-seltene-encounter-cardiology-consultation"
+  },
+  "onsetAge" : {
+    "value" : 14,
+    "unit" : "years",
+    "system" : "http://unitsofmeasure.org",
+    "code" : "a"
   },
   "recordedDate" : "2024-12-15",
   "evidence" : [{

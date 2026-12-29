@@ -1,14 +1,6 @@
-# Home - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ImplementationGuide/mii-ig-seltene | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-14 | *Computable Name*:MII_IG_Seltene_Erkrankungen |
 
 This specification describes the FHIR representation of the Core Data Set (KDS) module Rare Diseases (Seltene Erkrankungen) of the German Medical Informatics Initiative (MII). The following pages describe the module's use cases as well as the associated FHIR profiles and terminology resources in their binding form.
 
@@ -67,9 +59,9 @@ Some of the code systems used are published and maintained by other organization
 
 The content of this document is public. Note that parts of this document are based on FHIR version R4, for which the copyright of HL7 International applies.
 
-## Module description
+### Module description
 
-### Introduction
+#### Introduction
 
 Although it is estimated that around 4 million people in Germany (5% of the population) are affected by **rare diseases (RD)**, those affected are considered the orphans of medicine and of the MII. The German National Action League for People with Rare Diseases (NAMSE) therefore demands that the digitalization of the healthcare system must benefit this large population group to a particular degree.
 

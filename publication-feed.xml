@@ -4,12 +4,23 @@
     <description>FHIR Implementation Guide releases published by the Medical Informatics Initiative</description>
     <link>https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen</link>
     <generator>Medical Informatics Initiative (MII)</generator>
-    <lastBuildDate>Mon, 14 Sep 2026 09:59:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:32:06 +0000</lastBuildDate>
     <atom:link href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/publication-feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Mon, 14 Sep 2026 09:59:44 +0000</pubDate>
+    <pubDate>Tue, 29 Dec 2026 13:32:06 +0000</pubDate>
     <language>en</language>
     <ttl>600</ttl>
   
+    <item>
+      <title>MII Implementation Guide Seltene Erkrankungen version 2027.0.0</title>
+      <description>Finale Fassung 2027 nach Ballotierung. Gegenueber 2027.0.0-ballot: Symptom-Profil leitet vom Modul Symptom ab, Lebensphase an onsetRange, Varianten-Beispiele als Instanzen des MolGen-Profils, Abhaengigkeiten auf den finalen 2027er Staenden, Terminologie-Korrekturen.</description>
+      <link>https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/2027.0.0/index.html</link>
+      <guid isPermaLink="true">https://medizininformatik-initiative.github.io/kerndatensatzmodul-seltene-erkrankungen/2027.0.0/index.html</guid>
+      <dc:creator>Medical Informatics Initiative (MII)</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Tue, 29 Dec 2026 13:32:06 +0000</pubDate>
+      <fhir:details>Publication run at 18/12/2026 by runner using Version 3.0.11 (Git# faaea65c941a). Built 2026-12-09T22:18:56.871Z (19 days old) source id Unknown (todo)</fhir:details>
+    </item>
     <item>
       <title>MII Implementation Guide Seltene Erkrankungen version 2027.0.0-ballot</title>
       <description>Ballotierungsfassung 2027. Gegenueber 2027.0.0-ballot.rc1: CRMI-Profile und Governance-Metadaten auf allen eigenen Artefakten, OMIM im Datensatzmodell, Intro-Seite und Zustaendigkeitsvermerk zum ICF-Profil, alle Abhaengigkeiten auf der 2027er Linie, ICU-Abhaengigkeit entfallen.</description>

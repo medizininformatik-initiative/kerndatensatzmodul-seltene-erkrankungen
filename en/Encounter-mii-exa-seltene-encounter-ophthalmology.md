@@ -1,8 +1,4 @@
-# Augenärztliche Konsultation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Augenärztliche Konsultation**
+# Augenärztliche Konsultation - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Encounter: Augenärztliche Konsultation
 
@@ -14,7 +10,7 @@
 
 **status**: Finished
 
-**class**: [ActCode: AMB](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
+**class**: [ActCode: AMB](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
 **type**: Ophthalmic examination and evaluation
 
@@ -27,7 +23,7 @@
 | | | |
 | :--- | :--- | :--- |
 | - | **Condition** | **Use** |
-| * | [Condition Katarakt, nicht näher bezeichnet](Condition-mii-exa-seltene-condition-cataract.md) | Admission diagnosis |
+| * | [Condition Katarakt bilateral](Condition-mii-exa-seltene-condition-cataract.md) | Admission diagnosis |
 
 
 

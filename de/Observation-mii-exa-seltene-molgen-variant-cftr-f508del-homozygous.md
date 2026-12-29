@@ -1,8 +1,4 @@
-# CFTR F508del Homozygot - MolGen Variante - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **CFTR F508del Homozygot - MolGen Variante**
+# CFTR F508del Homozygot - MolGen Variante - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: CFTR F508del Homozygot - MolGen Variante
 
@@ -12,9 +8,11 @@
 
 -------
 
+Profil: [MII PR MolGen Variante](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html) version: 2027.0.2
+
 **status**: Final
 
-**category**: Laboratory
+**category**: Laboratory, Genetik
 
 **code**: Genetic variant assessment
 
@@ -22,21 +20,29 @@
 
 **effective**: 2024-08-25
 
-**value**: Positive
+**value**: Present
+
+**note**: , 
+
+> 
+
+Klinische Bewertung der Variante: pathogen.
+
+
+> 
+
+Legacy-Name: F508del
+
 
 > **component****code**: Gene studied [ID]**value**: CFTR
 
-> **component****code**: Genomic source class**value**: Germline
+> **component****code**: Genomic source class [Type]**value**: Germline
 
-> **component****code**: DNA change (c.HGVS)**value**: c.1521_1523delCTT
+> **component****code**: DNA change (c.HGVS)**value**: NM_000492.4:c.1521_1523del
 
-> **component****code**: Amino acid change (pHGVS)**value**: p.Phe508del
+> **component****code**: Amino acid change (pHGVS)**value**: NP_000483.3:p.Phe508del
 
 > **component****code**: Allelic state**value**: Homozygous
-
-> **component****code**: Genetic variation clinical significance [Imp]**value**: Pathogenic
-
-> **component****code**: Legacy name**value**: F508del
 
 
 
@@ -46,11 +52,20 @@
 {
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-molgen-variant-cftr-f508del-homozygous",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"]
+  },
   "status" : "final",
   "category" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
       "code" : "laboratory"
+    }]
+  },
+  {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v2-0074",
+      "code" : "GE"
     }]
   }],
   "code" : {
@@ -66,17 +81,22 @@
   "effectiveDateTime" : "2024-08-25",
   "valueCodeableConcept" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "10828004",
-      "display" : "Positive"
+      "system" : "http://loinc.org",
+      "code" : "LA9633-4",
+      "display" : "Present"
     }]
   },
+  "note" : [{
+    "text" : "Klinische Bewertung der Variante: pathogen."
+  },
+  {
+    "text" : "Legacy-Name: F508del"
+  }],
   "component" : [{
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48018-6",
-        "display" : "Gene studied [ID]"
+        "code" : "48018-6"
       }]
     },
     "valueCodeableConcept" : {
@@ -91,8 +111,7 @@
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48002-0",
-        "display" : "Genomic source class"
+        "code" : "48002-0"
       }]
     },
     "valueCodeableConcept" : {
@@ -107,32 +126,35 @@
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48004-6",
-        "display" : "DNA change (c.HGVS)"
+        "code" : "48004-6"
       }]
     },
     "valueCodeableConcept" : {
-      "text" : "c.1521_1523delCTT"
+      "coding" : [{
+        "system" : "http://varnomen.hgvs.org",
+        "code" : "NM_000492.4:c.1521_1523del"
+      }]
     }
   },
   {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48005-3",
-        "display" : "Amino acid change (pHGVS)"
+        "code" : "48005-3"
       }]
     },
     "valueCodeableConcept" : {
-      "text" : "p.Phe508del"
+      "coding" : [{
+        "system" : "http://varnomen.hgvs.org",
+        "code" : "NP_000483.3:p.Phe508del"
+      }]
     }
   },
   {
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "53034-5",
-        "display" : "Allelic state"
+        "code" : "53034-5"
       }]
     },
     "valueCodeableConcept" : {
@@ -142,28 +164,6 @@
         "display" : "Homozygous"
       }]
     }
-  },
-  {
-    "code" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "53037-8",
-        "display" : "Genetic variation clinical significance [Imp]"
-      }]
-    },
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "LA6668-3",
-        "display" : "Pathogenic"
-      }]
-    }
-  },
-  {
-    "code" : {
-      "text" : "Legacy name"
-    },
-    "valueString" : "F508del"
   }]
 }
 

@@ -1,8 +1,4 @@
-# CF Diagnostische Implikation - MolGen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **CF Diagnostische Implikation - MolGen**
+# CF Diagnostische Implikation - MolGen - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel DiagnosticReport: CF Diagnostische Implikation - MolGen
 
@@ -12,7 +8,7 @@
 
 -------
 
-## Genetic analysis report (Laboratory) 
+### Genetic analysis report (Laboratory) 
 
 | | |
 | :--- | :--- |
@@ -22,8 +18,9 @@
 **Report Details**
 
 * **Code**: [Genetic variant assessment](Observation-mii-exa-seltene-molgen-variant-cftr-f508del-homozygous.md)
-  * **Value**: Positive
+  * **Wert**: Present
   * **Flags**: Final
+  * **Note**: > Klinische Bewertung der Variante: pathogen.,> Legacy-Name: F508del
 
 Homozygot für die F508del-Mutation (p.Phe508del, c.1521_1523delCTT) im CFTR-Gen. Dies ist die häufigste CF-verursachende Mutation. Bei Homozygotie ist mit einem klassischen, schweren CF-Phänotyp zu rechnen.
 

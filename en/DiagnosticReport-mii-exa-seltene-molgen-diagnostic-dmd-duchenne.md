@@ -1,8 +1,4 @@
-# DMD Exon 45 - Diagnostische Implikation (Duchenne) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **DMD Exon 45 - Diagnostische Implikation (Duchenne)**
+# DMD Exon 45 - Diagnostische Implikation (Duchenne) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example DiagnosticReport: DMD Exon 45 - Diagnostische Implikation (Duchenne)
 
@@ -12,7 +8,7 @@
 
 -------
 
-## Genetic analysis report (Laboratory) 
+### Genetic analysis report (Laboratory) 
 
 | | |
 | :--- | :--- |
@@ -22,9 +18,9 @@
 **Report Details**
 
 * **Code**: [Genetic variant assessment](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45.md)
-  * **Value**: Positive
+  * **Value**: Present
   * **Flags**: Final
-  * **Note**: > Deletion des Exons 45 (176 Basen, nicht durch drei teilbar). Das Leseraster verschiebt sich, es entsteht ein vorzeitiges Stopcodon und kein funktionsfaehiges Dystrophin. Duchenne-Muskeldystrophie.
+  * **Note**: > Klinische Bewertung der Variante: pathogen.,> Deletion des Exons 45 (176 Basen, nicht durch drei teilbar). Das Leseraster verschiebt sich, es entsteht ein vorzeitiges Stopcodon und kein funktionsfaehiges Dystrophin. Duchenne-Muskeldystrophie.
 
 Out-of-frame Deletion des Exons 45 im DMD-Gen. Leserasterverschiebung mit vorzeitigem Stopcodon und komplettem Verlust des funktionsfaehigen Dystrophins. Diagnose: Duchenne-Muskeldystrophie.
 

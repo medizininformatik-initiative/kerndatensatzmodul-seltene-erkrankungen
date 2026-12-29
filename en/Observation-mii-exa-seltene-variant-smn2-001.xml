@@ -2,10 +2,13 @@
 
 <Observation xmlns="http://hl7.org/fhir">
   <id value="mii-exa-seltene-variant-smn2-001"/>
+  <meta>
+    <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"/>
+  </meta>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-seltene-variant-smn2-001</b></p><a name="mii-exa-seltene-variant-smn2-001"> </a><a name="hcmii-exa-seltene-variant-smn2-001"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 55233-1}">Genetic analysis master panel</span></p><p><b>subject</b>: <a href="Patient-mii-exa-seltene-patient-sma-001.html">Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)</a></p><p><b>effective</b>: 2024-07-26</p><p><b>note</b>: </p><blockquote><div><p>2 Kopien des SMN2-Gens, Modifikator des Phänotyps</p>
-</div></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 48018-6}">Gene studied [ID]</span></p><p><b>value</b>: <span title="Codes:{http://www.genenames.org/geneId HGNC:11118}">SMN2</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:">Copy Number</span></p><p><b>value</b>: 2 copies</p></blockquote></div>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-seltene-variant-smn2-001</b></p><a name="mii-exa-seltene-variant-smn2-001"> </a><a name="hcmii-exa-seltene-variant-smn2-001"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html">MII PR MolGen Variante</a> version: 2027.0.2</p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span>, <span title="Codes:{http://terminology.hl7.org/CodeSystem/v2-0074 GE}">Genetics</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 69548-6}">Genetic variant assessment</span></p><p><b>subject</b>: <a href="Patient-mii-exa-seltene-patient-sma-001.html">Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)</a></p><p><b>effective</b>: 2024-07-26</p><p><b>note</b>: </p><blockquote><div><p>2 Kopien des SMN2-Gens, Modifikator des Phänotyps</p>
+</div></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 48018-6}">Gene studied [ID]</span></p><p><b>value</b>: <span title="Codes:{http://www.genenames.org/geneId HGNC:11118}">SMN2</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title="Codes:{http://loinc.org 82155-3}">Genomic structural variant copy number</span></p><p><b>value</b>: 2 1<span style="background: LightGoldenRodYellow"> (Details: UCUM  code1 = '1')</span></p></blockquote></div>
   </text>
   <status value="final"/>
   <category>
@@ -14,11 +17,17 @@
       <code value="laboratory"/>
     </coding>
   </category>
+  <category>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v2-0074"/>
+      <code value="GE"/>
+    </coding>
+  </category>
   <code>
     <coding>
       <system value="http://loinc.org"/>
-      <code value="55233-1"/>
-      <display value="Genetic analysis master panel"/>
+      <code value="69548-6"/>
+      <display value="Genetic variant assessment"/>
     </coding>
   </code>
   <subject>
@@ -33,7 +42,6 @@
       <coding>
         <system value="http://loinc.org"/>
         <code value="48018-6"/>
-        <display value="Gene studied [ID]"/>
       </coding>
     </code>
     <valueCodeableConcept>
@@ -46,11 +54,15 @@
   </component>
   <component>
     <code>
-      <text value="Copy Number"/>
+      <coding>
+        <system value="http://loinc.org"/>
+        <code value="82155-3"/>
+      </coding>
     </code>
     <valueQuantity>
       <value value="2"/>
-      <unit value="copies"/>
+      <system value="http://unitsofmeasure.org"/>
+      <code value="1"/>
     </valueQuantity>
   </component>
 </Observation>

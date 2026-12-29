@@ -1,8 +1,4 @@
-# Beispiel Ernährungstherapie-Empfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Ernährungstherapie-Empfehlung**
+# Beispiel Ernährungstherapie-Empfehlung - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example ServiceRequest: Beispiel Ernährungstherapie-Empfehlung
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.md) version: 2027.0.0
 
 **status**: Active
 
@@ -28,7 +24,7 @@ Profile: [MII PR SE Therapieempfehlung Nicht-Medikamentös](StructureDefinition-
 
 **occurrence**: 2024-01-01 --> (ongoing)
 
-**reasonReference**: [Condition Phenylketonuria](Condition-mii-exa-seltene-condition-pku-diagnosis.md)
+**reasonReference**: [Condition Phenylketonurie](Condition-mii-exa-seltene-condition-pku-diagnosis.md)
 
 **note**: 
 
@@ -46,7 +42,7 @@ Lebenslange phenylalaninarme Diät erforderlich, regelmäßige Kontrolle der Phe
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-seltene-example-nutrition-therapy-recommendation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes|2027.0.0"]
   },
   "status" : "active",
   "intent" : "proposal",

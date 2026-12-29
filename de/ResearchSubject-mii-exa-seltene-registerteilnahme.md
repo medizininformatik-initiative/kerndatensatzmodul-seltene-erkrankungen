@@ -1,8 +1,4 @@
-# Beispiel Registerteilnahme — ERN EURO-NMD - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel Registerteilnahme — ERN EURO-NMD**
+# Beispiel Registerteilnahme — ERN EURO-NMD - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel ResearchSubject: Beispiel Registerteilnahme — ERN EURO-NMD
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Registerteilnahme](StructureDefinition-mii-pr-seltene-registerteilnahme.md) version: 2027.0.0-ballot
+Profil: [MII PR SE Registerteilnahme](StructureDefinition-mii-pr-seltene-registerteilnahme.md) version: 2027.0.0
 
 **MII EX SE Register**: [ERN EURO-NMD Patient Registry — Katalogeintrag](Library-mii-exa-seltene-register-katalog-euro-nmd.md)
 
@@ -37,7 +33,7 @@ Profile: [MII PR SE Registerteilnahme](StructureDefinition-mii-pr-seltene-regist
   "resourceType" : "ResearchSubject",
   "id" : "mii-exa-seltene-registerteilnahme",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-registerteilnahme|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-registerteilnahme|2027.0.0"]
   },
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-register",

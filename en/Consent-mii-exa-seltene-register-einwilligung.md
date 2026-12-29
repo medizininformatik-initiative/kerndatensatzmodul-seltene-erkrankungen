@@ -1,8 +1,4 @@
-# Beispiel Einwilligung zur Registerteilnahme - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Beispiel Einwilligung zur Registerteilnahme**
+# Beispiel Einwilligung zur Registerteilnahme - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Consent: Beispiel Einwilligung zur Registerteilnahme
 
@@ -12,7 +8,7 @@
 
 -------
 
-## Participants
+### Participants
 
 * **Role**: Patient
   * **Details**: [Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)](Patient-mii-exa-seltene-patient-sma-001.md)

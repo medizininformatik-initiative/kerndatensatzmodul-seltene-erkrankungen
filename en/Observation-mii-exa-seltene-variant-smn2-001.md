@@ -1,8 +1,4 @@
-# SMN2 Gen - Kopienanzahl - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **SMN2 Gen - Kopienanzahl**
+# SMN2 Gen - Kopienanzahl - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Observation: SMN2 Gen - Kopienanzahl
 
@@ -12,11 +8,13 @@
 
 -------
 
+Profile: [MII PR MolGen Variante](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/2027.0.2/StructureDefinition-mii-pr-molgen-variante.html) version: 2027.0.2
+
 **status**: Final
 
-**category**: Laboratory
+**category**: Laboratory, Genetics
 
-**code**: Genetic analysis master panel
+**code**: Genetic variant assessment
 
 **subject**: [Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)](Patient-mii-exa-seltene-patient-sma-001.md)
 
@@ -31,7 +29,7 @@
 
 > **component****code**: Gene studied [ID]**value**: SMN2
 
-> **component****code**: Copy Number**value**: 2 copies
+> **component****code**: Genomic structural variant copy number**value**: 2 1 (Details: UCUM code1 = '1')
 
 
 
@@ -41,18 +39,27 @@
 {
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-variant-smn2-001",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/variante|2027.0.2"]
+  },
   "status" : "final",
   "category" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
       "code" : "laboratory"
     }]
+  },
+  {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v2-0074",
+      "code" : "GE"
+    }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://loinc.org",
-      "code" : "55233-1",
-      "display" : "Genetic analysis master panel"
+      "code" : "69548-6",
+      "display" : "Genetic variant assessment"
     }]
   },
   "subject" : {
@@ -66,8 +73,7 @@
     "code" : {
       "coding" : [{
         "system" : "http://loinc.org",
-        "code" : "48018-6",
-        "display" : "Gene studied [ID]"
+        "code" : "48018-6"
       }]
     },
     "valueCodeableConcept" : {
@@ -80,11 +86,15 @@
   },
   {
     "code" : {
-      "text" : "Copy Number"
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "82155-3"
+      }]
     },
     "valueQuantity" : {
       "value" : 2,
-      "unit" : "copies"
+      "system" : "http://unitsofmeasure.org",
+      "code" : "1"
     }
   }]
 }

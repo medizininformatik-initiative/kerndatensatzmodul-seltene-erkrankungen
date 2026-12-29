@@ -1,8 +1,4 @@
-# ICF example — body structure (chapter s), three qualifiers - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **ICF example — body structure (chapter s), three qualifiers**
+# ICF example — body structure (chapter s), three qualifiers - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: ICF example — body structure (chapter s), three qualifiers
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0-ballot
+Profil: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0
 
 **status**: Final
 
 **category**: Survey
 
-**code**: Spinal cord and related structures
+**code**: Struktur des Rückenmarks und mit ihm in Zusammenhang stehende Strukturen
 
 **subject**: [Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)](Patient-mii-exa-seltene-patient-sma-001.md)
 
@@ -39,7 +35,7 @@ Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-asses
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-icf-koerperstruktur",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{
@@ -51,9 +47,9 @@ Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-asses
   "code" : {
     "coding" : [{
       "system" : "http://hl7.org/fhir/sid/icf",
-      "code" : "s120",
-      "display" : "Spinal cord and related structures"
-    }]
+      "code" : "s120"
+    }],
+    "text" : "Struktur des Rückenmarks und mit ihm in Zusammenhang stehende Strukturen"
   },
   "subject" : {
     "reference" : "Patient/mii-exa-seltene-patient-sma-001"

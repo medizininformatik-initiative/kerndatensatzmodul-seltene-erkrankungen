@@ -1,8 +1,4 @@
-# ICF example — activities and participation (chapter d), capacity vs performance - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **ICF example — activities and participation (chapter d), capacity vs performance**
+# ICF example — activities and participation (chapter d), capacity vs performance - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Observation: ICF example — activities and participation (chapter d), capacity vs performance
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0-ballot
+Profil: [MII PR SE ICF Assessment](StructureDefinition-mii-pr-seltene-icf-assessment.md) version: 2027.0.0
 
 **status**: Final
 
 **category**: Survey
 
-**code**: Eating
+**code**: Essen
 
 **subject**: [Anonymous Patient Female, DoB: 2024-07-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#SMA-2024-001)](Patient-mii-exa-seltene-patient-sma-001.md)
 
@@ -44,7 +40,7 @@ Leistungsfähigkeit ohne Hilfsmittel beurteilt, Leistung mit liegender PEG. Die 
   "resourceType" : "Observation",
   "id" : "mii-exa-seltene-icf-aktivitaet",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment|2027.0.0"]
   },
   "status" : "final",
   "category" : [{
@@ -56,9 +52,9 @@ Leistungsfähigkeit ohne Hilfsmittel beurteilt, Leistung mit liegender PEG. Die 
   "code" : {
     "coding" : [{
       "system" : "http://hl7.org/fhir/sid/icf",
-      "code" : "d550",
-      "display" : "Eating"
-    }]
+      "code" : "d550"
+    }],
+    "text" : "Essen"
   },
   "subject" : {
     "reference" : "Patient/mii-exa-seltene-patient-sma-001"

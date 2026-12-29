@@ -1,8 +1,4 @@
-# Konsultation ZSE bei V.a. Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Konsultation ZSE bei V.a. Marfan-Syndrom**
+# Konsultation ZSE bei V.a. Marfan-Syndrom - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example ClinicalImpression: Konsultation ZSE bei V.a. Marfan-Syndrom
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene-clinical-impression.md) version: 2027.0.0-ballot
+Profile: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene-clinical-impression.md) version: 2027.0.0
 
 **status**: Completed
 
 **subject**: [Anonymous Patient Male, DoB: 2005-01-01 ( https://www.medizininformatik-initiative.de/fhir/sid/patient-id#MRF-2024-001)](Patient-mii-exa-seltene-patient-marfan-001.md)
 
-**encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Seen in cardiac clinic (finding); period = 2024-12-15 --> 2024-12-15; reasonCode = Chest pain](Encounter-mii-exa-seltene-encounter-cardiology.md)
+**encounter**: [Encounter: status = finished; class = ambulatory (ActCode#AMB); type = Seen in cardiac clinic (finding); period = 2024-12-15 --> 2024-12-15; reasonCode = Thoraxschmerzen bei V.a. Marfan-Syndrom](Encounter-mii-exa-seltene-encounter-cardiology.md)
 
 **effective**: 2024-12-15
 
@@ -26,9 +22,9 @@ Profile: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene
 
 **problem**: 
 
-* [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-suspected.md)
-* [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-clinical.md)
-* [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-genetic.md)
+* [Condition Verdacht auf Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-suspected.md)
+* [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-clinical.md)
+* [Condition Marfan-Syndrom - genetisch bestätigt](Condition-mii-exa-seltene-condition-marfan-genetic.md)
 
 > **investigation****code**: Echokardiographie**item**: 
 * [Observation Aorta root Diameter by US 2D](Observation-mii-exa-seltene-observation-echo-aortic.md)
@@ -37,15 +33,15 @@ Profile: [MII Profile SE Clinical Impression](StructureDefinition-mii-pr-seltene
 
 **summary**: 19-jähriger Patient mit Z.n. Katarakt-OP im ZSE vorstellig. Kardiologische Mitbeurteilung zeigt: Aortenwurzeldilatation (48mm), AKI Grad II, MKI Grad I. Skelettale Merkmale (Hochwuchs 2,13m, Beinlängendifferenz) bestätigen Marfan-Syndrom. Klinische und genetische Diagnose gesichert.
 
-> **finding****itemReference**: [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-clinical.md)
+> **finding****itemReference**: [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-clinical.md)
 
-> **finding****itemReference**: [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-genetic.md)
+> **finding****itemReference**: [Condition Marfan-Syndrom - genetisch bestätigt](Condition-mii-exa-seltene-condition-marfan-genetic.md)
 
-> **finding****itemCodeableConcept**: Aortic root dilatation**itemReference**: [Observation Aortic root aneurysm](Observation-mii-exa-seltene-symptom-aortic-root.md)
+> **finding****itemCodeableConcept**: Aortic root dilatation**itemReference**: [Observation Aortenwurzeldilatation](Observation-mii-exa-seltene-symptom-aortic-root.md)
 
-> **finding****itemCodeableConcept**: Aortic valve regurgitation**itemReference**: [Observation Aortic regurgitation](Observation-mii-exa-seltene-symptom-aortic-regurg.md)
+> **finding****itemCodeableConcept**: Aortic valve regurgitation**itemReference**: [Observation Aortenklappeninsuffizienz](Observation-mii-exa-seltene-symptom-aortic-regurg.md)
 
-> **finding****itemCodeableConcept**: Mitral valve regurgitation**itemReference**: [Observation Mitral regurgitation](Observation-mii-exa-seltene-symptom-mitral-regurg.md)
+> **finding****itemCodeableConcept**: Mitral valve regurgitation**itemReference**: [Observation Mitralklappeninsuffizienz](Observation-mii-exa-seltene-symptom-mitral-regurg.md)
 
 > **finding****itemCodeableConcept**: Tall stature**itemReference**: [Observation Body height](Observation-mii-exa-seltene-observation-height-001.md)
 
@@ -74,7 +70,7 @@ Multidisziplinäre Betreuung im ZSE etabliert. Regelmäßige kardiologische Kont
   "resourceType" : "ClinicalImpression",
   "id" : "mii-exa-seltene-clinical-impression-seltene-assessment",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression|2027.0.0"]
   },
   "status" : "completed",
   "subject" : {

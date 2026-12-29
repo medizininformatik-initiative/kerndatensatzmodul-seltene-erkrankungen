@@ -1,8 +1,4 @@
-# DMD Exon 45-47 - Diagnostische Implikation (Becker) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **DMD Exon 45-47 - Diagnostische Implikation (Becker)**
+# DMD Exon 45-47 - Diagnostische Implikation (Becker) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example DiagnosticReport: DMD Exon 45-47 - Diagnostische Implikation (Becker)
 
@@ -12,7 +8,7 @@
 
 -------
 
-## Genetic analysis report (Laboratory) 
+### Genetic analysis report (Laboratory) 
 
 | | |
 | :--- | :--- |
@@ -22,8 +18,9 @@
 **Report Details**
 
 * **Code**: [Genetic variant assessment](Observation-mii-exa-seltene-molgen-variant-dmd-deletion-exon45-47.md)
-  * **Value**: Positive
+  * **Value**: Present
   * **Flags**: Final
+  * **Note**: > Klinische Bewertung der Variante: pathogen.
 
 In-frame Deletion der Exons 45-47 im DMD-Gen (c.6439-?_6912+?del, 474 Basen — durch drei teilbar, das Leseraster bleibt erhalten). Es entsteht ein verkürztes, aber teilfunktionsfähiges Dystrophin. Vereinbar mit Becker-Muskeldystrophie; Duchenne-Muskeldystrophie ist damit ausgeschlossen.
 

@@ -1,8 +1,4 @@
-# Mukoviszidose - Klinischer Verdacht - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Mukoviszidose - Klinischer Verdacht**
+# Mukoviszidose - Klinischer Verdacht - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Condition: Mukoviszidose - Klinischer Verdacht
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-08-10
 
@@ -26,13 +22,15 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 
 **subject**: [Max Mustermann (official) Male, DoB: 1990-01-01 ( http://test-krankenhaus.de/fhir/sid/patienten#12345)](Patient-mii-exa-seltene-patient.md)
 
+**onset**: 6 months (Details: UCUM codemo = 'mo')
+
 **recordedDate**: 2024-08-10
 
-> **evidence****code**: Asthma**detail**: [Observation Asthma](Observation-mii-exa-seltene-recurrent-respiratory-infections.md)
+> **evidence****code**: Asthma**detail**: [Observation Rezidivierende Atemwegsinfektionen](Observation-mii-exa-seltene-recurrent-respiratory-infections.md)
 
-> **evidence****code**: Chronic diarrhea**detail**: [Observation Chronic diarrhea](Observation-mii-exa-seltene-chronic-diarrhea.md)
+> **evidence****code**: Chronic diarrhea**detail**: [Observation Chronische Diarrhoe](Observation-mii-exa-seltene-chronic-diarrhea.md)
 
-> **evidence****code**: Failure to thrive**detail**: [Observation Failure to thrive](Observation-mii-exa-seltene-failure-to-thrive.md)
+> **evidence****code**: Failure to thrive**detail**: [Observation Gedeihstörung](Observation-mii-exa-seltene-failure-to-thrive.md)
 
 **note**: 
 
@@ -50,7 +48,7 @@ Schweißtest positiv (Chlorid 85 mmol/l). Klinisches Bild vereinbar mit CF. Gene
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-example-cf-clinical",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",
@@ -89,6 +87,12 @@ Schweißtest positiv (Chlorid 85 mmol/l). Klinisches Bild vereinbar mit CF. Gene
   },
   "subject" : {
     "reference" : "Patient/mii-exa-seltene-patient"
+  },
+  "onsetAge" : {
+    "value" : 6,
+    "unit" : "months",
+    "system" : "http://unitsofmeasure.org",
+    "code" : "mo"
   },
   "recordedDate" : "2024-08-10",
   "evidence" : [{

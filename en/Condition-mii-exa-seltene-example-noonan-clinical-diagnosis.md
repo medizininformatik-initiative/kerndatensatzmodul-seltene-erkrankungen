@@ -1,8 +1,4 @@
-# Noonan-Syndrom - Klinische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Noonan-Syndrom - Klinische Diagnose**
+# Noonan-Syndrom - Klinische Diagnose - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Example Condition: Noonan-Syndrom - Klinische Diagnose
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0-ballot
+Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clinical-diagnosis.md) version: 2027.0.0
 
 **Condition Asserted Date**: 2024-10-20
 
@@ -28,13 +24,13 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
 
 **recordedDate**: 2024-10-20
 
-> **evidence****code**: Hypertelorism**detail**: [Observation Hypertelorism](Observation-mii-exa-seltene-hypertelorism.md)
+> **evidence****code**: Hypertelorism**detail**: [Observation Hypertelorismus](Observation-mii-exa-seltene-hypertelorism.md)
 
-> **evidence****code**: Anteverted nares**detail**: [Observation Anteverted nares](Observation-mii-exa-seltene-anteverted-nares.md)
+> **evidence****code**: Anteverted nares**detail**: [Observation Antevertierte Nasenlöcher](Observation-mii-exa-seltene-anteverted-nares.md)
 
-> **evidence****code**: Ventricular septal defect**detail**: [Observation Ventricular septal defect](Observation-mii-exa-seltene-vsd.md)
+> **evidence****code**: Ventricular septal defect**detail**: [Observation Ventrikelseptumdefekt](Observation-mii-exa-seltene-vsd.md)
 
-> **evidence****code**: Lymphedema**detail**: [Observation Lymphedema](Observation-mii-exa-seltene-lymphedema.md)
+> **evidence****code**: Lymphedema**detail**: [Observation Lymphödem](Observation-mii-exa-seltene-lymphedema.md)
 
 
 
@@ -45,7 +41,7 @@ Profile: [MII PR SE Clinical Diagnosis](StructureDefinition-mii-pr-seltene-clini
   "resourceType" : "Condition",
   "id" : "mii-exa-seltene-example-noonan-clinical-diagnosis",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0-ballot"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate",

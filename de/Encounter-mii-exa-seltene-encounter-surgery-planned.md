@@ -1,8 +1,4 @@
-# Geplante Herzchirurgie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Geplante Herzchirurgie**
+# Geplante Herzchirurgie - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Beispiel Encounter: Geplante Herzchirurgie
 
@@ -14,7 +10,7 @@
 
 **status**: Planned
 
-**class**: [ActCode: IMP](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP) (inpatient encounter)
+**class**: [ActCode: IMP](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP) (inpatient encounter)
 
 **type**: Admission to cardiology department
 
@@ -29,7 +25,7 @@
 | | | |
 | :--- | :--- | :--- |
 | - | **Condition** | **Use** |
-| * | [Condition Marfan syndrome](Condition-mii-exa-seltene-condition-marfan-clinical.md) | Chief complaint |
+| * | [Condition Marfan-Syndrom](Condition-mii-exa-seltene-condition-marfan-clinical.md) | Chief complaint |
 
 
 

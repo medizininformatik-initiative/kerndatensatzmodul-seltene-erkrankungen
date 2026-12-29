@@ -1,18 +1,6 @@
-# MII CPS Seltene Erkrankungen CapabilityStatement - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CPS Seltene Erkrankungen CapabilityStatement**
+# MII CPS Seltene Erkrankungen CapabilityStatement - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## CapabilityStatement: MII CPS Seltene Erkrankungen CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
-| Active as of 2025-01-21 | *Computable Name*:MII_CPS_Seltene_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Seltene Erkrankungen der Medizininformatik Initiative zu implementieren. 
 
  [Raw OpenAPI-Swagger Definition file](../mii-cps-seltene-capabilitystatement.openapi.json) | [Download](../mii-cps-seltene-capabilitystatement.openapi.json) 
 
@@ -45,6 +33,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -52,7 +41,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-02"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
@@ -119,7 +108,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CapabilityStatement/metadata",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_Seltene_CapabilityStatement",
   "title" : "MII CPS Seltene Erkrankungen CapabilityStatement",
   "status" : "active",

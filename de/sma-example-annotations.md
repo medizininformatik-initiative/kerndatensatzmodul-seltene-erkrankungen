@@ -1,25 +1,24 @@
-# Fallbeispiel Spinale Muskelatrophie (SMA) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Fallbeispiel Spinale Muskelatrophie (SMA)**
+# Fallbeispiel Spinale Muskelatrophie (SMA) - MII IG Kerndatensatz-Modul Seltene Erkrankungen v2027.0.0
 
 ## Fallbeispiel Spinale Muskelatrophie (SMA)
 
-# SMA Fallbeispiel - Semantische Annotationen
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-## Übersicht
+### SMA Fallbeispiel - Semantische Annotationen
+
+#### Übersicht
 
 Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel einer Spinalen Muskelatrophie (SMA) bei einem Neugeborenen.
 
-## Zeitlicher Verlauf
+#### Zeitlicher Verlauf
 
-### 1. Neugeborenenscreening (18.07.2024)
+##### 1. Neugeborenenscreening (18.07.2024)
 
 * **Verdachtsdiagnose**: Spinale Muskelatrophie (SMA)
 * **Setting**: Screening
 * **Status**: Verdacht
 
-### 2. Ambulante Erstvorstellung (22.07.2024)
+##### 2. Ambulante Erstvorstellung (22.07.2024)
 
 * **Einweisungsdiagnose**: 
 * ICD-10-GM: G12.0 "Infantile Spinale Muskelatrophie Typ 1"
@@ -28,7 +27,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Setting**: Ambulant
 * **Zentrum**: Spezialisiertes SMA-Zentrum
 
-### 3. Molekulargenetische Diagnostik (26.07.2024)
+##### 3. Molekulargenetische Diagnostik (26.07.2024)
 
 * **Untersuchungsmaterial**: EDTA-Blut
 * **Befund**: 
@@ -38,7 +37,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Interpretation**: Krankheitsursächlich
 * **Bestätigung**: Klinischer Verdacht bestätigt
 
-### 4. Stationäre Therapie (29.07.2024)
+##### 4. Stationäre Therapie (29.07.2024)
 
 * **Behandlung**: Gentherapeutikum
 * **Begleitmedikation**: Prednisolon (prätherapeutisch)
@@ -50,7 +49,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * Thrombozytenzahl: normwertig
  
 
-### 5. Nachsorge (12.08.2024)
+##### 5. Nachsorge (12.08.2024)
 
 * **Setting**: Ambulant
 * **Laborwerte**: 
@@ -66,20 +65,20 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * 12.08.2024: 106 ng/l
  
 
-## Semantische Annotationen
+#### Semantische Annotationen
 
-### Patient
+##### Patient
 
 * **Geschlecht**: Weiblich
 * **Geburtsdatum**: ~Juli 2024 (Neugeborenes)
 * **Relevante Merkmale**: Neugeborenes mit SMA
 
-### Familienanamnese
+##### Familienanamnese
 
 * **Urgroßmutter**: Unbekannte Muskelerkrankung
 * **Sonstige Familie**: Unauffällig
 
-### Diagnosen
+##### Diagnosen
 
 1. **Hauptdiagnose**:
 * **Bezeichnung**: Infantile Spinale Muskelatrophie Typ 1
@@ -89,20 +88,24 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Status**: Bestätigt durch Molekulargenetik
 * **Onset**: Neonatal
 
-### Genetische Befunde
+##### Genetische Befunde
+
+Beide Befunde sind Instanzen von `MII_PR_MolGen_Variante` (LOINC 69548-6 „Genetic variant assessment").
 
 1. **SMN1-Gen Deletion**:
-* **Gen**: SMN1 (OMIM: 600354, HGNC: HGNC:11117)
-* **Variante**: Homozygote Deletion
-* **Kopienanzahl**: 0
-* **Interpretation**: Pathologisch, krankheitsursächlich
+* **Gen**: SMN1 (OMIM: 600354) — LOINC 48018-6 = HGNC:11117
+* **Ergebnis**: Variante vorhanden — LOINC LA9633-4 „Present"
+* **Variante**: Homozygote Deletion — Zygotie, LOINC 53034-5 = LA6705-3 „Homozygous"
+* **Kopienanzahl**: 0 — LOINC 82155-3
+* **Referenz-Assembly**: GRCh38 — LOINC 62374-4 = LA26806-2
+* **Interpretation**: Pathologisch, krankheitsursächlich — `interpretation` POS und eine Anmerkung
 
 1. **SMN2-Gen Kopienanzahl**:
-* **Gen**: SMN2 (OMIM: 601627, HGNC: HGNC:11118)
-* **Kopienanzahl**: 2
-* **Interpretation**: Modifikator des Phänotyps
+* **Gen**: SMN2 (OMIM: 601627) — LOINC 48018-6 = HGNC:11118
+* **Kopienanzahl**: 2 — LOINC 82155-3
+* **Interpretation**: Modifikator des Phänotyps — als Anmerkung
 
-### Prozeduren
+##### Prozeduren
 
 1. **Gentherapie**:
 * **OPS-Code**: 6-00d.0
@@ -112,7 +115,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **UNII**: MLU3LU3EVV
 * **Begleitmedikation**: Prednisolon
 
-### Laborwerte
+##### Laborwerte
 
 1. **ALT (Alanin-Aminotransferase)**:
 * **LOINC**: 1742-6
@@ -131,7 +134,7 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * **Werte**: Prä-therapeutisch erhöht, steigend im Verlauf
 * **Einheit**: ng/l
 
-### Behandlungsplan
+##### Behandlungsplan
 
 * **Gentherapie**: Einmalig verabreicht
 * **Prednisolon**: Fortführung nach Entlassung
@@ -142,29 +145,30 @@ Dieses Dokument enthält die semantischen Annotationen für ein Fallbeispiel ein
 * Zentrumsbasierte Nachsorge
  
 
-## FHIR-Mapping
+#### FHIR-Mapping
 
-### Verwendete Profile
+##### Verwendete Profile
 
-Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklarieren. Ressourcen ohne Eintrag verwenden bewusst die blanke FHIR-Basisressource: Dieses Modul profiliert, was für seltene Erkrankungen spezifisch ist, und verweist für den Rest auf die Nachbarmodule — Laborwerte gehören ins **Laborbefund**-Modul, Variantenbefunde in den **Molekulargenetischen Befund**. Keines von beiden ist eine Abhängigkeit dieses Moduls, und nichts hier erbt davon.
+Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklarieren. Ressourcen ohne Eintrag verwenden bewusst die blanke FHIR-Basisressource: Dieses Modul profiliert, was für seltene Erkrankungen spezifisch ist, und verweist für den Rest auf die Nachbarmodule. Laborwerte gehören ins **Laborbefund**-Modul, das keine Abhängigkeit dieses Moduls ist; die Labor-Observations hier sind deshalb unprofiliert. Variantenbefunde gehören in den **Molekulargenetischen Befund**, der eine Abhängigkeit ist: Die Varianten-Beispiele sind Instanzen seines Varianten-Profils.
 
 * **Klinische Diagnose** (Verdacht, klinisch): `mii-pr-seltene-clinical-diagnosis`
 * **Genetische Diagnose** (bestätigt, ausgeschlossen): `mii-pr-seltene-genetic-diagnosis`
 * **Therapieempfehlung, medikamentös** (Gentherapie): `mii-pr-seltene-therapieempfehlung`
 * **Therapieempfehlung, nicht-medikamentös** (Physiotherapie): `mii-pr-seltene-therapieempfehlung-nicht-medikamentoes`
 * **Durchgeführte Therapie** (NARSE): `mii-pr-seltene-therapie-durchgefuehrt`
-* **Unprofilierte Basisressourcen**: Patient, die Labor- und Varianten-Observations, die MolGen-DiagnosticReports und das Transaktions-Bundle
+* **Variante** (SMN1, SMN2): `MII_PR_MolGen_Variante` des Moduls Molekulargenetischer Befund
+* **Unprofilierte Basisressourcen**: Patient, die Labor-Observations, die MolGen-DiagnosticReports und das Transaktions-Bundle
 
-### Ressourcen-Übersicht
+##### Ressourcen-Übersicht
 
-#### Patient und Familienanamnese
+###### Patient und Familienanamnese
 
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-patient-sma-001` | Patient | Neugeborenes Mädchen | Geburt: ~01.07.2024 | ID: SMA-2024-001 |
 | `mii-exa-seltene-family-history-001` | FamilyMemberHistory | Urgroßmutter mit Muskelerkrankung | 22.07.2024 | Relation: unsicher |
 
-#### Diagnose-Verlauf
+###### Diagnose-Verlauf
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -172,21 +176,21 @@ Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklar
 | `mii-exa-seltene-condition-sma-clinical` | Condition | Klinische Diagnose SMA Typ 1 | 22.07.2024 | provisional | ICD-10: G12.0, Orpha: 83330 |
 | `mii-exa-seltene-condition-sma-genetic` | Condition | Bestätigte SMA Typ 1 | 26.07.2024 | confirmed | ICD-10: G12.0, Orpha: 83330 |
 
-#### Screening und Genetische Befunde
+###### Screening und Genetische Befunde
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-observation-sma-screening` | Observation | SMA Neugeborenenscreening (LOINC: 92005-8) | SMN1 Exon 7 nicht nachweisbar | 18.07.2024 | Positiv für SMA |
-| `mii-exa-seltene-variant-smn1-001` | Observation | SMN1 (HGNC:11117) - Konfirmatorisch | 0 Kopien (Deletion) | 26.07.2024 | Pathologisch, krankheitsursächlich |
-| `mii-exa-seltene-variant-smn2-001` | Observation | SMN2 (HGNC:11118) - Konfirmatorisch | 2 Kopien | 26.07.2024 | Phänotyp-Modifikator |
+| `mii-exa-seltene-variant-smn1-001` | Observation (`MII_PR_MolGen_Variante`) | SMN1 (HGNC:11117) - Konfirmatorisch | Vorhanden (LA9633-4), homozygot (LA6705-3), 0 Kopien (LOINC 82155-3) | 26.07.2024 | Pathologisch, krankheitsursächlich (POS) |
+| `mii-exa-seltene-variant-smn2-001` | Observation (`MII_PR_MolGen_Variante`) | SMN2 (HGNC:11118) - Konfirmatorisch | 2 Kopien (LOINC 82155-3) | 26.07.2024 | Phänotyp-Modifikator |
 
-#### Behandlung
+###### Behandlung
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-procedure-gentherapy-001` | Procedure | Gentherapie (Onasemnogene abeparvovec) | 29.07.2024 | OPS: 6-00d.0, UNII: MLU3LU3EVV | Mit Prednisolon, ohne Komplikationen |
 
-#### Laborwerte
+###### Laborwerte
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -198,7 +202,7 @@ Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklar
 | `mii-exa-seltene-observation-ast-001` | Observation | AST | 29.07.2024 | - | Normwertig |
 | `mii-exa-seltene-observation-plt-001` | Observation | Thrombozytenzahl | 29.07.2024 | - | Normwertig |
 
-#### Behandlungskontakte
+###### Behandlungskontakte
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -207,30 +211,30 @@ Die Liste nennt, was die Beispielinstanzen tatsächlich in `meta.profile` deklar
 | `mii-exa-seltene-encounter-stationaer-001` | Encounter | Stationäre Gentherapie | 29-30.07.2024 | Stationär | `mii-exa-seltene-condition-sma-genetic` |
 | `mii-exa-seltene-encounter-nachsorge-001` | Encounter | Nachsorge | 12.08.2024 | Ambulant | `mii-exa-seltene-condition-sma-genetic` |
 
-#### Klinische Beurteilungen
+###### Klinische Beurteilungen
 
 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-clinical-impression-erstvorstellung` | ClinicalImpression | Initiale klinische Beurteilung | 22.07.2024 | `mii-exa-seltene-encounter-ambulant-001` | Familienanamnese, Troponin ↑, V.a. SMA Typ 1 |
 | `mii-exa-seltene-clinical-impression-nachsorge` | ClinicalImpression | Nachsorgebeurteilung nach Gentherapie | 12.08.2024 | `mii-exa-seltene-encounter-nachsorge-001` | Troponin weiter ↑ (präexistent), ALT/AST/PLT normal |
 
-### Bundle
+##### Bundle
 
 | | | | |
 | :--- | :--- | :--- | :--- |
 | `mii-exa-seltene-bundle-sma-complete` | Bundle | Transaction Bundle mit allen Ressourcen | 22 Ressourcen |
 
-## Implementierung
+#### Implementierung
 
 Die vollständigen FHIR-Ressourcen sind in den FSH-Quellen dieses Moduls definiert (`input/fsh/Beispiel_SMA/`), inklusive Transaction Bundle.
 
-### Ressourcen-Diagramme
+##### Ressourcen-Diagramme
 
-#### Gesamtübersicht aller Ressourcen und Beziehungen
+###### Gesamtübersicht aller Ressourcen und Beziehungen
 
 ![](SMA_Case_Resources_Diagram.svg)
 
-#### Zeitlicher Verlauf
+###### Zeitlicher Verlauf
 
 ![](SMA_Case_Timeline_Diagram.svg)
 
